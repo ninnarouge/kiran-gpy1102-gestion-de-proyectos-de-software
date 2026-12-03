@@ -48,22 +48,22 @@ Responsable de la épica: los cuatro.
 
 - Responsable: Equipo (los cuatro)
 - Prioridad: Bloqueante
-- Estado: Pendiente
+- Estado: Acordado — **9 de diciembre de 2026** (cierre y traspaso del piloto)
 - Dependencias: ninguna
 
-**Descripción.** El plan del piloto contempla los hitos de inventario (19 de octubre), tablero (9 de noviembre), primer informe (4 de diciembre) y cierre (9 de diciembre de 2026). Al 24 de noviembre de 2026, el corte del 9 de noviembre ya debió ocurrir y el sprint 3 (tickets, del 11 al 24 de noviembre) termina en esta fecha. Los cortes de diciembre aún no llegan. El equipo acuerda qué fecha usará como cierre informado en las láminas y en la reunión, según el día en que se presente.
+**Descripción.** El plan del piloto contempla los hitos de inventario (19 de octubre), tablero (9 de noviembre), primer informe (4 de diciembre) y cierre (9 de diciembre de 2026). El equipo usa el **9 de diciembre de 2026** como corte informado en las láminas y en la reunión: es el hito de cierre y traspaso (8.5), no un corte intermedio. Los hitos del 19 de octubre, 9 de noviembre y 4 de diciembre se informan como cumplidos a esa fecha; las cifras de la lámina 2 se refieren todas a ese mismo corte.
 
 **Criterios de aceptación.**
 
-- Queda escrita la fecha de corte elegida y la razón (último hito ya cumplido, cierre del 9 de diciembre u otra que el equipo sostenga).
+- Queda escrita la fecha de corte: **9 de diciembre de 2026**, porque es el hito de cierre y traspaso del piloto.
 - Todas las cifras de la lámina 2 se refieren a ese mismo corte.
-- Si la presentación es anterior al 4 o al 9 de diciembre, se deja explícito qué hitos se informan como cumplidos y cuáles siguen como compromiso vigente.
+- Los hitos 19 oct, 9 nov y 4 dic se informan como cumplidos a esa fecha; no quedan como compromiso vigente.
 
 ### E03-EQ-02. Acordar cómo se completan las cifras posteriores al 19 de octubre
 
 - Responsable: Equipo (los cuatro)
 - Prioridad: Bloqueante
-- Estado: Pendiente
+- Estado: Propuesto por Ari y usado en E03-L2-01 — **real = plan** tras el 19 oct, salvo desvío escrito
 - Dependencias: E03-EQ-01
 
 **Descripción.** En la Evaluación 2, el corte del 19 de octubre quedó informado así: avance de 54,9 % (73 de 133 días-actividad programados); hito de inventario cumplido, con puntaje 4 / 5; gasto ejecutado de US$ 10.346 (55 % de la base de US$ 18.810); desviación de 0 % frente al techo aprobado de US$ 20.700; contingencia sin uso; consumo de API de US$ 0. Los cortes del 9 de noviembre, 4 de diciembre y 9 de diciembre aparecían solo con valor planificado. El equipo acuerda cómo completar el tablero Excel al corte de E03-EQ-01, con coherencia respecto de esa línea base y de las reglas ya definidas (desviación, puntaje mínimo de hito, cumplimiento de sprint, densidad de defectos y registro de cambios). Las cifras nuevas las carga cada responsable en sus ítems de la lámina 2. Aquí solo se fija la regla común.
@@ -78,7 +78,7 @@ Responsable de la épica: los cuatro.
 
 - Responsable: Equipo (los cuatro)
 - Prioridad: Bloqueante
-- Estado: Pendiente
+- Estado: Asumido para el cierre financiero — **C-05 diferido**; techo **US$ 20.700** (alineado con la lámina de Giannina). Falta visto bueno de Nicolás y Skarlett.
 - Dependencias: ninguna (conviene cerrarla junto a E03-EQ-01 y E03-EQ-02)
 
 **Descripción.** Al corte de la Evaluación 2, el canal de asistencia automatizada (C-05, propuesto por Nicolás Barra) seguía con techo solicitado de US$ 21.040, pendiente de autorización. El techo aprobado vigente era US$ 20.700. El canal no se construye sin autorización, va después de la priorización visual y no sustituye al soporte humano. El lago de datos completo quedó fuera de la ventana. El balance de cierre cambia si C-05 se da por aprobado, rechazado o diferido. El equipo deja esa decisión por escrito.
@@ -129,7 +129,7 @@ La lámina 1 muestra, en un esquema tipo BPMN o en un mapa conceptual, cómo se 
 
 - Responsable: Ari Araya
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Hecho — `evaluaciones/eva-03/ari/E03-L1-02-ficha-infraestructura.md`
 - Dependencias: ninguna
 
 **Descripción.** Prepara una ficha de cómo la infraestructura se inserta en la operación del piloto: ambientes, despliegue, accesos, hosting y control de consumo de nube. Deja explícito lo que queda fuera de la ventana (GPU dedicado, lago de datos empresarial y hospedaje de un modelo propio).
@@ -181,7 +181,7 @@ La lámina 2 es una infografía o un esquema simple con logros, datos y cifras c
 
 - Responsable: Ari Araya
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Hecho — `evaluaciones/eva-03/ari/E03-L2-01-cierre-financiero.md` y `Tablero-KPI-Kiran-cierre-9dic.xlsx`
 - Dependencias: E03-EQ-01, E03-EQ-02, E03-EQ-03
 
 **Descripción.** Completa el Excel financiero al corte de cierre. Registra gasto ejecutado frente a la base de US$ 18.810 y al techo aprobado de US$ 20.700, desviación, uso o no de la contingencia (US$ 1.890) y consumo de nube o API. Parte de lo ya informado el 19 de octubre (US$ 10.346, desviación de 0 %, contingencia sin uso, API en US$ 0) y no lo contradice, salvo un desvío posterior que quede documentado. Si E03-EQ-03 aprueba, rechaza o difiere C-05, el efecto en el techo y en el gasto queda visible.
@@ -274,7 +274,7 @@ La lámina 2 es una infografía o un esquema simple con logros, datos y cifras c
 
 - Responsable: Ari Araya
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Hecho — `evaluaciones/eva-03/ari/E03-L2-07-lectura-techo-direccion.md`
 - Dependencias: E03-EQ-03, E03-L2-01
 
 **Descripción.** Escribe una lectura corta de lo que el cierre financiero implica para dirección: techo aprobado, techo solicitado si corresponde, contingencia, regla de detención si la desviación supera el 10 %, y distinción entre gasto de puesta en marcha y gasto recurrente de operación. No declara un ahorro fijo en dólares que el acta no haya medido.
@@ -370,7 +370,7 @@ La lámina 3 reúne los resultados y las lecciones del equipo durante la gestió
 
 - Responsable: Ari Araya
 - Prioridad: Media
-- Estado: Pendiente
+- Estado: Hecho — `evaluaciones/eva-03/ari/E03-L3-06-recuadro-lecciones.md` (también en la lámina 3)
 - Dependencias: E03-L3-01
 
 **Descripción.** Escribe su lección aprendida como infraestructura y nube. Puede abordar el registro quincenal del gasto, la regla de detener trabajo no comprometido si la desviación supera el 10 %, la viabilidad del canal de asistencia o el control de topes de API, a partir de la retrospectiva y de su trabajo en el piloto.
@@ -456,7 +456,7 @@ La reunión comunica a las partes interesadas los hitos, las cifras y las leccio
 
 - Responsable: Ari Araya
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Hecho — `evaluaciones/eva-03/ari/E03-DEF-05-respuestas-reunion.md`
 - Dependencias: E03-L1-02, E03-L2-01, E03-L2-07, E03-L3-06
 
 **Descripción.** Prepara respuestas propias a las cuatro preguntas, con especial solidez en el balance financiero y en la integración de infraestructura. También estudia las lecciones del equipo y su aporte individual.
@@ -534,7 +534,7 @@ La reunión comunica a las partes interesadas los hitos, las cifras y las leccio
 
 - Responsable: Ari Araya
 - Prioridad: Media
-- Estado: Pendiente
+- Estado: Hecho — `evaluaciones/eva-03/ari/respaldo-sala.html` y `E03-PRE-04-respaldo-sala.md`
 - Dependencias: E03-L2-01, E03-L2-07
 
 **Descripción.** Deja lista una hoja o una captura del Excel financiero y, si corresponde, de la lectura de consumo de nube, para consultarla en la reunión si preguntan el detalle detrás de la infografía. No sustituye a la lámina 2.
