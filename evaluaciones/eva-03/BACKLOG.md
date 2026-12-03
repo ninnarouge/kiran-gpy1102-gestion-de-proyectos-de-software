@@ -144,7 +144,7 @@ La lámina 1 muestra, en un esquema tipo BPMN o en un mapa conceptual, cómo se 
 
 - Responsable: Skarlett Tropan
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Lista (`evaluaciones/eva-03/skarlett/E03-L1-03-ficha-impacto-traspaso.md`)
 - Dependencias: ninguna
 
 **Descripción.** Prepara una ficha del tramo de impacto y de la transición: indicadores e informe a patrocinadores, capacitación, taller y traspaso operativo. Este es el puente entre el piloto y la operación cotidiana del soporte local.
@@ -212,7 +212,7 @@ La lámina 2 es una infografía o un esquema simple con logros, datos y cifras c
 
 - Responsable: Skarlett Tropan
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Lista (`evaluaciones/eva-03/skarlett/E03-L2-03-calidad-y-tablero.md`)
 - Dependencias: E03-EQ-01, E03-EQ-02, E03-L2-04
 
 **Descripción.** Completa en el Excel de KPI la densidad de defectos del periodo (umbral de 5 o menos por cada 1.000 líneas cambiadas, cero defectos bloqueantes abiertos al corte), la coherencia de los semáforos y la sincronización entre Trello y el tablero. Recibe de Giannina los puntajes de contraparte y el estado de los hitos para dejar una lectura única de calidad y aceptación.
@@ -243,7 +243,7 @@ La lámina 2 es una infografía o un esquema simple con logros, datos y cifras c
 
 - Responsable: Skarlett Tropan
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Lista (`evaluaciones/eva-03/skarlett/laminas/index.html`)
 - Dependencias: E03-L2-01, E03-L2-02, E03-L2-03, E03-L2-04, E03-L2-06, E03-L2-07
 
 **Descripción.** Traduce las cifras de los cuatro a un esquema simple para dirección, soporte local y donantes. Incluye hitos (esperado frente a logrado), avance, gasto frente a techo, desviación, contingencia, puntajes, calidad, sprints, estado de los cambios y dos o tres áreas de éxito. Cada cifra lleva una lectura breve.
@@ -295,7 +295,7 @@ La lámina 3 reúne los resultados y las lecciones del equipo durante la gestió
 
 - Responsable: Skarlett Tropan (facilita; participan los cuatro)
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Borrador (`evaluaciones/eva-03/skarlett/E03-L3-01-retrospectiva.md`). Falta el visto bueno de los cuatro
 - Dependencias: conviene tener un borrador de las láminas 1 y 2, aunque puede agendarse en paralelo
 
 **Descripción.** Facilita una conversación breve del equipo sobre fortalezas, debilidades, lo que funcionó en el proceso de gestión (planificación, monitoreo, cambios, capacidad y comunicación) y los procedimientos que habría que mejorar. Deja notas escritas que alimentan el marco de la lámina 3 y las lecciones individuales.
@@ -355,7 +355,7 @@ La lámina 3 reúne los resultados y las lecciones del equipo durante la gestió
 
 - Responsable: Skarlett Tropan
 - Prioridad: Media
-- Estado: Pendiente
+- Estado: Lista (`evaluaciones/eva-03/skarlett/E03-L3-05-recuadro-lecciones.md`, pegado en la lámina 3)
 - Dependencias: E03-L3-01
 
 **Descripción.** Escribe su lección aprendida como calidad e impacto. Puede abordar medición de defectos, sincronización del tablero con Excel, aceptación de hitos, reportes a patrocinadores o capacitación, a partir de la retrospectiva y de su trabajo en el piloto.
@@ -441,7 +441,7 @@ La reunión comunica a las partes interesadas los hitos, las cifras y las leccio
 
 - Responsable: Skarlett Tropan
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: Lista (`evaluaciones/eva-03/skarlett/E03-DEF-04-respuestas-reunion.md`)
 - Dependencias: E03-L1-03, E03-L2-05, E03-L3-01, E03-L3-05
 
 **Descripción.** Prepara respuestas propias a las cuatro preguntas, con especial solidez en las lecciones del equipo y en la lectura de las métricas de cierre. También estudia la integración y su aporte individual.
@@ -490,7 +490,7 @@ La reunión comunica a las partes interesadas los hitos, las cifras y las leccio
 
 - Responsable: Giannina Guerrero y Skarlett Tropan (co-responsables; Nicolás y Ari revisan el contenido)
 - Prioridad: Alta
-- Estado: Pendiente
+- Estado: En curso. Lámina 2 lista (`evaluaciones/eva-03/skarlett/laminas/index.html`). Faltan el cierre conjunto de la lámina 3 y la revisión de Nicolás y Ari
 - Dependencias: E03-EQ-04, E03-L1-04, E03-L2-05, E03-L3-02
 
 **Descripción.** Pasan el contenido acordado a las tres láminas finales, con la línea gráfica de Kiran (azul navy, ámbar y la K). Giannina lidera la composición del mapa de la lámina 1. Skarlett lidera la de la infografía de la lámina 2. La lámina 3 la cierran entre las dos, respetando el marco grupal y los recuadros. Nicolás y Ari revisan que no se haya alterado el sentido de las cifras ni de los componentes.

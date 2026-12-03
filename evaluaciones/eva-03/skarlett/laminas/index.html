@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiran · Evaluación III · Lámina 2 · Skarlett Tropan</title>
+<style>
+@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:block;src:url('../../giannina/laminas/assets/fonts/IBMPlexMono-d196e8.woff2') format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:block;src:url('../../giannina/laminas/assets/fonts/IBMPlexMono-a7544c.woff2') format('woff2');}
+@font-face{font-family:'IBM Plex Sans';font-weight:400 600;font-display:block;src:url('../../giannina/laminas/assets/fonts/IBMPlexSans-a68a20.woff2') format('woff2');}
+@font-face{font-family:'Montserrat';font-weight:500 800;font-display:block;src:url('../../giannina/laminas/assets/fonts/Montserrat-e56e84.woff2') format('woff2');}
+:root{
+  --navy:#10263d; --navy-deep:#0a1520; --amber:#e59a24; --amber-ink:#8a5208;
+  --paper:#f7f3ea; --surface:#fbf8f2; --muted:#5a6b79;
+  --line:#d2c6b4; --line-soft:#e4d9c8; --tint:rgba(16,38,61,.045);
+  --ok-ink:#2c6650; --r:2px;
+  --shadow:0 1px 0 rgba(16,38,61,.04),0 18px 36px -28px rgba(16,38,61,.42);
+  --font-display:"Montserrat","Segoe UI",sans-serif;
+  --font-body:"IBM Plex Sans","Segoe UI",sans-serif;
+  --font-data:"IBM Plex Mono","Consolas",monospace;
+  --fit:1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--navy-deep);overflow:hidden}
+body{font-family:var(--font-body);color:var(--navy);-webkit-font-smoothing:antialiased}
+.deck{position:fixed;inset:0;display:grid;place-items:center}
+.slide{position:absolute;left:50%;top:50%;width:1920px;height:1080px;margin:-540px 0 0 -960px;transform:scale(var(--fit));background:var(--paper);display:block;overflow:hidden}
+.frame{position:absolute;inset:0;display:flex;flex-direction:column;padding:44px 80px 72px}
+.topline{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--muted);font:500 16px/1 var(--font-data);letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}
+.section-tag{display:inline-flex;align-items:center;gap:16px;color:var(--navy)}
+.section-tag::before{content:"";width:32px;height:2px;background:var(--amber)}
+.tl-right{display:inline-flex;align-items:center;gap:18px}
+.tl-k{width:26px;height:26px}
+h2{font:700 46px/1.12 var(--font-display);letter-spacing:-.026em;color:var(--navy);margin-bottom:26px}
+.presenter{position:absolute;left:88px;bottom:28px;color:rgba(16,38,61,.55);font:500 15px/1 var(--font-data);letter-spacing:.16em;text-transform:uppercase}
+.caption{margin-top:14px;color:var(--muted);font:400 16px/1.35 var(--font-body)}
+.capno{font-weight:600;color:var(--navy);margin-right:10px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--shadow);padding:22px 24px 20px;min-height:196px;display:flex;flex-direction:column}
+.stat .k{font:500 14px/1 var(--font-data);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.stat strong{display:block;margin-top:14px;font:700 48px/1 var(--font-display);letter-spacing:-.03em;color:var(--navy)}
+.stat strong em{font-style:normal;font-size:30px;letter-spacing:-.02em}
+.stat p{margin-top:auto;padding-top:12px;font:400 17px/1.35 var(--font-body);color:var(--muted)}
+.stat.lead{background:var(--navy);border-color:var(--navy)}
+.stat.lead .k{color:#c5d0d8}
+.stat.lead strong{color:#fbf8f2}
+.stat.lead p{color:#d7dfe5}
+
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.mini{display:flex;flex-direction:column;gap:8px;padding:18px 20px;background:var(--tint);border-radius:var(--r);border-top:3px solid var(--amber)}
+.mini b{font:700 24px/1.15 var(--font-display);letter-spacing:-.02em}
+.mini span{font:400 16px/1.35 var(--font-body);color:var(--muted)}
+.serie{margin-top:18px;display:grid;grid-template-columns:148px repeat(4,1fr);gap:12px;align-items:center}
+.serie .kick{font:500 13px/1.3 var(--font-data);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.serie div{background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--r);padding:12px 16px}
+.serie b{display:block;font:700 18px/1.2 var(--font-display)}
+.serie span{display:block;margin-top:2px;font:500 14px/1 var(--font-data);color:var(--muted)}
+
+.ok{margin-top:18px}
+.ok .kick{display:block;margin-bottom:10px;font:500 14px/1 var(--font-data);letter-spacing:.14em;text-transform:uppercase;color:var(--ok-ink)}
+.ok-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line-soft);border-left:4px solid var(--ok-ink);border-radius:var(--r);padding:16px 18px 14px}
+.card strong{display:block;font:700 20px/1.2 var(--font-display);margin-bottom:6px}
+.card p{font:400 16px/1.4 var(--font-body);color:#3d4f5e}
+
+.band{margin-top:18px;display:flex;gap:28px;align-items:center;padding:18px 22px;background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--r)}
+.band .kick{flex:0 0 240px;font:500 14px/1.35 var(--font-data);letter-spacing:.12em;text-transform:uppercase;color:var(--amber-ink)}
+.band p{font:400 17px/1.4 var(--font-body);color:var(--navy)}
+
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  html,body{overflow:visible;background:var(--paper);height:auto}
+  .deck{position:static;display:block}
+  .slide{position:relative;left:auto;top:auto;margin:0;transform:none}
+}
+</style>
+</head>
+<body>
+<main class="deck">
+<section class="slide" id="l2" aria-label="Lámina 2. Balance de cierre">
+  <div class="frame">
+    <div class="topline">
+      <span class="section-tag">02 · Cierre</span>
+      <span class="tl-right">Balance al 9 de diciembre de 2026<img src="../../giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span>
+    </div>
+    <h2>El piloto cerró donde el plan decía.</h2>
+    <div class="stats">
+      <article class="stat lead">
+        <span class="k">Hitos</span>
+        <strong>4 <em>en fecha</em></strong>
+        <p>19 oct, 9 nov, 4 dic y 9 dic. Puntaje escrito: 4 de 5, el 19 oct.</p>
+      </article>
+      <article class="stat">
+        <span class="k">Avance</span>
+        <strong>100 %</strong>
+        <p>Del plan del piloto, al traspaso.</p>
+      </article>
+      <article class="stat">
+        <span class="k">Gasto ejecutado</span>
+        <strong>US$ 18.810</strong>
+        <p>Igual a la base. Desviación 0 %.</p>
+      </article>
+      <article class="stat">
+        <span class="k">Calidad</span>
+        <strong>3<em> / 1.000</em></strong>
+        <p>Último real, el 19 oct. Umbral ≤ 5. Cero bloqueantes.</p>
+      </article>
+    </div>
+    <div class="row">
+      <div class="mini"><b>US$ 20.700</b><span>Techo vigente. No se redimensionó.</span></div>
+      <div class="mini"><b>US$ 1.890</b><span>Contingencia sin uso.</span></div>
+      <div class="mini"><b>US$ 0</b><span>API de modelo, de un tope de 120.</span></div>
+      <div class="mini"><b>C-05 diferido</b><span>El canal de asistencia no se construyó.</span></div>
+    </div>
+    <div class="serie">
+      <span class="kick">Gasto en el camino</span>
+      <div><b>US$ 10.346</b><span>19 oct · congelado</span></div>
+      <div><b>US$ 14.672</b><span>9 nov</span></div>
+      <div><b>US$ 18.434</b><span>4 dic</span></div>
+      <div><b>US$ 18.810</b><span>9 dic · cierre</span></div>
+    </div>
+    <div class="ok">
+      <span class="kick">Áreas de éxito</span>
+      <div class="ok-row">
+        <article class="card">
+          <strong>Aceptación</strong>
+          <p>El 19 de octubre cerró en el mínimo, 4 de 5. Los hitos siguientes quedaron en su fecha.</p>
+        </article>
+        <article class="card">
+          <strong>Costo</strong>
+          <p>El gasto acompañó al avance, de US$ 10.346 a US$ 18.810. La reserva no se abrió.</p>
+        </article>
+        <article class="card">
+          <strong>Calidad y cambios</strong>
+          <p>Lo medido quedó bajo el umbral. Seis solicitudes se evaluaron antes de construir.</p>
+        </article>
+      </div>
+    </div>
+    <div class="band">
+      <span class="kick">Fuera de esta ventana</span>
+      <p>Foto en el ticket, segundo punto de acopio, app para cada familia, lago de datos y modelo propio. Después del 19 de octubre no hay una densidad de defectos nueva: la celda queda en «sin base» y no es una alerta.</p>
+    </div>
+    <p class="caption"><span class="capno">Figura 2.</span>Cifras del tablero de KPI al 9 de diciembre de 2026. El corte del 19 de octubre no se reescribe.</p>
+  </div>
+  <p class="presenter">Skarlett Tropan</p>
+</section>
+</main>
+<script>
+(function(){
+  function fit(){
+    var s=Math.min(window.innerWidth/1920, window.innerHeight/1080);
+    document.documentElement.style.setProperty('--fit', String(s));
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>
