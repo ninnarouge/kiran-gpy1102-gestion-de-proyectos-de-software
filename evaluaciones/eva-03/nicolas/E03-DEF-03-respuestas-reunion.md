@@ -1,0 +1,44 @@
+# E03-DEF-03 · Respuestas de Nicolás Barra a las cuatro preguntas
+
+**Quién:** Nicolás Barra.
+**Para:** reunión de cierre con partes interesadas (9 de diciembre de 2026).
+
+Giannina abre y lidera la integración general. Tú sostienes **inventario, tickets y el estado de C-05 en lo técnico**. También debes poder responder las otras tres.
+
+---
+
+## 1. ¿Cómo se integra el software en la organización?
+
+**Respuesta.** El inventario es la base. Cada kit tiene comunidad, hogar y responsable; su estado puede ser activo, en falla o dado de baja. Un ticket nace desde un kit con falla y se asigna al técnico local. El reporte de impacto sale de ese mismo registro.
+
+**Ejemplo concreto.** Un kit en falla genera un ticket asignado al técnico. Cuando se repara, vuelve a activo. Si se da de baja, deja de contar en el informe.
+
+**Si piden más.** Qué queda fuera: app por familia, segundo punto de acopio, lago de datos completo.
+
+## 2. ¿Cuáles son las lecciones y las áreas de mejora?
+
+**Respuesta.** Tres puntos de la retrospectiva que tienen que ver con mi tramo:
+
+- El dato depende de quien no está a tiempo completo: sin la carga del técnico, el estado no es verdadero.
+- Trello y Excel pueden separarse. Sin export de Trello al corte, no se afirma un porcentaje de sprint.
+- Un canal nuevo se discute con techo antes de construirse (C-05).
+
+## 3. ¿Cuál es el balance de cierre y las áreas de éxito?
+
+**Respuesta.** Cierre al 9 de diciembre conforme a la línea base: avance 100 %, gasto igual a la base (US$ 18.810), techo sin mover (US$ 20.700), contingencia sin uso, API en US$ 0, C-05 diferido.
+
+**Lo que no digo.** Un porcentaje de sprint, si no tengo el export de Trello (E03-PRE-05). Tampoco una métrica de chatbot: no operó.
+
+**Si piden más.** El estado de integridad de kits solo lo cito si tengo el export del inventario al corte.
+
+## 4. ¿Cuál fue tu contribución al trabajo colectivo y qué aprendizajes destacas?
+
+**[PENDIENTE: lo completas tú.]** Debe reflejar tu trabajo real en inventario, tickets, sprints y C-05 en lo técnico, sin atribuirte el de los demás.
+
+---
+
+## Antes de la reunión
+
+- [ ] Respuesta 4 escrita.
+- [ ] Export de Trello al 9 de diciembre para la respuesta 3.
+- [ ] Ensayo: respondiste al menos una pregunta fuera de tu tramo principal.
