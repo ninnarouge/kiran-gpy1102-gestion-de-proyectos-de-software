@@ -28,6 +28,5 @@ En la lámina 02, los cuatro cortes y las barras cambian hitos, avance, gasto y 
 
 ## Qué todavía no está cerrado
 
-- El recuadro de Nicolás dice «Pendiente. La escribe él.»
-- Las tres columnas de lecciones salen del borrador de retrospectiva. Falta que los cuatro las confirmen.
-- Falta el ensayo y la revisión de los cuatro.
+- Las tres columnas de lecciones salen del borrador de retrospectiva. Falta confirmación final de los cuatro.
+- Falta el ensayo completo con tiempos y traspasos entre integrantes.

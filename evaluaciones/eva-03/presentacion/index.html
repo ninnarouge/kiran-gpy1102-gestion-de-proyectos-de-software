@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="es" class="stage-dark" data-resolution="landscape">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Kiran · Evaluación III · Equipo Kiran</title>
-    <style>
+<style>
       /* Tipografías locales (assets/fonts): el deck funciona sin conexión. */
       @font-face {
         font-family: 'IBM Plex Mono';
@@ -182,10 +182,10 @@
 #scene-lecciones .cols {flex:1 1 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;min-height:0}
 #scene-lecciones .col {display:flex;flex-direction:column;gap:14px}
 #scene-lecciones .col .kick {padding-bottom:14px;border-bottom:1px solid var(--line-soft);font-size:15px;letter-spacing:.1em;white-space:nowrap}
-#scene-lecciones .col.ok .kick {color:var(--ok-ink)}
-#scene-lecciones .col.ok .ki {color:var(--ok-ink)}
-#scene-lecciones .col.no .kick {color:var(--alert-ink)}
-#scene-lecciones .col.no .ki {color:var(--alert-ink)}
+#scene-lecciones .col.ok .kick {color:var(--navy)}
+#scene-lecciones .col.ok .ki {color:var(--navy)}
+#scene-lecciones .col.no .kick {color:var(--navy)}
+#scene-lecciones .col.no .ki {color:var(--navy)}
 #scene-lecciones .col.imp .kick {color:var(--amber-ink)}
 #scene-lecciones .guide {font:400 italic 17px/1.4 var(--font-body);color:#8693a0}
 #scene-lecciones .ln {display:block;height:0;border-bottom:1px dashed var(--line);margin-top:34px}
@@ -409,8 +409,8 @@
         top: 0; left: 0; right: 0;
         height: 4px;
       }
-      #scene-lecciones .col.ok::before { background: var(--ok-ink); }
-      #scene-lecciones .col.no::before { background: var(--alert-ink); }
+      #scene-lecciones .col.ok::before { background: var(--navy); }
+      #scene-lecciones .col.no::before { background: rgba(16, 38, 61, 0.35); }
       #scene-lecciones .col.imp::before { background: var(--amber); }
       #scene-lecciones .col .kick { padding-bottom: 10px; border-bottom: 1px solid var(--line-soft); white-space: normal; }
       #scene-lecciones .points { flex: 1 1 auto; justify-content: space-between; gap: 8px; margin: 0; }
@@ -520,9 +520,8 @@
       #scene-lecciones .points li, #scene-lecciones .res, #scene-lecciones .person { cursor: pointer; }
       #scene-lecciones .points li.is-on, #scene-lecciones .res.is-on, #scene-lecciones .person.is-on { outline: 2px solid var(--amber); outline-offset: 2px; }
       #scene-cifras .ki svg,
-      #scene-lecciones .ki svg,
       #scene-integracion .ki svg { stroke-width: 1.95; }
-      #scene-lecciones .kick .ki,
+      #scene-lecciones .ki svg { stroke-width: 1.75; }
       #scene-cifras .kick .ki {
         width: 24px;
         height: 24px;
@@ -531,18 +530,23 @@
         background: rgba(16, 38, 61, 0.08);
         box-shadow: inset 0 0 0 1px rgba(16, 38, 61, 0.12);
       }
-      #scene-lecciones .col.ok .kick .ki { background: rgba(44, 102, 80, 0.14); box-shadow: inset 0 0 0 1px rgba(44, 102, 80, 0.22); }
-      #scene-lecciones .col.no .kick .ki { background: rgba(147, 67, 47, 0.14); box-shadow: inset 0 0 0 1px rgba(147, 67, 47, 0.22); }
-      #scene-lecciones .col.imp .kick .ki { background: rgba(229, 154, 36, 0.2); box-shadow: inset 0 0 0 1px rgba(138, 82, 8, 0.22); }
+      #scene-lecciones .kick .ki {
+        width: 20px;
+        height: 20px;
+        padding: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+      }
       #scene-lecciones .res { position: relative; border-left: 3px solid rgba(229, 154, 36, 0.45); }
       #scene-lecciones .res .ki {
         flex: 0 0 auto;
-        width: 42px;
-        height: 42px;
-        padding: 8px;
+        width: 30px;
+        height: 30px;
+        padding: 0;
         border-radius: 50%;
-        background: linear-gradient(180deg, rgba(229, 154, 36, 0.24), rgba(229, 154, 36, 0.11));
-        box-shadow: inset 0 0 0 1px rgba(138, 82, 8, 0.18), 0 4px 12px rgba(16, 38, 61, 0.08);
+        background: rgba(229, 154, 36, 0.12);
+        box-shadow: inset 0 0 0 1px rgba(138, 82, 8, 0.14);
       }
       #scene-lecciones .points li { position: relative; padding-left: 28px; border-left: 0; }
       #scene-lecciones .points li::before {
@@ -556,13 +560,100 @@
         background: var(--amber);
         box-shadow: 0 0 0 3px rgba(229, 154, 36, 0.16);
       }
-      #scene-lecciones .col.ok .points li::before { background: var(--ok-ink); box-shadow: 0 0 0 3px rgba(44, 102, 80, 0.14); }
-      #scene-lecciones .col.no .points li::before { background: var(--alert-ink); box-shadow: 0 0 0 3px rgba(147, 67, 47, 0.14); }
-      #scene-lecciones .col.imp .points li::before { background: var(--amber-ink); box-shadow: 0 0 0 3px rgba(229, 154, 36, 0.18); }
+      #scene-lecciones .col.ok .points li::before { background: var(--navy); box-shadow: 0 0 0 3px rgba(16, 38, 61, 0.1); }
+      #scene-lecciones .col.no .points li::before { background: rgba(16, 38, 61, 0.4); box-shadow: 0 0 0 3px rgba(16, 38, 61, 0.08); }
+      #scene-lecciones .col.imp .points li::before { background: var(--amber); box-shadow: 0 0 0 3px rgba(229, 154, 36, 0.16); }
       #scene-cifras .e3x-kpi { border-top: 0; }
       #scene-cifras .e3x-kpi::before { height: 5px; background: linear-gradient(90deg, var(--amber), #f0bb62); }
       #scene-cifras .e3x-kpi .k { display: inline-flex; align-items: center; gap: 7px; }
-      #scene-cifras .e3x-kpi .k::before { width: 9px; height: 9px; margin-right: 0; box-shadow: 0 0 0 3px rgba(229, 154, 36, 0.18); }
+      #scene-cifras .e3x-kpi .k::before { display: none; }
+
+      /* Marcas Kiran: navy + paper + un acento ámbar (sin anillos ni verdes/rojos en placa) */
+      .ki-scene {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 auto;
+        width: 56px;
+        height: 56px;
+        color: var(--navy);
+        vertical-align: middle;
+      }
+      .ki-scene { will-change: transform, opacity; transform: translateZ(0); backface-visibility: hidden; contain: layout paint; }
+      .ki-scene .ks-plate, .ki-scene .ks-glow, .ki-scene .ks-accent { transform-box: view-box; transform-origin: 24px 24px; }
+      .ki-scene svg { display: block; width: 100%; height: 100%; overflow: visible; }
+      .ki-scene .ks-plate {
+        fill: #fff;
+        stroke: rgba(16, 38, 61, 0.14);
+        stroke-width: 1.25;
+      }
+      .ki-scene .ks-glow { fill: rgba(229, 154, 36, 0.14); opacity: 0; }
+      .ki-scene .ks-draw > * {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.9;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        vector-effect: non-scaling-stroke;
+        stroke-dasharray: none;
+        stroke-dashoffset: var(--kdo, 0px);
+      }
+      .ki-scene .ks-accent {
+        fill: var(--amber);
+        stroke: none;
+        opacity: 0.92;
+      }
+      /* Variantes semánticas: misma placa paper; solo el trazo cambia de tinta */
+      .ki-scene.is-ok { color: var(--navy); }
+      .ki-scene.is-ok .ks-accent { fill: var(--amber); opacity: 0.95; }
+      .ki-scene.is-no { color: var(--navy); }
+      .ki-scene.is-no .ks-accent { fill: rgba(16, 38, 61, 0.18); opacity: 1; }
+      .ki-scene.is-imp { color: var(--navy); }
+      .ki-scene.is-imp .ks-accent { fill: var(--amber); opacity: 0.95; }
+      .ki-scene.is-mute { color: rgba(16, 38, 61, 0.55); }
+      .ki-scene.is-mute .ks-plate {
+        fill: #f7f4ee;
+        stroke: rgba(16, 38, 61, 0.16);
+        stroke-dasharray: 3.2 2.8;
+      }
+      .ki-scene.is-mute .ks-accent { fill: rgba(16, 38, 61, 0.12); opacity: 1; }
+      .ki-scene.is-mute .ks-glow { fill: rgba(16, 38, 61, 0.06); }
+
+      #scene-cifras .e3x-kpi { padding-right: 88px; }
+      #scene-cifras .e3x-kpi .ki-scene {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        width: 64px;
+        height: 64px;
+      }
+      #scene-cifras .e3x-kpi.is-none .ki-scene { color: rgba(16, 38, 61, 0.5); }
+
+      #scene-lecciones .res .ki-scene {
+        width: 68px;
+        height: 68px;
+        margin-right: 8px;
+      }
+      #scene-lecciones .res .ki { display: none; }
+      #scene-lecciones .col .kick {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      #scene-lecciones .col .kick .ki-scene {
+        width: 34px;
+        height: 34px;
+      }
+      #scene-lecciones .col .kick .ki { display: none; }
+      #scene-lecciones .col.ok .ki-scene,
+      #scene-lecciones .col.no .ki-scene,
+      #scene-lecciones .col.imp .ki-scene { color: var(--navy); }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ki-scene .ks-draw > * { stroke-dashoffset: 0 !important; stroke-dasharray: none !important; }
+        .ki-scene .ks-glow { opacity: 0.25 !important; }
+      }
       #scene-cifras .e3x-facts div { border-top-width: 4px; }
       #scene-cifras .e3x-facts .ix {
         display: inline-flex;
@@ -581,8 +672,139 @@
         background: linear-gradient(180deg, transparent 62%, rgba(16, 38, 61, 0.32));
         pointer-events: none;
       }
-      #scene-lecciones .person.filled { box-shadow: 0 8px 20px rgba(229, 154, 36, 0.12); }
+      #scene-lecciones .person.filled { box-shadow: none; }
       #scene-lecciones .person:not(.filled) { box-shadow: inset 0 0 0 1px rgba(16, 38, 61, 0.06); }
+      #scene-lecciones .person {
+        justify-content: flex-start;
+        gap: 7px;
+        padding: 12px 16px 12px 14px;
+        background: #fff;
+        border: 1px solid var(--line-soft);
+        border-left: 4px solid var(--navy);
+      }
+      #scene-lecciones .person.filled {
+        background: #fff;
+        border: 1px solid var(--line-soft);
+        border-left: 4px solid var(--navy);
+      }
+      #scene-lecciones .person .who {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 10px;
+        width: 100%;
+      }
+      #scene-lecciones .person .who .ix {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 28px;
+        height: 18px;
+        padding: 0 6px;
+        border-radius: 999px;
+        background: rgba(229, 154, 36, 0.16);
+        color: var(--amber-ink);
+        font: 500 11px/1 var(--font-data);
+        letter-spacing: .06em;
+      }
+      #scene-lecciones .person .who strong {
+        font-size: 16px;
+        letter-spacing: -0.02em;
+      }
+      #scene-lecciones .person .who > span:last-child {
+        margin-left: auto;
+        letter-spacing: .06em;
+        text-align: right;
+      }
+      #scene-lecciones .person .lesson {
+        margin: 0;
+        color: var(--navy);
+        font: 600 16.5px/1.28 var(--font-display);
+        letter-spacing: -0.02em;
+      }
+      #scene-lecciones .person .proof {
+        margin: 0;
+        padding-top: 6px;
+        border-top: 1px solid var(--line-soft);
+        color: #3d4f5e;
+        font: 400 14px/1.35 var(--font-body);
+      }
+      #scene-lecciones .person .proof b {
+        display: block;
+        margin-bottom: 3px;
+        color: var(--amber-ink);
+        font: 500 11px/1 var(--font-data);
+        font-weight: 500;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+      #scene-lecciones .people { transition: grid-template-rows .42s cubic-bezier(.2, .7, .2, 1); }
+      #scene-lecciones .person { overflow: hidden; min-height: 0; }
+      #scene-lecciones .person .full { display: none; }
+      #scene-lecciones .person .more {
+        margin-top: auto;
+        color: var(--amber-ink);
+        font: 500 11px/1 var(--font-data);
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+      #scene-lecciones .people.is-open .person.is-rest .lesson,
+      #scene-lecciones .people.is-open .person.is-rest .proof,
+      #scene-lecciones .people.is-open .person.is-rest .full,
+      #scene-lecciones .people.is-open .person.is-rest .more,
+      #scene-lecciones .people.is-open .person.is-rest .who > span:last-child { display: none; }
+      #scene-lecciones .people.is-open .person.is-rest { justify-content: center; padding-top: 8px; padding-bottom: 8px; }
+      #scene-lecciones .people.is-open .person.is-open {
+        border-left-color: var(--amber);
+        background: #fffaf0;
+      }
+      #scene-lecciones .people.is-open .person.is-open .proof,
+      #scene-lecciones .people.is-open .person.is-open .more { display: none; }
+      #scene-lecciones .people.is-open .person.is-open .full {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 2px;
+      }
+      #scene-lecciones .person .full div {
+        min-height: 0;
+        padding: 10px 12px;
+        background: rgba(255, 255, 255, .72);
+        border-top: 2px solid var(--amber);
+      }
+      #scene-lecciones .person .full b {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 6px;
+        color: var(--amber-ink);
+        font: 500 11px/1 var(--font-data);
+        font-weight: 500;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+      #scene-lecciones .person .full .ki-scene {
+        display: inline-flex;
+        flex: 0 0 26px;
+        width: 26px;
+        height: 26px;
+        filter: none;
+      }
+      #scene-lecciones .person .full .ki-scene svg {
+        width: 26px;
+        height: 26px;
+        flex: 0 0 26px;
+      }
+      #scene-lecciones .person .full span {
+        display: block;
+        color: #24384a;
+        font: 400 15px/1.35 var(--font-body);
+        letter-spacing: 0;
+        text-align: left;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #scene-lecciones .people { transition: none; }
+      }
       #scene-integracion .int-meta { display: grid; grid-template-columns: 1.2fr .8fr; gap: 14px; margin-top: 12px; }
       #scene-integracion .int-meta .pane { background: rgba(255,255,255,.88); border: 1px solid var(--line-soft); border-radius: 2px; box-shadow: var(--shadow); padding: 12px 14px; }
       #scene-integracion .int-meta .kick { display: block; margin-bottom: 8px; font: 500 12px/1 var(--font-data); letter-spacing: .14em; text-transform: uppercase; color: var(--navy); }
@@ -636,6 +858,63 @@
         height: 3px;
         background: rgba(16, 38, 61, 0.75);
       }
+      #scene-integracion .tool[data-zoom] { cursor: zoom-in; }
+      #scene-integracion .tool[data-zoom]::after {
+        content: "";
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--amber);
+        box-shadow: 0 0 0 3px rgba(229, 154, 36, 0.28);
+      }
+      #scene-integracion .tool .zoom-hint { right: 22px; bottom: 6px; padding: 3px 7px; font-size: 10px; }
+      .kiran-lightbox .lb-panel {
+        width: min(980px, 92vw);
+        max-height: calc(100vh - 170px);
+        overflow: auto;
+        padding: 28px 32px 22px;
+        background: #f7f3ea;
+        color: #10263d;
+        border-radius: 4px;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      }
+      .kiran-lightbox .lb-panel .ev-k {
+        margin: 0 0 8px;
+        color: #8a5208;
+        font: 500 12px/1 "IBM Plex Mono", ui-monospace, monospace;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+      }
+      .kiran-lightbox .lb-panel h3 {
+        margin: 0 0 16px;
+        font: 700 28px/1.15 "Montserrat", "Segoe UI", sans-serif;
+        letter-spacing: -0.03em;
+      }
+      .kiran-lightbox .lb-panel table { width: 100%; border-collapse: collapse; }
+      .kiran-lightbox .lb-panel th,
+      .kiran-lightbox .lb-panel td {
+        padding: 10px 12px;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid #e4d9c8;
+        font: 400 15px/1.35 "IBM Plex Sans", "Segoe UI", sans-serif;
+      }
+      .kiran-lightbox .lb-panel th {
+        color: #5a6b79;
+        font: 500 12px/1 "IBM Plex Mono", ui-monospace, monospace;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+      }
+      .kiran-lightbox .lb-panel td:first-child { font-weight: 600; }
+      .kiran-lightbox .lb-panel .ev-note {
+        margin: 14px 0 0;
+        color: #3d4f5e;
+        font: 400 14px/1.4 "IBM Plex Sans", "Segoe UI", sans-serif;
+      }
+      #int-cambios { display: none; }
       #scene-integracion .node {
         box-shadow: 0 12px 26px rgba(16, 38, 61, 0.08);
       }
@@ -762,8 +1041,111 @@
       #scene-cifras .e3x-rule {
         border-left: 4px solid var(--amber);
       }
+      #scene-cifras .e3x-kpi { min-height: 132px; padding: 12px 80px 10px 16px; }
+      #scene-cifras .e3x-kpi strong { font-size: 34px; }
+      #scene-cifras .e3x-kpi p { padding-top: 8px; font-size: 14px; }
+      #scene-cifras .e3x-serie { margin-top: 10px; padding: 8px 16px 8px; }
+      #scene-cifras .e3x-step { grid-template-rows: 64px auto auto; }
+      #scene-cifras .e3x-step i { height: calc(var(--p) * 0.6px); }
+      #scene-cifras .e3x-facts { margin-top: 10px; }
+      #scene-cifras .e3x-facts div { padding: 8px 14px; }
+      #scene-cifras .e3x-cmp {
+        margin-top: 10px;
+        background: #fff;
+        border: 1px solid var(--line-soft);
+        border-radius: 2px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+      #scene-cifras .e3x-cmp-h {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+        padding: 8px 16px;
+        border-bottom: 1px solid var(--line-soft);
+      }
+      #scene-cifras .e3x-cmp-h .kick {
+        font: 500 12px/1 var(--font-data);
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        color: var(--navy);
+      }
+      #scene-cifras .e3x-cmp-h span:last-child {
+        font: 500 13px/1.2 var(--font-data);
+        color: var(--amber-ink);
+      }
+      #scene-cifras .e3x-cmp table { width: 100%; border-collapse: collapse; }
+      #scene-cifras .e3x-cmp th,
+      #scene-cifras .e3x-cmp td {
+        padding: 6px 16px;
+        text-align: left;
+        vertical-align: middle;
+        border-bottom: 1px solid var(--line-soft);
+      }
+      #scene-cifras .e3x-cmp tr:last-child th,
+      #scene-cifras .e3x-cmp tr:last-child td { border-bottom: 0; }
+      #scene-cifras .e3x-cmp thead th {
+        padding-top: 7px;
+        padding-bottom: 7px;
+        background: #f8f4eb;
+        color: var(--muted);
+        font: 500 12px/1 var(--font-data);
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+      #scene-cifras .e3x-cmp tbody th {
+        width: 16%;
+        color: var(--navy);
+        font: 600 16px/1.2 var(--font-display);
+      }
+      #scene-cifras .e3x-cmp td:nth-child(2),
+      #scene-cifras .e3x-cmp td:nth-child(3) {
+        width: 18%;
+        color: var(--navy);
+        font: 700 18px/1.15 var(--font-display);
+        letter-spacing: -.02em;
+        font-variant-numeric: tabular-nums;
+      }
+      #scene-cifras .e3x-cmp td:nth-child(4) {
+        color: #24384a;
+        font: 400 15px/1.3 var(--font-body);
+      }
+      #scene-cifras .e3x-cmp tr.is-gap td:nth-child(3) {
+        color: var(--muted);
+        background: repeating-linear-gradient(135deg, rgba(16, 38, 61, .045) 0 1px, transparent 1px 8px);
+      }
+      #scene-cifras .e3x-verdicts {
+        margin-top: 10px;
+        display: grid;
+        grid-template-columns: 1.15fr 1fr 1.15fr;
+        gap: 12px;
+      }
+      #scene-cifras .e3x-verdicts article {
+        padding: 8px 14px 10px;
+        background: #fff;
+        border: 1px solid var(--line-soft);
+        border-top: 4px solid var(--ok-ink);
+        border-radius: 2px;
+      }
+      #scene-cifras .e3x-verdicts .kick {
+        display: block;
+        margin-bottom: 4px;
+        font: 500 12px/1 var(--font-data);
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+      #scene-cifras .e3x-verdicts .is-ok .kick { color: var(--ok-ink); }
+      #scene-cifras .e3x-verdicts .is-gap {
+        border-top-color: #8d99a4;
+        background: repeating-linear-gradient(135deg, rgba(16, 38, 61, .04) 0 1px, transparent 1px 9px), #fbf8f2;
+      }
+      #scene-cifras .e3x-verdicts .is-gap .kick { color: var(--muted); }
+      #scene-cifras .e3x-verdicts p { margin: 0; font: 400 14px/1.3 var(--font-body); color: #24384a; }
+      #scene-cifras .e3x-rule { margin-top: 10px; padding: 10px 16px; }
+      #scene-cifras .caption { margin-top: 6px; }
 
-    </style>
+</style>
     <script src="../../eva-02/presentacion/assets/gsap.min.js"></script>
     <style>
 
@@ -4994,7 +5376,7 @@
       .stage-backdrop .bd-paper { background: radial-gradient(ellipse 70% 55% at 84% 30%, rgba(229, 154, 36, 0.06), transparent 60%), linear-gradient(180deg, #f6f1e7 0%, #f1eadd 100%); }
       .ki { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; flex: 0 0 auto; width: 26px; height: 26px; margin-right: 12px; vertical-align: -5px; color: var(--amber-ink); }
       .ki svg { display: block; flex: 1 1 auto; width: 100%; height: 100%; min-width: 0; overflow: visible; }
-      .ki svg > *, .v3-mark > * { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; }
+      .ki svg > *, .v3-mark > * { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: none; stroke-dashoffset: var(--kdo, 0px); }
       .v3-mark > * { stroke: inherit; }
       .v3-mark.ok > * { stroke: var(--c-ok); }
       .v3-mark.no > * { stroke: var(--amber-ink); }
@@ -5030,7 +5412,7 @@
       /* 12 · opción B en navy apagado */
       .v3-opt.b .v3-kicker .ki { color: var(--muted); }
       @media (prefers-reduced-motion: reduce) {
-        .ki svg > *, .v3-mark > * { stroke-dashoffset: 0 !important; }
+        .ki svg > *, .v3-mark > * { stroke-dashoffset: 0 !important; stroke-dasharray: none !important; }
       }
 
       /* v9 · presentador en cada lámina */
@@ -5142,9 +5524,17 @@
           stage.innerHTML = "";
           stage.style.width = stage.style.height = "";
           var src = target.getAttribute("data-zoom-src");
+          var panelId = target.getAttribute("data-zoom-panel");
+          var panel = panelId ? document.getElementById(panelId) : null;
           var img = target.tagName === "IMG" ? target : target.querySelector("img");
           var caption = target.getAttribute("data-zoom-caption") || (img && img.alt) || "";
-          if (src || img) {
+          if (panel) {
+            var sheet = panel.cloneNode(true);
+            sheet.removeAttribute("id");
+            sheet.hidden = false;
+            sheet.classList.add("lb-panel");
+            stage.appendChild(sheet);
+          } else if (src || img) {
             var big = new Image();
             big.src = src || img.currentSrc || img.src;
             big.alt = caption;
@@ -5168,7 +5558,7 @@
             clone.style.marginTop = -target.offsetHeight / 2 + "px";
             stage.appendChild(clone);
           }
-          var m = caption.match(/^(Figura \d+\.)\s*(.*)$/);
+          var m = caption.match(/^(Figura \d+[a-z]?\.)\s*(.*)$/);
           cap.innerHTML = "";
           if (m) { var b = document.createElement("b"); b.textContent = m[1]; cap.appendChild(b); cap.appendChild(document.createTextNode(m[2])); }
           else cap.textContent = caption;
@@ -5230,8 +5620,8 @@
         window.__kiranLightbox = { open: open, close: close, isOpen: isOpen };
       })();
     </script>
-  </head>
-  <body>
+</head>
+<body>
     <div class="kn-loader" id="kn-loader" aria-hidden="true">
       <div class="kn-loader-mark">
         <svg viewBox="40 18 168 204" focusable="false">
@@ -5248,23 +5638,23 @@
   "slides": [
     {
       "sceneId": "cover",
-      "notes": "Giannina · 0:40. Buenas tardes. Somos el Equipo Kiran: Giannina Guerrero, Nicolás Barra, Ari Araya y Skarlett Tropan. Esta es la reunión de cierre del piloto. Kiran ordena el soporte de los kits solares: inventario, tablero, tickets e informe. El piloto va del 14 de septiembre al 9 de diciembre, con techo de US$ 20.700. Hoy les mostramos cómo quedó integrado, con qué cifras cerramos y qué aprendimos."
+      "notes": "Giannina y Nicolás · 0:40. Buenas tardes. Somos el Equipo Kiran: Giannina Guerrero, Nicolás Barra, Ari Araya y Skarlett Tropan. Esta es la reunión de cierre del piloto. El periodo fue del 14 de septiembre al 9 de diciembre y el techo vigente fue US$ 20.700. En esta reunión mostraremos integración del proyecto, balance de cierre con métricas y lecciones aplicables a próximos proyectos."
     },
     {
       "sceneId": "integracion",
-      "notes": "Giannina · 1:30. Kiran no instala paneles. Deja visible el kit, la falla y el informe. El técnico carga el estado, activo, en falla o de baja, por lote si no hay señal. Eso entra al inventario. El tablero muestra lo que está caído. El ticket nace de esa falla y se asigna al soporte local. La prueba en terreno confirma que el informe no cuenta un kit fantasma. Dirección decide con el tablero. Los donantes reciben el reporte, no la base de hogares. Los hogares no usan la aplicación. El 9 de diciembre es la frontera: guía, taller y traspaso. Cuando el técnico atiende tickets todos los días, eso ya es operación. La base técnica son roles de acceso, datos mínimos y un ambiente de piloto distinto del de pruebas. La leyenda distingue flujo operativo, control y validación. El riesgo de integración era que terreno, tablero e informe dijeran cosas distintas; se controló con una sola fuente, validación y traspaso formal. El canal de asistencia no está en este flujo. Quedó diferido."
+      "notes": "Giannina y Nicolás · 1:30. Kiran no instala paneles. Ordena gestión de inventario, tablero, tickets e informe en una secuencia coherente con la organización. Flujo: terreno registra estado del kit, el tablero prioriza, nace ticket, se valida en terreno y se reporta. Nicolás refuerza la regla técnica: sin estado verdadero del kit, ticket y reporte pierden valor. Control: dirección decide con datos y no con supuestos. Frontera de cierre: el 9 de diciembre se realiza guía, taller y traspaso; desde ahí es operación diaria, no proyecto. Riesgo de integración: que terreno, tablero e informe digan cosas distintas. Respuesta aplicada: una sola fuente de cifras, validación operativa y traspaso formal. Los cuatro controles de la lámina se amplían al hacer clic: Gantt, Trello del 19 oct, Excel del 19 oct y el registro de cambios. El canal de asistencia C-05 no entra en esta ventana, queda diferido."
     },
     {
       "sceneId": "cifras",
-      "notes": "Skarlett · 1:30. El selector de cortes está en 9 de diciembre. Si piden otro día, se cambia ahí. Al 9 de diciembre el piloto está donde el plan decía. Cuatro hitos en fecha: 19 de octubre, 9 de noviembre, 4 de diciembre y 9 de diciembre. El único puntaje escrito es 4 de 5, el 19 de octubre, justo el mínimo. Avance, 100 % de la línea base. Gasto, US$ 18.810, igual a la base, desviación 0 %. La regla de desvío es real menos plan, dividido por plan. El camino fue 10.346, 14.672, 18.434 y 18.810. Techo vigente, US$ 20.700. Contingencia de US$ 1.890 sin uso. API en US$ 0, de un tope de 120. Calidad: 3 defectos por cada 1.000 líneas el 19 de octubre, menores y corregidos, cero bloqueantes. Noviembre y diciembre no tienen una densidad nueva: la celda queda en sin base, y eso no es una alerta. C-05 no se construyó. El balance es este: plazo y costo cerraron según línea base, el control de cambios evitó meter trabajo fuera de alcance y la debilidad del cierre es que calidad solo tiene un corte real. No hay porcentaje de sprint al cierre porque no hay un export de Trello a esa fecha."
+      "notes": "Skarlett y Ari · 1:40. El selector parte en el 9 de diciembre y puede mostrar cada corte. La tabla compara plan y real. Lectura de cierre: cuatro hitos en fecha, avance 100 % y gasto US$ 18.810, igual a la base, desviación 0 %. Regla usada: desviación igual a real menos plan, dividido por plan. Camino de gasto: 10.346, 14.672, 18.434 y 18.810. Techo vigente US$ 20.700, contingencia US$ 1.890 sin uso, API US$ 0 de 120. Calidad: único real escrito el 19 de octubre, 3 por 1.000, menores y corregidos, cero bloqueantes; en noviembre y diciembre la celda queda sin base. Control de cambios: seis solicitudes evaluadas. C-05 pidió techo de US$ 21.040, no se autorizó y quedó diferido. Balance crítico: se sostiene línea base de plazo y costo, con debilidad en continuidad de medición de calidad. No se informa porcentaje de sprint al cierre porque no existe export de Trello al 9 de diciembre."
     },
     {
       "sceneId": "lecciones",
-      "notes": "Equipo · 1:20. Tres fortalezas. Una sola fuente de cifras: el 19 de octubre no se reescribió. El cambio se evalúa antes de construir, y C-05 no entró sin techo. Lo que no cabe en el sprint vuelve al backlog. Tres debilidades. Dirigir y construir el tablero cayó en la misma persona. La calidad se midió una vez. Sin export de Trello al 9 de diciembre no afirmamos un porcentaje de sprint. El procedimiento para el próximo proyecto: antes del review, Project Libre, Trello y Excel dicen lo mismo ese día. Si no hay medición, la celda dice sin base. La carga por rol y el tope de nube van en la solicitud, antes de construir. Abajo ya queda la mejora en formato verificable: acción, responsable y evidencia. Giannina deja como foco que calidad y cambios se corrigen durante el desarrollo, no al final. Nicolás agrega una regla técnica clave: primero asegurar integridad del inventario y recién después construir vista o abrir cambios nuevos. Skarlett cierra calidad el mismo día que el gasto. Ari deja el tope de nube y la regla del 10 % en la solicitud. Esta versión ya incorpora el bloque de Nicolás."
+      "notes": "Equipo · 2:00. Primero, lectura grupal. Fortalezas: una fuente de cifras, cambio evaluado antes de construir y control de backlog para no alargar fecha. Debilidades: concentración de carga en una persona, una sola medición de calidad y ausencia de export Trello al corte final. Mejora aplicada: compromisos verificables con responsable y evidencia. Luego, aporte individual. Giannina: calidad y cambios se gestionan durante el desarrollo, no al final. Nicolás: sin integridad de inventario, ticket y reporte pierden valor; primero estado verdadero del kit, después vista o cambio nuevo. Skarlett: calidad se cierra el mismo día que costo; si no hay medición, la celda queda sin base. Ari: ningún cambio entra sin techo, carga y capacidad definidos. Cierre de lámina: estas lecciones quedan como regla para el próximo proyecto y para la siguiente línea base."
     },
     {
       "sceneId": "close",
-      "notes": "Giannina · 0:30. El piloto cerró el 9 de diciembre donde el plan decía. El techo sigue en US$ 20.700 y el canal de asistencia quedó para una segunda fase. Quedamos atentos a sus preguntas."
+      "notes": "Ari y Giannina · 0:30. El piloto cerró el 9 de diciembre donde el plan decía. Techo vigente US$ 20.700, sin uso de contingencia y con C-05 diferido como segunda fase. El aprendizaje principal es sostener integración, cambios y calidad con evidencia de corte. Quedamos atentos a sus preguntas."
     }
   ],
   "slideSequences": []
@@ -5372,36 +5762,52 @@
     <div id="scene-integracion" class="scene" data-composition-id="integracion" data-start="8" data-duration="8" data-width="1920" data-height="1080">
       <section class="clip" data-start="8" data-duration="8" data-track-index="1">
         <div class="scene-bg"></div>
-        <div class="frame">
+  <div class="frame">
     <div class="topline"><span class="section-tag">01 · Integración</span><span class="tl-right">Gestión de la integración del proyecto<img src="../giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
     <h2 id="integracion-title">Kiran une el terreno con las decisiones de la empresa social.</h2>
     <div class="map" id="int-map">
       <div class="lab" style="top:0px;height:104px"><strong>Dirección del proyecto</strong><span>1 · Control</span></div><div class="lab" style="top:140px;height:150px"><strong>Terreno</strong><span>Soporte y técnico local</span></div><div class="lab core" style="top:334px;height:170px"><strong>Kiran</strong><span>Software del piloto</span></div><div class="lab" style="top:548px;height:118px"><strong>Organización</strong><span>Quién decide y recibe</span></div><div class="lab" style="top:694px;height:54px"><strong>Base técnica</strong></div>
       <svg class="wires" viewBox="0 0 1744 748" width="1744" height="748" aria-hidden="true"><defs><marker id="m-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#10263d"/></marker><marker id="m-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e59a24"/></marker></defs><path class="a amb thick" d="M491 419.0 L523 419.0" marker-end="url(#m-amber)"/><path class="a amb thick" d="M796 419.0 L828 419.0" marker-end="url(#m-amber)"/><path class="a amb thick" d="M1101 419.0 L1133 419.0" marker-end="url(#m-amber)"/><path class="a amb thick" d="M1406 419.0 L1442 419.0" marker-end="url(#m-amber)"/><path class="a" d="M356.5 292 L356.5 328" marker-end="url(#m-navy)"/><path class="a" d="M661.5 332 L661.5 296" marker-end="url(#m-navy)"/><path class="a" d="M932.5 332 L932.5 296" marker-end="url(#m-navy)"/><path class="a" d="M1000.5 292 L1000.5 328" marker-end="url(#m-navy)"/><path class="a" d="M1271.5 292 L1271.5 328" marker-end="url(#m-navy)"/><path class="a" d="M661.5 506 L661.5 542" marker-end="url(#m-navy)"/><path class="a dash" d="M966.5 506 L966.5 542" marker-end="url(#m-navy)"/><path class="a" d="M1271.5 506 L1271.5 542" marker-end="url(#m-navy)"/><path class="a amb dash" d="M212 52.0 H200 V419.0 H218" marker-end="url(#m-amber)"/><path class="a navy thick" d="M1492 506 L1492 542" marker-end="url(#m-navy)"/><path class="frontier" d="M1448 526.0 H1744"/></svg>
-      <div class="tool" style="left:224px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17"/><path d="M6.5 7h8"/><path d="M9 12h9.5"/><path d="M12 17h6"/></svg></i><div><strong>Project Libre</strong><span>Fechas, ruta crítica e hitos</span></div></div><div class="tool" style="left:529px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M9.2 4v16"/><path d="M14.8 4v16"/><path d="M5.6 8h1.6"/><path d="M11.2 8h1.6"/><path d="M11.2 11.5h1.6"/><path d="M16.8 8h1.6"/></svg></i><div><strong>Trello</strong><span>Sprint, trabajo en curso y bloqueos</span></div></div><div class="tool" style="left:834px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17"/><path d="M3.5 14.5h17"/><path d="M9.5 4v16"/></svg></i><div><strong>Excel financiero</strong><span>Gasto quincenal e indicadores</span></div></div><div class="tool" style="left:1139px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><path d="M6 8v3a4 4 0 0 0 4 4h8"/><path d="M15 12l3 3-3 3"/><path d="M6 8v12"/></svg></i><div><strong>Registro de cambios</strong><span>Evaluado antes de construir</span></div></div><div class="lane-band ctl" style="left:212px;top:0px;width:1208px;height:104px"></div><div class="hitos" style="left:1448px;top:0px;width:296px;height:104px"><span class="k"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.5l-2.4 4 2.4 4H5.5"/></svg></i>Hitos cumplidos</span><div class="hrow"><em>19 oct</em><em>9 nov</em><em>4 dic</em><em class="end">9 dic</em></div></div><div class="node field" style="left:224px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Registra el estado del kit</strong></div><p>Activo, en falla o de baja. Carga por lotes cuando no hay señal.</p></div><div class="node field" style="left:529px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Prioriza lo que está caído</strong></div><p>El soporte local ve cada kit y su estado en el tablero.</p></div><div class="node field" style="left:834px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Atiende el ticket asignado</strong></div><p>El técnico va al kit en falla y registra el cierre.</p></div><div class="node field" style="left:1139px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Valida los datos en terreno</strong></div><p>La prueba en terreno confirma lo que llega al informe.</p></div><div class="node core" style="left:224px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">2</b><strong>Inventario de kits</strong></div><p>Cada kit con hogar, responsable y estado. La baja lo saca del activo.</p></div><div class="node core" style="left:529px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">3</b><strong>Tablero operativo</strong></div><p>Vista general y por kit, con los indicadores de la comunidad.</p></div><div class="node core" style="left:834px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">4</b><strong>Tickets y mantención</strong></div><p>El ticket nace de un kit en falla y se asigna al soporte local.</p></div><div class="node core" style="left:1139px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">5</b><strong>Impacto y reportes</strong></div><p>Indicadores e informe exportable con datos de operación real.</p></div><div class="node org" style="left:224px;top:548px;width:570px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12.5" rx="2"/><path d="M8.5 7V5h7v2"/><path d="M3.5 12.5h17"/></svg></i><strong>Dirección de la empresa social</strong></div><p>Decide dónde intervenir con un inventario vivo, sin kits fantasma.</p></div><div class="node org ind" style="left:834px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11l8-6.8 8 6.8"/><path d="M6.2 9.4V20h11.6V9.4"/><path d="M10 20v-5.2h4V20"/></svg></i><strong>Hogares</strong></div><p>Menos horas sin energía cuando la mantención se prioriza.</p></div><div class="node org" style="left:1139px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg></i><strong>Inversores y donantes</strong></div><p>Reciben un informe que se sostiene en la operación.</p></div><div class="base" style="left:224px;top:694px;width:1180px;height:54px"><b class="n-num sm">6</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6.3z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg></i><strong>Privacidad, accesos y despliegue</strong><span>Roles de acceso</span><span>Datos mínimos del hogar</span><span>Ambiente en la nube</span></div><div class="node trans" style="left:1448px;top:140px;width:296px;height:364px"><div class="n-head"><b class="n-num">7</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 6.2a3.2 3.2 0 0 1 0 5.6"/><path d="M17.5 14.4a5.5 5.5 0 0 1 3 5.1"/></svg></i><strong>Capacitación y traspaso</strong></div><ol class="tl"><li><strong>Material</strong><span>Guía breve para el soporte local.</span></li><li><strong>Taller</strong><span>Uso del tablero y de los tickets en la comunidad.</span></li><li><strong>Traspaso operativo</strong><span>La empresa social queda a cargo de Kiran.</span></li></ol></div><div class="node ops" style="left:1448px;top:548px;width:296px;height:200px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.6 4.2v3.6H16"/><path d="M9.3 12.2l1.9 1.9 3.6-3.8"/></svg></i><strong>Operación</strong></div><p>El técnico atiende tickets todos los días. Desde aquí es operación, no proyecto.</p></div>
+      <div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/gantt-kiran-projectlibre.png" data-zoom-caption="Figura 1a. Gantt de Project Libre. Plan del piloto, del 14 sep al 9 dic. Los porcentajes de esa tabla no son el avance de cierre." style="left:224px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17"/><path d="M6.5 7h8"/><path d="M9 12h9.5"/><path d="M12 17h6"/></svg></i><div><strong>Project Libre</strong><span>Fechas, ruta crítica e hitos</span></div></div><div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/trello-kiran-19oct.png" data-zoom-caption="Figura 1b. Trello al 19 de octubre de 2026. Es el corte medido. No se usa para afirmar un porcentaje de sprint al 9 de diciembre." style="left:529px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M9.2 4v16"/><path d="M14.8 4v16"/><path d="M5.6 8h1.6"/><path d="M11.2 8h1.6"/><path d="M11.2 11.5h1.6"/><path d="M16.8 8h1.6"/></svg></i><div><strong>Trello</strong><span>Sprint, trabajo en curso y bloqueos</span></div></div><div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/tablero-kpi-excel.png" data-zoom-caption="Figura 1c. Tablero de indicadores en Excel. El 19 de octubre es el único real medido y no se reescribe." style="left:834px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17"/><path d="M3.5 14.5h17"/><path d="M9.5 4v16"/></svg></i><div><strong>Excel financiero</strong><span>Gasto quincenal e indicadores</span></div></div><div class="tool" data-zoom data-zoom-panel="int-cambios" data-zoom-caption="Figura 1d. Registro de cambios al cierre. Seis pedidos evaluados. C-05 queda diferido." style="left:1139px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><path d="M6 8v3a4 4 0 0 0 4 4h8"/><path d="M15 12l3 3-3 3"/><path d="M6 8v12"/></svg></i><div><strong>Registro de cambios</strong><span>Evaluado antes de construir</span></div></div><div class="lane-band ctl" style="left:212px;top:0px;width:1208px;height:104px"></div><div class="hitos" style="left:1448px;top:0px;width:296px;height:104px"><span class="k"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.5l-2.4 4 2.4 4H5.5"/></svg></i>Hitos cumplidos</span><div class="hrow"><em>19 oct</em><em>9 nov</em><em>4 dic</em><em class="end">9 dic</em></div></div><div class="node field" style="left:224px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Registra el estado del kit</strong></div><p>Activo, en falla o de baja. Carga por lotes cuando no hay señal.</p></div><div class="node field" style="left:529px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Prioriza lo que está caído</strong></div><p>El soporte local ve cada kit y su estado en el tablero.</p></div><div class="node field" style="left:834px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Atiende el ticket asignado</strong></div><p>El técnico va al kit en falla y registra el cierre.</p></div><div class="node field" style="left:1139px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Valida los datos en terreno</strong></div><p>La prueba en terreno confirma lo que llega al informe.</p></div><div class="node core" style="left:224px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">2</b><strong>Inventario de kits</strong></div><p>Cada kit con hogar, responsable y estado. La baja lo saca del activo.</p></div><div class="node core" style="left:529px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">3</b><strong>Tablero operativo</strong></div><p>Vista general y por kit, con los indicadores de la comunidad.</p></div><div class="node core" style="left:834px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">4</b><strong>Tickets y mantención</strong></div><p>El ticket nace de un kit en falla y se asigna al soporte local.</p></div><div class="node core" style="left:1139px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">5</b><strong>Impacto y reportes</strong></div><p>Indicadores e informe exportable con datos de operación real.</p></div><div class="node org" style="left:224px;top:548px;width:570px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12.5" rx="2"/><path d="M8.5 7V5h7v2"/><path d="M3.5 12.5h17"/></svg></i><strong>Dirección de la empresa social</strong></div><p>Decide dónde intervenir con un inventario vivo, sin kits fantasma.</p></div><div class="node org ind" style="left:834px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11l8-6.8 8 6.8"/><path d="M6.2 9.4V20h11.6V9.4"/><path d="M10 20v-5.2h4V20"/></svg></i><strong>Hogares</strong></div><p>Menos horas sin energía cuando la mantención se prioriza.</p></div><div class="node org" style="left:1139px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg></i><strong>Inversores y donantes</strong></div><p>Reciben un informe que se sostiene en la operación.</p></div><div class="base" style="left:224px;top:694px;width:1180px;height:54px"><b class="n-num sm">6</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6.3z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg></i><strong>Privacidad, accesos y despliegue</strong><span>Roles de acceso</span><span>Datos mínimos del hogar</span><span>Ambiente en la nube</span></div><div class="node trans" style="left:1448px;top:140px;width:296px;height:364px"><div class="n-head"><b class="n-num">7</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 6.2a3.2 3.2 0 0 1 0 5.6"/><path d="M17.5 14.4a5.5 5.5 0 0 1 3 5.1"/></svg></i><strong>Capacitación y traspaso</strong></div><ol class="tl"><li><strong>Material</strong><span>Guía breve para el soporte local.</span></li><li><strong>Taller</strong><span>Uso del tablero y de los tickets en la comunidad.</span></li><li><strong>Traspaso operativo</strong><span>La empresa social queda a cargo de Kiran.</span></li></ol></div><div class="node ops" style="left:1448px;top:548px;width:296px;height:200px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.6 4.2v3.6H16"/><path d="M9.3 12.2l1.9 1.9 3.6-3.8"/></svg></i><strong>Operación</strong></div><p>El técnico atiende tickets todos los días. Desde aquí es operación, no proyecto.</p></div>
       <span class="atag " style="left:368.5px;top:302px">Estado</span><span class="atag left" style="left:649.5px;top:302px">Kits por estado</span><span class="atag left" style="left:920.5px;top:302px">Asignación</span><span class="atag " style="left:1012.5px;top:302px">Cierre</span><span class="atag " style="left:1283.5px;top:302px">Datos validados</span><span class="atag " style="left:673.5px;top:516px">Inventario vivo</span><span class="atag " style="left:978.5px;top:516px">Efecto indirecto</span><span class="atag " style="left:1283.5px;top:516px">Informe mensual</span><span class="atag front" style="left:1506px;top:515.0px">Fin del proyecto · 9 dic</span>
     </div>
     <div class="int-meta">
       <div class="pane">
         <span class="kick">Lógica de integración</span>
         <div class="int-legend"><span><i></i>Flujo operativo</span><span><i class="amb"></i>Control y decisión</span><span><i class="dash"></i>Validación o efecto indirecto</span></div>
-      </div>
+  </div>
       <div class="pane int-risk">
         <span class="kick">Riesgo controlado</span>
         <b>Datos incoherentes entre terreno, tablero e informe</b>
         <p>Se controla con validación en terreno, una sola fuente del 19 oct y traspaso formal a operación.</p>
       </div>
     </div>
-    <p class="caption" id="int-cap"><span class="capno">Figura 1.</span>Integración de Kiran en la operación de la empresa social. Los números corresponden a las cuentas de la EDT del plan.</p>
+    <p class="caption" id="int-cap"><span class="capno">Figura 1.</span>Integración de Kiran en la operación de la empresa social. Los cuatro controles de arriba se amplían: plan en Project Libre, Trello y Excel del 19 oct, y la decisión de cambios al cierre.</p>
+    <div id="int-cambios" class="ev-sheet" hidden>
+      <p class="ev-k">Registro de cambios · decisión al 9 dic 2026</p>
+      <h3>Seis pedidos se evaluaron antes de construir.</h3>
+      <table>
+        <thead><tr><th>Pedido</th><th>Decisión</th><th>Motivo</th></tr></thead>
+        <tbody>
+          <tr><td>Foto en el ticket</td><td>Rechazada</td><td>Desplazaba el informe del 4 dic.</td></tr>
+          <tr><td>Segundo punto de acopio</td><td>Fuera de la ventana</td><td>Sin capacidad ni fecha en el piloto.</td></tr>
+          <tr><td>App para cada familia</td><td>Fuera de la ventana</td><td>No es el alcance del piloto.</td></tr>
+          <tr><td>Lago de datos completo</td><td>Fuera de la ventana</td><td>Fuera del 100 % de la EDT.</td></tr>
+          <tr><td>Modelo propio</td><td>Fuera de la ventana</td><td>Sin capacidad de integración.</td></tr>
+          <tr><td>C-05 · Canal de asistencia</td><td>Diferido</td><td>Techo pedido de US$ 21.040, no autorizado. API en US$ 0.</td></tr>
+        </tbody>
+      </table>
+      <p class="ev-note">El Trello del 19 oct muestra el registro de ese corte, con C-05 aún pendiente de financiamiento. Esta tabla es la decisión de cierre: C-05 no se construyó y el techo sigue en US$ 20.700. La prioridad con nota entra solo si cabe en el sprint.</p>
+    </div>
   
         </div>
-      </section>
+</section>
     </div>
 
     <div id="scene-cifras" class="scene" data-composition-id="cifras" data-start="16" data-duration="8" data-width="1920" data-height="1080">
       <section class="clip" data-start="16" data-duration="8" data-track-index="1">
         <div class="scene-bg"></div>
-        <div class="frame">
+  <div class="frame">
     <div class="topline">
       <span class="section-tag">02 · Cierre</span>
       <span class="tl-right">Balance al 9 de diciembre de 2026<img src="../giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span>
@@ -5414,14 +5820,14 @@
           <button type="button" role="tab" data-i="1" aria-selected="false">9 nov<span>Tablero</span></button>
           <button type="button" role="tab" data-i="2" aria-selected="false">4 dic<span>Tickets</span></button>
           <button type="button" role="tab" data-i="3" aria-selected="true">9 dic<span>Cierre</span></button>
-        </div>
-        <p class="e3x-read" id="cif-read">Cierre del piloto. Real igual al plan. La calidad no tiene una medición nueva.</p>
-      </div>
+    </div>
+        <p class="e3x-read" id="cif-read">Cierre del piloto. Avance y gasto iguales al plan. Calidad sin medición nueva.</p>
+    </div>
       <div class="e3x-kpis" id="cif-kpis">
-        <article class="e3x-kpi" id="k0"><span class="k" id="k0k">Hitos</span><strong id="k0v">4 en fecha</strong><p id="k0s">19 oct, 9 nov, 4 dic y 9 dic. El único puntaje escrito es 4 de 5, el 19 oct.</p></article>
-        <article class="e3x-kpi" id="k1"><span class="k" id="k1k">Avance</span><strong id="k1v">100 %</strong><p id="k1s">De la línea base, al traspaso. No es un plan nuevo.</p></article>
-        <article class="e3x-kpi" id="k2"><span class="k" id="k2k">Gasto</span><strong id="k2v">US$ 18.810</strong><p id="k2s">Igual a la base. Desviación 0 %.</p></article>
-        <article class="e3x-kpi is-none" id="k3"><span class="k" id="k3k">Calidad</span><strong id="k3v">sin base</strong><p id="k3s">No se copia el 3 del 19 oct. No es una alerta.</p></article>
+        <article class="e3x-kpi" id="k0"><i class="ki-scene" data-scene="flag" aria-hidden="true"></i><span class="k" id="k0k">Hitos</span><strong id="k0v">4 en fecha</strong><p id="k0s">19 oct, 9 nov, 4 dic y 9 dic. El único puntaje escrito es 4 de 5, el 19 oct.</p></article>
+        <article class="e3x-kpi" id="k1"><i class="ki-scene" data-scene="chart" aria-hidden="true"></i><span class="k" id="k1k">Avance</span><strong id="k1v">100 %</strong><p id="k1s">De la línea base, al traspaso. No es un plan nuevo.</p></article>
+        <article class="e3x-kpi" id="k2"><i class="ki-scene" data-scene="coin" aria-hidden="true"></i><span class="k" id="k2k">Gasto</span><strong id="k2v">US$ 18.810</strong><p id="k2s">Igual a la base. Desviación 0 %.</p></article>
+        <article class="e3x-kpi is-none" id="k3"><i class="ki-scene is-mute" data-scene="quality" aria-hidden="true"></i><span class="k" id="k3k">Calidad</span><strong id="k3v">sin base</strong><p id="k3s">Último real: 3 / 1.000 el 19 oct. Después no hay medición nueva.</p></article>
       </div>
     </div>
     <div class="e3x-serie" id="cif-serie">
@@ -5431,63 +5837,106 @@
         <button type="button" class="e3x-step" data-i="1" style="--p:78"><i></i><b>US$ 14.672</b><span>9 nov · real = plan</span></button>
         <button type="button" class="e3x-step" data-i="2" style="--p:98"><i></i><b>US$ 18.434</b><span>4 dic · real = plan</span></button>
         <button type="button" class="e3x-step is-on" data-i="3" style="--p:100"><i></i><b>US$ 18.810</b><span>9 dic · cierre</span></button>
-      </div>
     </div>
+      </div>
     <div class="e3x-facts" id="cif-row">
       <div><span class="ix" id="f0i">01</span><b id="f0b">US$ 20.700</b><span id="f0s">Techo vigente. No se redimensionó.</span></div>
-      <div><span class="ix" id="f1i">02</span><b id="f1b">US$ 1.890</b><span id="f1s">Contingencia sin uso.</span></div>
-      <div><span class="ix" id="f2i">03</span><b id="f2b">US$ 0</b><span id="f2s">API de modelo, de un tope de 120.</span></div>
-      <div><span class="ix" id="f3i">04</span><b id="f3b">C-05 diferido</b><span id="f3s">El canal no se construyó.</span></div>
+      <div><span class="ix" id="f1i">02</span><b id="f1b">US$ 1.890</b><span id="f1s">10 % de la base. Sin uso y sin acta.</span></div>
+      <div><span class="ix" id="f2i">03</span><b id="f2b">US$ 0</b><span id="f2s">API de modelo, de un tope de 120. El canal no operó.</span></div>
+      <div><span class="ix" id="f3i">04</span><b id="f3b">C-05 diferido</b><span id="f3s">Se pidió techo de US$ 21.040. No se autorizó.</span></div>
     </div>
-    <div class="e3x-links" id="cif-ok">
-      <figure data-zoom data-zoom-src="../../eva-02/presentacion/assets/tablero-kpi-excel.png" data-zoom-caption="Tablero de indicadores en Excel. El corte medido es el 19 de octubre de 2026." tabindex="0">
-        <img src="../../eva-02/presentacion/assets/tablero-kpi-excel-corte.png" alt="Recorte del tablero de indicadores al 19 de octubre de 2026">
-        <span class="zoom-hint">Ampliar</span>
-      </figure>
-      <div>
-        <p>La captura y el tablero de la Evaluación II dejan el 19 oct como único real medido. Noviembre y diciembre figuran ahí como «se registra en su fecha».</p>
-        <a href="../../eva-02/presentacion/tablero/index.html" target="_blank" rel="noopener">Abrir el tablero interactivo de la Evaluación II</a>
+    <div class="e3x-cmp" id="cif-ok">
+      <div class="e3x-cmp-h">
+        <span class="kick">Plan contra real</span>
+        <span>Desviación = (real − plan) / plan</span>
       </div>
+      <table>
+        <thead>
+          <tr><th scope="col">Indicador</th><th scope="col">Plan</th><th scope="col">Real</th><th scope="col">Lectura de gestión</th></tr>
+        </thead>
+        <tbody>
+          <tr id="c0"><th scope="row">Hitos</th><td id="c0p">9 dic</td><td id="c0r">4 en fecha</td><td id="c0l">Único puntaje escrito: 4 de 5, el 19 oct.</td></tr>
+          <tr id="c1"><th scope="row">Avance</th><td id="c1p">100 %</td><td id="c1r">100 %</td><td id="c1l">Línea base, al traspaso. No es un plan nuevo.</td></tr>
+          <tr id="c2"><th scope="row">Gasto</th><td id="c2p">US$ 18.810</td><td id="c2r">US$ 18.810</td><td id="c2l">Desviación 0 %. La reserva no se abre.</td></tr>
+          <tr id="c3" class="is-gap"><th scope="row">Calidad</th><td id="c3p">≤ 5 / 1.000</td><td id="c3r">sin base</td><td id="c3l">Último real: 3 / 1.000 el 19 oct. No se proyecta.</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="e3x-audit">
-      <div class="pane" id="cif-balance">
-        <span class="kick">Balance de cierre</span>
-        <ul>
-          <li>Se cumplió la línea base de plazo y costo sin usar contingencia.</li>
-          <li>El control de cambios contuvo trabajo fuera de alcance: C-05 quedó diferido.</li>
-          <li>La debilidad del cierre es calidad: solo tiene un corte real y después queda «sin base».</li>
-        </ul>
-      </div>
-      <div class="pane">
-        <span class="kick">Regla y fuente</span>
-        <div class="formula">
-          <b>Desviación = (real - plan) / plan</b>
-          <span>Gasto: quincenal en Excel. Avance: contra línea base. Calidad: solo si hay medición escrita.</span>
-          <span>Cada corte sirve para decidir si se sostiene fecha, costo y trabajo aprobado.</span>
-        </div>
-      </div>
+    <div class="e3x-verdicts" id="cif-balance">
+      <article class="is-ok"><span class="kick">Éxito · plazo y costo</span><p>Cuatro hitos en fecha. Avance 100 %. Gasto igual a la base, sin contingencia.</p></article>
+      <article class="is-ok"><span class="kick">Éxito · cambios</span><p>Seis solicitudes evaluadas. C-05 no se construyó. El techo no se movió.</p></article>
+      <article class="is-gap"><span class="kick">Límite · calidad</span><p>3 / 1.000 el 19 oct, dentro del umbral. Noviembre y diciembre quedan sin base.</p></article>
     </div>
-    <p class="e3x-rule" id="cif-band">En este cierre, Ari registró real = plan porque no hay un desvío escrito de gasto. La calidad no se proyecta: si no hay medición, la celda queda en «sin base».</p>
-    <p class="caption" id="cif-cap"><span class="capno">Figura 2.</span>Esperado y logrado al 9 de diciembre de 2026. Elige un corte para ver hitos, avance, gasto y calidad. El 19 de octubre no se reescribe.</p>
+    <p class="e3x-rule" id="cif-band">Fuente del 19 oct: tablero de la Evaluación II, fila congelada. Cortes del 9 nov, 4 dic y 9 dic: cierre financiero, con real = plan porque no hay un desvío escrito de gasto.</p>
+    <p class="caption" id="cif-cap"><span class="capno">Figura 2.</span>Plan contra real del corte elegido. El 19 de octubre es el único real medido de calidad y no se reescribe.</p>
   
         </div>
-      </section>
+</section>
     </div>
 
     <div id="scene-lecciones" class="scene" data-composition-id="lecciones" data-start="24" data-duration="8" data-width="1920" data-height="1080">
       <section class="clip" data-start="24" data-duration="8" data-track-index="1">
         <div class="scene-bg"></div>
-        <div class="frame">
+  <div class="frame">
     <div class="topline"><span class="section-tag">03 · Lecciones</span><span class="tl-right">Resultados y lecciones del equipo<img src="../giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
     <h2 id="lecciones-title">Lo que aprendimos al gestionar Kiran.</h2>
     <div class="l3">
       <div class="l3-left">
-        <div class="results" id="lec-results"><span class="kick plain">Resultados del proceso de gestión</span><div class="res-row"><div class="res"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.5l-2.4 4 2.4 4H5.5"/></svg></i><div><strong>Cuatro hitos en fecha</strong><span>Del inventario del 19 de octubre al cierre del 9 de diciembre.</span></div></div><div class="res"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M14.6 9.4c-.5-.9-1.5-1.4-2.6-1.4-1.5 0-2.6.8-2.6 2s1.1 1.7 2.6 2 2.6.8 2.6 2-1.1 2-2.6 2c-1.1 0-2.1-.5-2.6-1.4"/><path d="M12 6.4V8"/><path d="M12 16v1.6"/></svg></i><div><strong>Avance y gasto</strong><span>100 % del plan con US$ 18.810, igual a la base y sin desviación.</span></div></div><div class="res"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><path d="M6 8v3a4 4 0 0 0 4 4h8"/><path d="M15 12l3 3-3 3"/><path d="M6 8v12"/></svg></i><div><strong>Control de cambios</strong><span>Seis solicitudes evaluadas. El canal de asistencia pasó a segunda fase.</span></div></div></div></div>
-        <div class="cols" id="lec-cols"><div class="card col ok"><span class="kick"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2"/></svg></i>Fortalezas</span><ul class="points"><li>Una sola fuente de cifras. El 19 de octubre no se reescribió: si no estaba medido, no lo tocamos.</li><li>El cambio se evalúa antes de construir. Si C-05 no tenía techo, lo dejábamos afuera y se revisaba después.</li><li>Lo que no cabe en el sprint vuelve al backlog. La fecha no se alarga y el equipo no se quema con trabajo extra.</li></ul></div><div class="card col no"><span class="kick"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 9v6"/><path d="M14 9v6"/></svg></i>Debilidades</span><ul class="points"><li>Dirigir y construir el tablero cayó en la misma persona. Esa mezcla nos cuesta cuando toca decidir rápido.</li><li>La calidad se midió una vez. Después, cuando faltó medición, la celda quedó en «sin base» y no inventamos.</li><li>Sin export de Trello al 9 de diciembre no hay porcentaje de sprint para afirmar.</li></ul></div><div class="card col imp"><span class="kick"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.6 4.2v3.6H16"/><path d="M9.3 12.2l1.9 1.9 3.6-3.8"/></svg></i>Procedimientos a mejorar</span><ul class="points"><li>Antes del review, Project Libre, Trello y Excel tienen que decir lo mismo. Si no, no se aprueba el cambio.</li><li>Si no hay medición, ese día la celda dice «sin base». No se pinta de rojo por intuición.</li><li>La carga por rol y el tope de nube van en la solicitud, antes de construir, para que el equipo arranque con claridad.</li></ul></div></div>
+        <div class="results" id="lec-results"><span class="kick plain">Resultados del proceso de gestión</span><div class="res-row"><div class="res"><i class="ki-scene" data-scene="flag" aria-hidden="true"></i><div><strong>Cuatro hitos en fecha</strong><span>Del inventario del 19 de octubre al cierre del 9 de diciembre.</span></div></div><div class="res"><i class="ki-scene" data-scene="coin" aria-hidden="true"></i><div><strong>Avance y gasto</strong><span>100 % del plan con US$ 18.810, igual a la base y sin desviación.</span></div></div><div class="res"><i class="ki-scene" data-scene="change" aria-hidden="true"></i><div><strong>Control de cambios</strong><span>Seis solicitudes evaluadas. El canal de asistencia pasó a segunda fase.</span></div></div></div></div>
+        <div class="cols" id="lec-cols"><div class="card col ok"><span class="kick"><i class="ki-scene is-ok" data-scene="check" aria-hidden="true"></i>Fortalezas</span><ul class="points"><li>Una sola fuente de cifras. El 19 de octubre no se reescribió: si no estaba medido, no lo tocamos.</li><li>El cambio se evalúa antes de construir. Si C-05 no tenía techo, lo dejábamos afuera y se revisaba después.</li><li>Lo que no cabe en el sprint vuelve al backlog. La fecha no se alarga y el equipo no se quema con trabajo extra.</li></ul></div><div class="card col no"><span class="kick"><i class="ki-scene is-no" data-scene="pause" aria-hidden="true"></i>Debilidades</span><ul class="points"><li>Dirigir y construir el tablero cayó en la misma persona. Esa mezcla nos cuesta cuando toca decidir rápido.</li><li>La calidad se midió una vez. Después, cuando faltó medición, la celda quedó en «sin base» y no inventamos.</li><li>Sin export de Trello al 9 de diciembre no hay porcentaje de sprint para afirmar.</li></ul></div><div class="card col imp"><span class="kick"><i class="ki-scene is-imp" data-scene="cycle" aria-hidden="true"></i>Procedimientos a mejorar</span><ul class="points"><li>Antes del review, Project Libre, Trello y Excel tienen que decir lo mismo. Si no, no se aprueba el cambio.</li><li>Si no hay medición, ese día la celda dice «sin base». No se pinta de rojo por intuición.</li><li>La carga por rol y el tope de nube van en la solicitud, antes de construir, para que el equipo arranque con claridad.</li></ul></div></div>
       </div>
       <div class="l3-right">
         <span class="kick plain">Lección de cada integrante</span>
-        <div class="people" id="lec-people"><div class="card person filled"><div class="who"><strong>Giannina Guerrero</strong><span>Directora del proyecto y frontend</span></div><p class="mine">Mi aprendizaje más fuerte fue que la calidad y los cambios no se revisan al final: se gestionan durante el desarrollo. Cuando apareció una solicitud que movía alcance o carga, la frenamos, evaluamos su impacto en plazo, costo y capacidad, y recién ahí decidimos si entraba o volvía al backlog. Ese criterio nos ayudó a adaptarnos al contexto real sin romper la línea base y sin maquillar datos cuando no había medición.</p></div><div class="card person filled"><div class="who"><strong>Nicolás Barra</strong><span>Backend e inventario</span></div><p class="mine">Un ticket solo sirve si nace de un kit con estado verdadero. Si el inventario tiene hogar, responsable o estado sin verificar, el tablero y el informe se ven bien, pero no dicen la verdad. Mi lección es cerrar primero la integridad del inventario y recién después construir lo visual o abrir cambios nuevos.</p></div><div class="card person filled"><div class="who"><strong>Skarlett Tropan</strong><span>Calidad e impacto</span></div><p class="mine">Dejé escrito el 19 de octubre que íbamos en 3 defectos por cada 1.000 líneas, menores y ya corregidos, y no inventé una densidad nueva para noviembre ni diciembre. En el próximo proyecto cierro calidad el mismo día que el gasto: si no hay medición, la celda dice «sin base» y no se pinta de rojo.</p></div><div class="card person filled"><div class="who"><strong>Ari Araya</strong><span>Infraestructura y nube</span></div><p class="mine">Llevar el gasto cada quince días y no construir el canal de asistencia sin techo autorizado evitó que la API se comiera la contingencia. En el próximo proyecto dejo el tope de nube y la regla del 10 % escritos en la solicitud de cambio, antes de que alguien empiece a construir.</p></div></div>
+        <div class="people" id="lec-people">
+          <div class="card person filled" aria-expanded="false">
+            <div class="who"><span class="ix">01</span><strong>Giannina Guerrero</strong><span>Directora y frontend</span></div>
+            <p class="lesson">Calidad y cambios se gestionan durante el desarrollo, no al cierre.</p>
+            <p class="proof"><b>Evidencia</b>Frené la solicitud, medí plazo, costo y capacidad, y solo entonces entraba o volvía al backlog.</p>
+            <div class="full">
+              <div><b><i class="ki-scene" data-scene="look" aria-hidden="true"></i>Situación</b><span>Dirección y construcción del tablero cayeron en la misma persona.</span></div>
+              <div><b><i class="ki-scene" data-scene="decide" aria-hidden="true"></i>Decisión</b><span>Cada solicitud que movía alcance o carga se frenó hasta medir plazo, costo y capacidad.</span></div>
+              <div><b><i class="ki-scene" data-scene="check" aria-hidden="true"></i>Resultado</b><span>Entraba solo lo que cabía. La línea base se sostuvo y el dato sin medición no se maquilló.</span></div>
+              <div><b><i class="ki-scene" data-scene="cycle" aria-hidden="true"></i>Próximo proyecto</b><span>Separo dirección y construcción desde la planificación.</span></div>
+            </div>
+            <span class="more">Ver conclusión</span>
+          </div>
+          <div class="card person filled" aria-expanded="false">
+            <div class="who"><span class="ix">02</span><strong>Nicolás Barra</strong><span>Backend e inventario</span></div>
+            <p class="lesson">Primero el estado verdadero del kit. Después la vista o el cambio.</p>
+            <p class="proof"><b>Evidencia</b>Un ticket sin hogar, responsable o estado verificado hace que el tablero no diga la verdad.</p>
+            <div class="full">
+              <div><b><i class="ki-scene" data-scene="look" aria-hidden="true"></i>Situación</b><span>Un ticket puede abrirse con hogar, responsable o estado sin verificar.</span></div>
+              <div><b><i class="ki-scene" data-scene="decide" aria-hidden="true"></i>Decisión</b><span>Primero aseguré el estado verdadero del kit. Después la vista o el cambio.</span></div>
+              <div><b><i class="ki-scene" data-scene="check" aria-hidden="true"></i>Resultado</b><span>Tablero e informe dejan de verse bien si el inventario no dice la verdad.</span></div>
+              <div><b><i class="ki-scene" data-scene="cycle" aria-hidden="true"></i>Próximo proyecto</b><span>Ningún cambio nuevo entra sin esa integridad.</span></div>
+            </div>
+            <span class="more">Ver conclusión</span>
+          </div>
+          <div class="card person filled" aria-expanded="false">
+            <div class="who"><span class="ix">03</span><strong>Skarlett Tropan</strong><span>Calidad e impacto</span></div>
+            <p class="lesson">La calidad se cierra el mismo día que el gasto.</p>
+            <p class="proof"><b>Evidencia</b>Dejé 3 / 1.000 el 19 oct. Si no hay medición, la celda dice «sin base».</p>
+            <div class="full">
+              <div><b><i class="ki-scene" data-scene="look" aria-hidden="true"></i>Situación</b><span>El único real de calidad está escrito el 19 oct: 3 / 1.000, menores y corregidos.</span></div>
+              <div><b><i class="ki-scene" data-scene="decide" aria-hidden="true"></i>Decisión</b><span>No inventé una densidad para noviembre ni para diciembre.</span></div>
+              <div><b><i class="ki-scene" data-scene="check" aria-hidden="true"></i>Resultado</b><span>Esos cortes quedan en «sin base». El cierre no se maquilla.</span></div>
+              <div><b><i class="ki-scene" data-scene="cycle" aria-hidden="true"></i>Próximo proyecto</b><span>Cierro calidad el mismo día que el gasto.</span></div>
+            </div>
+            <span class="more">Ver conclusión</span>
+          </div>
+          <div class="card person filled" aria-expanded="false">
+            <div class="who"><span class="ix">04</span><strong>Ari Araya</strong><span>Infraestructura y nube</span></div>
+            <p class="lesson">Ningún cambio entra sin techo, carga y tope de nube.</p>
+            <p class="proof"><b>Evidencia</b>Gasto quincenal. C-05 no se construyó: API en US$ 0 y contingencia sin uso.</p>
+            <div class="full">
+              <div><b><i class="ki-scene" data-scene="look" aria-hidden="true"></i>Situación</b><span>C-05 pidió techo de US$ 21.040. La API podía usar la contingencia.</span></div>
+              <div><b><i class="ki-scene" data-scene="decide" aria-hidden="true"></i>Decisión</b><span>No construí el canal sin autorización y llevé el gasto cada quince días.</span></div>
+              <div><b><i class="ki-scene" data-scene="check" aria-hidden="true"></i>Resultado</b><span>API en US$ 0. Contingencia de US$ 1.890 sin uso.</span></div>
+              <div><b><i class="ki-scene" data-scene="cycle" aria-hidden="true"></i>Próximo proyecto</b><span>El tope de nube y la regla del 10 % van en la solicitud, antes de construir.</span></div>
+            </div>
+            <span class="more">Ver conclusión</span>
+          </div>
+        </div>
       </div>
     </div>
     <div class="e3-plan" id="lec-plan">
@@ -5495,11 +5944,11 @@
       <div class="step"><b>Unificar el corte antes del review</b><span>Project Libre, Trello y Excel se revisan el mismo día, con el mismo corte. Así evitamos números cruzados.</span><em>Responsable: equipo · evidencia: corte firmado</em></div>
       <div class="step"><b>Calidad al día, junto con costo</b><span>Si no hay medición real, el tablero deja «sin base». Esa regla evita arrastrar o proyectar datos viejos.</span><em>Responsable: calidad + dirección · evidencia: tablero del corte</em></div>
       <div class="step"><b>Cambios con carga y techo</b><span>Todo cambio entra con impacto en rol, nube y costo antes de ejecutarse. Si no, se posterga o vuelve al backlog.</span><em>Responsable: dirección + infraestructura · evidencia: solicitud de cambio</em></div>
-    </div>
+  </div>
     <p class="e3-src" id="lec-src"><span>Fuente</span><b id="lec-src-t">Elige una idea o una persona. Sale del borrador de la retrospectiva y de las fichas de cierre.</b></p>
   
         </div>
-      </section>
+</section>
     </div>
 
 
@@ -5543,7 +5992,7 @@
     </div>
 
 
-    <script>
+<script>
       window.__timelines = window.__timelines || {};
 
       // Set de íconos Kiran: línea fina 1,75 px, 24 × 24, trazos con pathLength=1 para dibujarse.
@@ -5582,13 +6031,150 @@
           checkcircle: '<circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2"/>',
           pausecircle: '<circle cx="12" cy="12" r="8.5"/><path d="M10 9v6"/><path d="M14 9v6"/>'
         };
-        document.querySelectorAll(".v3-mark > *, #scene-integracion .ki svg > *, #scene-cifras .ki svg > *, #scene-lecciones .ki svg > *").forEach((el) => el.setAttribute("pathLength", "1"));
         document.querySelectorAll("i.ki[data-i]").forEach((el) => {
           const body = I[el.getAttribute("data-i")];
           if (!body) return;
-          el.innerHTML = '<svg viewBox="0 0 24 24" focusable="false">' + body.replace(/\/>/g, ' pathLength="1"/>') + "</svg>";
+          el.innerHTML = '<svg viewBox="0 0 24 24" focusable="false">' + body + "</svg>";
         });
       })();
+
+      // Marcas Kiran: placa paper + acento ámbar + trazo navy (sin anillos).
+      (function buildIconScenes() {
+        const S = {
+          flag: {
+            accent: '<path d="M19.2 14.2h13.8l-2.8 4.6 2.8 4.6H19.2z"/>',
+            draw: '<path d="M19.2 35.5V12.8"/><path d="M19.2 14.2h13.8l-2.8 4.6 2.8 4.6H19.2"/>'
+          },
+          coin: {
+            accent: '<circle cx="24" cy="24" r="7.2"/>',
+            draw: '<circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="8.2"/><path d="M26.6 20.2c-.45-.85-1.45-1.4-2.55-1.4-1.55 0-2.65.85-2.65 2.05s1.1 1.85 2.65 2.2 2.65.9 2.65 2.15-1.1 2.1-2.65 2.1c-1.15 0-2.15-.5-2.6-1.35"/><path d="M24 16.8V18.4"/><path d="M24 29.6v1.6"/>'
+          },
+          change: {
+            accent: '<rect x="17.5" y="13.5" width="13" height="17" rx="1.8"/>',
+            draw: '<rect x="17.5" y="13.5" width="13" height="17" rx="1.8"/><path d="M20.5 18.2h7"/><path d="M20.5 22h7"/><path d="M20.5 25.8h4.5"/><path d="M30.5 29.5l4.2 4.2"/><path d="M31.2 33.7h3.5v-3.5"/>'
+          },
+          chart: {
+            accent: '<rect x="18.2" y="25.5" width="3.6" height="7.2" rx=".8"/><rect x="23.2" y="20.2" width="3.6" height="12.5" rx=".8"/><rect x="28.2" y="15.8" width="3.6" height="16.9" rx=".8"/>',
+            draw: '<path d="M15.5 12.5v23h21"/><path d="M20 32.7V25.5"/><path d="M25 32.7V20.2"/><path d="M30 32.7V15.8"/>'
+          },
+          quality: {
+            accent: '<path d="M24 15.2l8.2 3.1v5.6c0 4.4-3 7.9-8.2 9.8-5.2-1.9-8.2-5.4-8.2-9.8v-5.6z"/>',
+            draw: '<path d="M24 15.2l8.2 3.1v5.6c0 4.4-3 7.9-8.2 9.8-5.2-1.9-8.2-5.4-8.2-9.8v-5.6z"/><path d="M19.4 24.5h9.2"/>'
+          },
+          check: {
+            accent: '<circle cx="24" cy="24" r="8.4"/>',
+            draw: '<circle cx="24" cy="24" r="11"/><path d="M18.2 24.1l3.2 3.2 6.6-7"/>'
+          },
+          pause: {
+            accent: '<circle cx="24" cy="24" r="8.4"/>',
+            draw: '<circle cx="24" cy="24" r="11"/><path d="M20.6 19.6v8.8"/><path d="M27.4 19.6v8.8"/>'
+          },
+          cycle: {
+            accent: '<circle cx="24" cy="24" r="2.6"/>',
+            draw: '<path d="M32.8 24a8.8 8.8 0 1 1-2.5-6.2"/><path d="M33 15.6v4.4H28.6"/><path d="M19.8 24.2l2.5 2.5 4.6-4.8"/>'
+          },
+          look: {
+            accent: '<circle cx="22" cy="22" r="4.4"/>',
+            draw: '<circle cx="22" cy="22" r="6.8"/><path d="M26.8 26.8l6.6 6.6"/>'
+          },
+          decide: {
+            accent: '<circle cx="17" cy="16.5" r="2.5"/>',
+            draw: '<circle cx="17" cy="16.5" r="2.2"/><path d="M17 18.7V33"/><path d="M17 23.2c0 2 1.5 3.4 4 3.4H29"/><path d="M26 23.6l3.2 3-3.2 3"/>'
+          }
+        };
+        document.querySelectorAll(".ki-scene[data-scene]").forEach((el) => {
+          const def = S[el.getAttribute("data-scene")];
+          if (!def) return;
+          const accent = def.accent ? '<g class="ks-accent">' + def.accent + "</g>" : "";
+          const draw = '<g class="ks-draw">' + def.draw + "</g>";
+          el.innerHTML =
+            '<svg viewBox="0 0 48 48" focusable="false">' +
+            '<rect class="ks-plate" x="4" y="4" width="40" height="40" rx="10"/>' +
+            '<circle class="ks-glow" cx="24" cy="24" r="11"/>' +
+            accent +
+            draw +
+            "</svg>";
+        });
+      })();
+
+      // Trazo con longitud medida: dasharray/dashoffset en píxeles de pantalla (los trazos usan
+      // non-scaling-stroke, así que pathLength=1 desfasaba los guiones y se veía a saltos).
+      function strokeDash(el) {
+        if (el.__kd) return el.__kd;
+        let len = 0;
+        try { len = el.getTotalLength(); } catch (e) { len = 0; }
+        const svg = el.ownerSVGElement;
+        const vb = svg && svg.viewBox && svg.viewBox.baseVal;
+        const w = svg ? svg.getBoundingClientRect().width : 0;
+        const k = vb && vb.width && w ? w / vb.width : 1;
+        el.__kd = Math.max(1, len * k) + 1.5;
+        return el.__kd;
+      }
+      function drawStrokes(tl, at0, els, at, dur, stagger, ease) {
+        els = gsap.utils.toArray(els);
+        if (!els.length || !tl) return at;
+        tl.set(els, { strokeDasharray: (i, el) => strokeDash(el) + " " + (strokeDash(el) + 6), "--kdo": (i, el) => (strokeDash(el) + 2).toFixed(2) + "px" }, at0);
+        tl.fromTo(
+          els,
+          { "--kdo": (i, el) => (strokeDash(el) + 2).toFixed(2) + "px" },
+          { "--kdo": "0px", duration: dur, stagger, ease: ease || "power2.inOut", immediateRender: false },
+          at
+        );
+        const done = at + dur + stagger * (els.length - 1) + 0.02;
+        tl.set(els, { strokeDasharray: "none", "--kdo": "0px" }, done);
+        return done;
+      }
+
+      // Marca: placa y brillo entran suaves, luego el trazo se dibuja (longitud medida, un
+      // path tras otro con solape) y al final el acento rellena con un fundido corto.
+      function animateIconScenes(tl, at0, selector, at) {
+        const nodes = gsap.utils.toArray(selector);
+        if (!nodes.length || !tl) return;
+        nodes.forEach((node, i) => {
+          const t = at + i * 0.16;
+          const plate = node.querySelector(".ks-plate");
+          const glow = node.querySelector(".ks-glow");
+          const draw = node.querySelectorAll(".ks-draw > *");
+          const accent = node.querySelector(".ks-accent");
+          tl.set(node, { autoAlpha: 1, scale: 1, transformOrigin: "50% 50%" }, at0);
+          if (plate) {
+            ft(tl, at0, plate, { autoAlpha: 0, scale: 0.9, svgOrigin: "24 24" }, { autoAlpha: 1, scale: 1, svgOrigin: "24 24", duration: 0.55, ease: "power2.out", force3D: true, immediateRender: false }, t);
+          }
+          if (glow) {
+            ft(tl, at0, glow, { autoAlpha: 0, scale: 0.5, svgOrigin: "24 24" }, { autoAlpha: 0.28, scale: 1, svgOrigin: "24 24", duration: 0.8, ease: "sine.out", force3D: true, immediateRender: false }, t + 0.15);
+          }
+          let drawEnd = t + 0.3;
+          if (draw.length) {
+            tl.set(draw, { autoAlpha: 0 }, at0);
+            tl.to(draw, { autoAlpha: 1, duration: 0.18, ease: "sine.out", immediateRender: false }, t + 0.26);
+            drawEnd = drawStrokes(tl, at0, draw, t + 0.28, 0.62, 0.2, "power2.inOut");
+          }
+          if (accent) {
+            ft(tl, at0, accent, { autoAlpha: 0, scale: 0.92, svgOrigin: "24 24" }, { autoAlpha: 0.92, scale: 1, svgOrigin: "24 24", duration: 0.6, ease: "power2.out", force3D: true, immediateRender: false }, Math.max(t + 0.7, drawEnd - 0.35));
+          }
+        });
+      }
+
+      // Bloques de lámina: misma gramática (autoAlpha + subida corta).
+      function riseBlocks(tl, at0, selector, at, opts = {}) {
+        const nodes = gsap.utils.toArray(selector);
+        if (!nodes.length || !tl) return;
+        ft(
+          tl,
+          at0,
+          nodes,
+          { autoAlpha: 0, y: opts.y || 22 },
+          {
+            autoAlpha: 1,
+            y: 0,
+            duration: opts.dur || 0.85,
+            stagger: opts.stagger || 0.11,
+            ease: opts.ease || "power3.out",
+            immediateRender: false
+          },
+          at
+        );
+      }
 
 
       (function cierreInteractivo() {
@@ -5596,19 +6182,19 @@
           { read: "Único corte con real escrito en el tablero de la Evaluación II. Esta fila no se reescribe.",
             k: [["Hitos","4 / 5","Puntaje de aceptación. Justo el mínimo."],["Avance","54,9 %","73 de 133 días-actividad. Igual al plan."],["Gasto","US$ 10.346","Congelado. Desviación 0 %."],["Calidad","3 / 1.000","Menores y corregidos. Cero bloqueantes."]],
             none: false,
-            f: [["01","≤ 3 días","Atraso con causa, si no el sprint no suma trabajo."],["02","≤ 10 %","Desviación de gasto. Aquí fue 0 %."],["03","≥ 4 de 5","Mínimo para cerrar el hito."],["04","≤ 5 / 1.000","Y cero bloqueantes. El real fue 3."]] },
+            cmp: [["≥ 4 de 5","4 / 5","Justo el mínimo de aceptación.",false],["54,9 %","54,9 %","73 de 133 días-actividad. Igual al plan.",false],["US$ 10.346","US$ 10.346","Medido y congelado. Desviación 0 %.",false],["≤ 5 / 1.000","3 / 1.000","Menores y corregidos. Cero bloqueantes.",false]] },
           { read: "Tablero operativo. No hay un desvío de gasto escrito: real = plan. La calidad no se midió de nuevo.",
             k: [["Hitos","En fecha","Sin puntaje escrito. La fecha del plan se sostuvo."],["Avance","78,2 %","Del plan. No es un porcentaje de sprint."],["Gasto","US$ 14.672","Real = plan. Desviación 0 %."],["Calidad","sin base","No se copia el 3 del 19 oct."]],
             none: true,
-            f: [["01","Hito","Tablero operativo."],["02","78,2 %","Avance del plan a esta fecha."],["03","US$ 14.672","Gasto del plan, sin desvío."],["04","Sin base","La celda vacía no se pinta de rojo."]] },
+            cmp: [["9 nov","En fecha","Sin puntaje escrito. La fecha se sostuvo.",false],["78,2 %","78,2 %","Del plan. No es un porcentaje de sprint.",false],["US$ 14.672","US$ 14.672","Real = plan. No hay desvío escrito.",false],["≤ 5 / 1.000","sin base","No se copia el 3 del 19 oct.",true]] },
           { read: "Tickets, pruebas e informe. Misma regla: real = plan. Calidad sin una densidad nueva.",
             k: [["Hitos","En fecha","Sin puntaje escrito después del 19 oct."],["Avance","97,7 %","Del plan, a cuatro días del cierre."],["Gasto","US$ 18.434","Real = plan. Desviación 0 %."],["Calidad","sin base","El 5 del plan es el umbral, no un conteo."]],
             none: true,
-            f: [["01","Hito","Tickets, pruebas e informe."],["02","97,7 %","Avance del plan."],["03","US$ 18.434","Gasto del plan, sin desvío."],["04","Sin base","No se publica un 3 ni un 5."]] },
-          { read: "Cierre del piloto. Real igual al plan. La calidad no tiene una medición nueva.",
-            k: [["Hitos","4 en fecha","El único puntaje escrito sigue siendo 4 de 5, el 19 oct."],["Avance","100 %","De la línea base, al traspaso."],["Gasto","US$ 18.810","Igual a la base. Desviación 0 %."],["Calidad","sin base","No se copia el 3 del 19 oct. No es una alerta."]],
+            cmp: [["4 dic","En fecha","Sin puntaje escrito después del 19 oct.",false],["97,7 %","97,7 %","Del plan, a cuatro días del cierre.",false],["US$ 18.434","US$ 18.434","Real = plan. Desviación 0 %.",false],["≤ 5 / 1.000","sin base","El 5 es el umbral, no un conteo.",true]] },
+          { read: "Cierre del piloto. Avance y gasto iguales al plan. Calidad sin medición nueva.",
+            k: [["Hitos","4 en fecha","19 oct, 9 nov, 4 dic y 9 dic. El único puntaje escrito es 4 de 5, el 19 oct."],["Avance","100 %","De la línea base, al traspaso. No es un plan nuevo."],["Gasto","US$ 18.810","Igual a la base. Desviación 0 %."],["Calidad","sin base","Último real: 3 / 1.000 el 19 oct. Después no hay medición nueva."]],
             none: true,
-            f: [["01","US$ 20.700","Techo vigente. No se redimensionó."],["02","US$ 1.890","Contingencia sin uso."],["03","US$ 0","API de modelo, de un tope de 120."],["04","C-05 diferido","El canal no se construyó."]] }
+            cmp: [["9 dic","4 en fecha","Único puntaje escrito: 4 de 5, el 19 oct.",false],["100 %","100 %","Línea base, al traspaso. No es un plan nuevo.",false],["US$ 18.810","US$ 18.810","Desviación 0 %. La reserva no se abre.",false],["≤ 5 / 1.000","sin base","Último real: 3 / 1.000 el 19 oct. No se proyecta.",true]] }
         ];
         var seg = document.getElementById("cif-seg");
         if (!seg) return;
@@ -5621,10 +6207,13 @@
             document.getElementById("k" + n + "s").textContent = row[2];
           });
           document.getElementById("k3").classList.toggle("is-none", c.none);
-          c.f.forEach(function (row, n) {
-            document.getElementById("f" + n + "i").textContent = row[0];
-            document.getElementById("f" + n + "b").textContent = row[1];
-            document.getElementById("f" + n + "s").textContent = row[2];
+          var qScene = document.querySelector("#k3 .ki-scene");
+          if (qScene) qScene.classList.toggle("is-mute", c.none);
+          c.cmp.forEach(function (row, n) {
+            document.getElementById("c" + n + "p").textContent = row[0];
+            document.getElementById("c" + n + "r").textContent = row[1];
+            document.getElementById("c" + n + "l").textContent = row[2];
+            document.getElementById("c" + n).classList.toggle("is-gap", row[3]);
           });
           seg.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-i") === String(i) ? "true" : "false"); });
           document.querySelectorAll("#cif-serie .e3x-step").forEach(function (b) { b.classList.toggle("is-on", b.getAttribute("data-i") === String(i)); });
@@ -5650,10 +6239,10 @@
           ["Antes del review", "Antes del review, Project Libre, Trello y Excel tienen que decir lo mismo ese día."],
           ["Si no hay medición", "Si no hay medición, la celda dice «sin base» y no se pinta de rojo."],
           ["La carga por rol", "La carga por rol y el tope de nube van en la solicitud, antes de construir."],
-          ["Giannina Guerrero", "Giannina. La calidad y los cambios se gestionan durante el desarrollo: cada solicitud se frena, se evalúa por impacto y recién ahí se decide si entra o vuelve al backlog."],
-          ["Nicolás Barra", "Nicolás. Un ticket solo sirve si nace de un kit con estado verdadero. Primero asegura integridad del inventario y después construye vista o cambio nuevo."],
-          ["Skarlett Tropan", "Cierra calidad el mismo día que el gasto."],
-          ["Ari Araya", "Deja el tope de nube y la regla del 10 % en la solicitud, antes de construir."]
+          ["Giannina Guerrero", "Giannina. Calidad y cambios se gestionan durante el desarrollo. Frenó la solicitud, midió plazo, costo y capacidad, y solo entonces entraba o volvía al backlog."],
+          ["Nicolás Barra", "Nicolás. Primero el estado verdadero del kit. Un ticket sin hogar, responsable o estado verificado hace que el tablero no diga la verdad."],
+          ["Skarlett Tropan", "Skarlett. La calidad se cierra el mismo día que el gasto. Dejó 3 / 1.000 el 19 oct. Si no hay medición, la celda dice «sin base»."],
+          ["Ari Araya", "Ari. Ningún cambio entra sin techo, carga y tope de nube. C-05 no se construyó: API en US$ 0 y contingencia sin uso."]
         ];
         var scene = document.getElementById("scene-lecciones");
         scene.querySelectorAll(".res, .points li, .person").forEach(function (el) {
@@ -5665,6 +6254,25 @@
             src.textContent = hit ? hit[1] : "Borrador. Falta que los cuatro lo confirmen.";
             scene.querySelectorAll(".is-on").forEach(function (n) { n.classList.remove("is-on"); });
             el.classList.add("is-on");
+            if (!el.classList.contains("person")) return;
+            var people = document.getElementById("lec-people");
+            var cards = Array.prototype.slice.call(people.querySelectorAll(".person"));
+            var already = el.classList.contains("is-open");
+            cards.forEach(function (c) {
+              c.classList.remove("is-open", "is-rest");
+              c.setAttribute("aria-expanded", "false");
+            });
+            if (already) {
+              people.classList.remove("is-open");
+              people.style.gridTemplateRows = "";
+              return;
+            }
+            var i = cards.indexOf(el);
+            people.classList.add("is-open");
+            el.classList.add("is-open");
+            el.setAttribute("aria-expanded", "true");
+            cards.forEach(function (c) { if (c !== el) c.classList.add("is-rest"); });
+            people.style.gridTemplateRows = cards.map(function (_, n) { return n === i ? "1fr" : "48px"; }).join(" ");
           }
           el.addEventListener("click", go);
           el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
@@ -5733,7 +6341,7 @@
       // v11: movimiento más suave y pausado (≈1,5x): power2/sine, recorridos de 10–14 px,
       // escalonado de 110–140 ms; cada lámina cierra en ≈ 2 s (viabilidad, la más lenta, ≈ 2,3 s).
       const MOTION_END = 2.0;
-      const SLOW_END = { viabilidad: 2.3 };
+      const SLOW_END = { viabilidad: 2.3, cifras: 2.6, lecciones: 2.7 };
       const endOf = (id) => SLOW_END[id] || MOTION_END;
       // Estado inicial fijado en el inicio de la lámina (sin destello del estado final en la primera visita).
       function ft(tl, at0, target, fromVars, toVars, at) {
@@ -5834,15 +6442,20 @@
           tl.set(bodySel.join(","), { opacity: 0 }, start);
           tl.fromTo(
             bodySel.join(","),
-            { opacity: 0, y: travel, scale: fromScale, filter: blur ? "blur(" + blur + "px)" : "none" },
-            { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: dur, stagger, ease, immediateRender: false },
+            Object.assign({ opacity: 0, y: travel }, fromScale !== 1 ? { scale: fromScale } : {}, blur ? { filter: "blur(" + blur + "px)" } : {}),
+            Object.assign({ opacity: 1, y: 0, duration: dur, stagger, ease, force3D: true, immediateRender: false }, fromScale !== 1 ? { scale: 1 } : {}, blur ? { filter: "blur(0px)", clearProps: "filter" } : {}),
             start + bodyAt
           );
         }
         if (scope) {
-          const strokes = scope.querySelectorAll(".ki svg > *, .v3-mark > *");
-          if (strokes.length) {
-            ft(tl, start, strokes, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: opts.strokeDur || 0.9, stagger: Math.min(0.03, 0.5 / strokes.length), ease: "sine.inOut", immediateRender: false }, start + (opts.strokeAt || 0.5));
+          if (!opts.skipStroke) {
+            const strokes = scope.querySelectorAll(".ki svg > *, .v3-mark > *");
+            if (strokes.length) {
+              drawStrokes(tl, start, strokes, start + (opts.strokeAt || 0.5), opts.strokeDur || 0.9, Math.min(0.03, 0.5 / strokes.length), "power2.inOut");
+            }
+          } else {
+            // Íconos ya visibles: el draw path-a-path se ve segmentado en láminas densas.
+            tl.set(scope.querySelectorAll(".ki svg > *, .v3-mark > *"), { "--kdo": "0px", strokeDasharray: "none" }, start);
           }
           addPresenter(tl, scope, start, end);
         }
@@ -5850,9 +6463,10 @@
         return tl;
       }
 
-      enter("integracion", 8, ["#integracion-title", "#int-map", "#int-cap"], { y: 14, bodyAt: 0.26, strokeAt: 0.44, strokeDur: 1.05, ease: "power3.out", blur: 0.5, fromScale: 0.996 });
-      enter("cifras", 16, ["#cifras-title", "#cif-stats", "#cif-row", "#cif-serie", "#cif-ok", "#cif-balance", "#cif-band", "#cif-cap"], { y: 14, bodyAt: 0.24, strokeAt: 0.5, strokeDur: 1.0, ease: "power3.out", blur: 0.6, fromScale: 0.994 });
-      enter("lecciones", 24, ["#lecciones-title", "#lec-results", "#lec-cols", "#lec-people", "#lec-plan", "#lec-src"], { y: 14, bodyAt: 0.24, strokeAt: 0.5, strokeDur: 1.0, ease: "power3.out", blur: 0.6, fromScale: 0.994 });
+      enter("integracion", 8, ["#integracion-title", "#int-map", "#int-cap"], { y: 14, bodyAt: 0.26, strokeAt: 0.44, strokeDur: 1.05, ease: "power3.out" });
+      // Cifras y lecciones: solo título aquí; el cuerpo entra por escenas en sceneDetails.
+      enter("cifras", 16, ["#cifras-title"], { y: 10, ease: "power2.out", skipStroke: true });
+      enter("lecciones", 24, ["#lecciones-title"], { y: 10, ease: "power2.out", skipStroke: true });
 
       const CLOSE_START = 32;
       const closeTl = gsap.timeline({ paused: true });
@@ -5885,6 +6499,33 @@
         }
         if (T.progreso) addCountUps(T.progreso, q("progreso"), ".v3-pval .v3-fig", 80.4, 80);
         if (T.estado) addCountUps(T.estado, q("estado"), ".v3-opt > .v3-fig, .v3-optfacts b", 88.35, 88);
+        if (T.cifras) {
+          // Lectura en 4 actos: marco → KPIs+marcas → serie → evidencia.
+          T.cifras.set("#cif-seg button, #cif-read, #cif-kpis .e3x-kpi, #cif-serie, #cif-row > div, #cif-ok, #scene-cifras .e3x-audit .pane, #cif-band, #cif-cap", { autoAlpha: 0 }, 16);
+          T.cifras.set("#cif-serie .e3x-step i", { scaleY: 0, transformOrigin: "50% 100%" }, 16);
+          riseBlocks(T.cifras, 16, "#cif-seg button", 16.14, { y: 14, dur: 0.7, stagger: 0.06 });
+          ft(T.cifras, 16, "#cif-read", { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.75, ease: "power3.out", immediateRender: false }, 16.22);
+          riseBlocks(T.cifras, 16, "#cif-kpis .e3x-kpi", 16.38, { y: 26, dur: 0.9, stagger: 0.12 });
+          animateIconScenes(T.cifras, 16, "#cif-kpis .ki-scene", 16.48);
+          ft(T.cifras, 16, "#cif-serie", { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: "power3.out", immediateRender: false }, 16.85);
+          ft(T.cifras, 16, "#cif-serie .e3x-step i", { scaleY: 0 }, { scaleY: 1, duration: 0.9, stagger: 0.07, ease: "power2.inOut", immediateRender: false }, 16.95);
+          riseBlocks(T.cifras, 16, "#cif-row > div", 17.2, { y: 18, dur: 0.75, stagger: 0.08 });
+          riseBlocks(T.cifras, 16, "#cif-ok, #scene-cifras .e3x-audit .pane", 17.4, { y: 16, dur: 0.75, stagger: 0.1 });
+          riseBlocks(T.cifras, 16, "#cif-band, #cif-cap", 17.65, { y: 12, dur: 0.6, stagger: 0.08, ease: "sine.out" });
+        }
+        if (T.lecciones) {
+          // Lectura en 4 actos: resultados → columnas → personas → compromisos.
+          T.lecciones.set("#lec-results .kick, #lec-results .res, #lec-cols .col, #lec-people .person, #lec-plan .e3-plan-h, #lec-plan .step, #lec-src, #scene-lecciones .l3-right > .kick", { autoAlpha: 0 }, 24);
+          ft(T.lecciones, 24, "#lec-results .kick", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.55, ease: "power2.out", immediateRender: false }, 24.12);
+          riseBlocks(T.lecciones, 24, "#lec-results .res", 24.28, { y: 28, dur: 0.95, stagger: 0.14 });
+          animateIconScenes(T.lecciones, 24, "#lec-results .ki-scene", 24.4);
+          riseBlocks(T.lecciones, 24, "#lec-cols .col", 24.78, { y: 24, dur: 0.9, stagger: 0.13 });
+          animateIconScenes(T.lecciones, 24, "#lec-cols .ki-scene", 24.9);
+          ft(T.lecciones, 24, "#scene-lecciones .l3-right > .kick", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, 25.15);
+          riseBlocks(T.lecciones, 24, "#lec-people .person", 25.22, { y: 20, dur: 0.8, stagger: 0.1 });
+          riseBlocks(T.lecciones, 24, "#lec-plan .e3-plan-h, #lec-plan .step", 25.55, { y: 16, dur: 0.7, stagger: 0.08 });
+          ft(T.lecciones, 24, "#lec-src", { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: "sine.out", immediateRender: false }, 25.85);
+        }
         // Portada y cierre: misma cabecera y nombre al final.
         [["cover", 0], ["close", 32]].forEach(([id, start]) => {
           const tl = T[id];
@@ -6075,6 +6716,7 @@
         timeline.pause();
         timeline.tweenTo(time, {
           duration,
+          // none = velocidad constante: si se acelera el inicio, la carga “desaparece”.
           ease: "none",
           onComplete: () => {
             if (token === playToken && playingSceneId === scene.sceneId) {
@@ -6098,7 +6740,7 @@
           timeline.progress(1);
           if (scene.sceneId === "cover") setCoverMarkState(true, true);
           if (playingSceneId === scene.sceneId) playingSceneId = null;
-        }, 3200);
+        }, 4200);
       }
 
       function playSceneEntrance(scene, time) {
@@ -6580,7 +7222,7 @@
         window.addEventListener("keydown", (event) => {
           if (event.key === "Escape" && !document.documentElement.classList.contains("lb-open")) closeAll();
         });
-      })();
-        </script>
-  </body>
+})();
+</script>
+</body>
 </html>
