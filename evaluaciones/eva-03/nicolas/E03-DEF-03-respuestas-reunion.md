@@ -45,7 +45,13 @@ Giannina abre y lidera la integración general. Tú sostienes **inventario, tick
 
 ## 4. ¿Cuál fue tu contribución al trabajo colectivo y qué aprendizajes destacas?
 
-**[PENDIENTE: lo completas tú.]** Debe reflejar tu trabajo real en inventario, tickets, sprints y C-05 en lo técnico, sin atribuirte el de los demás.
+**Borrador basado en los commits de Eva 2 (revisar antes de la reunión):**
+
+Mi aporte fue el control de cambios y la parte técnica del piloto. Redefiní C-05 como un chatbot de FAQ con canal de soporte, y lo dejé condicionado a la priorización de la cola (C-06), a un tope de API y a un corpus de FAQ curado. Preparé el presupuesto de GCloud y Gemini, el redimensionamiento del techo y las tablas de KPI con la protección de datos del lago (C-05d). En Eva 3 dejé mi tramo de inventario, tickets y el respaldo de sprint, con el texto de C-05 diferido. [CONFIRMAR: cifras de sprint y export de Trello, si ya están.]
+
+Lo que más me llevo es que un cambio técnico se presenta con su costo y su condición desde el principio. Un pedido sin techo ni capacidad no se construye, aunque sea útil.
+
+> **Nota:** en el repo no hay código de backend. La evidencia es de documentación y de presupuesto. Si en la reunión preguntan por código, no conviene afirmar más de lo que hay en los commits.
 
 ---
 
