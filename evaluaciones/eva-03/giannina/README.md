@@ -11,6 +11,8 @@ Piezas de Giannina Guerrero para la reunión de cierre del proyecto Kiran. GPY11
 
 ## Cómo abrir las láminas
 
+La presentación del equipo, con las tres láminas juntas, está en `../presentacion/index.html`. Este archivo sigue teniendo la lámina 1 y la lámina 3.
+
 Abrir `laminas/index.html` en el navegador. Las flechas del teclado cambian de lámina. Las tipografías están en `laminas/assets/fonts`, así que funciona sin conexión. Para imprimir o exportar, usar Imprimir del navegador con fondo activado.
 
 El sistema visual es el mismo de la Evaluación II: azul navy, ámbar, la K de Kiran, Montserrat, IBM Plex Sans e IBM Plex Mono.

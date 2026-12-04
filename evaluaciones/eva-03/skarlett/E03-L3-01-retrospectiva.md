@@ -2,7 +2,7 @@
 
 **Quién facilita:** Skarlett Tropan. Participan los cuatro.  
 **Para:** marco de la lámina 3 y las respuestas de la reunión.  
-**Estado:** borrador. Sale de lo ya escrito en Eva 1, Eva 2 y las piezas de Giannina y Ari. **No está acordado** hasta que Nicolás, Ari y Giannina lo marquen. El recuadro de Nicolás lo escribe él (E03-L3-04). El de Ari ya está en su ficha. El de Giannina ya está en la lámina.
+**Estado:** borrador. Sale de lo ya escrito en Eva 1, Eva 2 y las piezas de Giannina y Ari. Las tres columnas ya están pegadas en `evaluaciones/eva-03/presentacion/index.html` para poder ensayar. **No está acordado** hasta que Nicolás, Ari y Giannina lo marquen. El recuadro de Nicolás lo escribe él (E03-L3-04). El de Ari ya está en su ficha. El de Giannina ya está en la lámina.
 
 Si alguien cambia una frase, se corrige este archivo y la lámina 3 antes del ensayo.
 

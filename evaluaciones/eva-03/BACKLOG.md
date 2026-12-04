@@ -94,10 +94,10 @@ Responsable de la épica: los cuatro.
 
 - Responsable: Equipo (los cuatro)
 - Prioridad: Media
-- Estado: Pendiente
+- Estado: En uso — digital, el HTML de `evaluaciones/eva-03/presentacion/index.html`: portada, tres láminas y cierre, con el mismo sistema visual de la Evaluación II. Falta el visto bueno de los cuatro por si alguien prefiere papel.
 - Dependencias: ninguna
 
-**Descripción.** Las tres láminas pueden ser digitales (PowerPoint, Canva, Prezi u otra aplicación), analógicas (papel craft, cartulina, pizarra) o mixtas. El equipo elige un formato y se atiene a él en el diseño. Esta decisión no bloquea las cifras, pero sí el trabajo visual.
+**Descripción.** Las tres láminas pueden ser digitales (PowerPoint, Canva, Prezi u otra aplicación), analógicas (papel craft, cartulina, pizarra) o mixtas. El equipo elige un formato y se atiene a él en el diseño. Esta decisión no bloquea las cifras, pero sí el trabajo visual. Mientras el equipo no elija otra cosa, la presentación que se abre es el HTML: portada, las tres láminas y el cierre.
 
 **Criterios de aceptación.**
 
@@ -490,7 +490,7 @@ La reunión comunica a las partes interesadas los hitos, las cifras y las leccio
 
 - Responsable: Giannina Guerrero y Skarlett Tropan (co-responsables; Nicolás y Ari revisan el contenido)
 - Prioridad: Alta
-- Estado: En curso. Lámina 2 lista (`evaluaciones/eva-03/skarlett/laminas/index.html`). Faltan el cierre conjunto de la lámina 3 y la revisión de Nicolás y Ari
+- Estado: En curso. Portada, las tres láminas y el cierre ya están en `evaluaciones/eva-03/presentacion/index.html`, con la animación de la Evaluación II. La lámina 3 usa el borrador de la retrospectiva. Faltan el recuadro de Nicolás, el visto bueno de los cuatro y la revisión de Nicolás y Ari.
 - Dependencias: E03-EQ-04, E03-L1-04, E03-L2-05, E03-L3-02
 
 **Descripción.** Pasan el contenido acordado a las tres láminas finales, con la línea gráfica de Kiran (azul navy, ámbar y la K). Giannina lidera la composición del mapa de la lámina 1. Skarlett lidera la de la infografía de la lámina 2. La lámina 3 la cierran entre las dos, respetando el marco grupal y los recuadros. Nicolás y Ari revisan que no se haya alterado el sentido de las cifras ni de los componentes.

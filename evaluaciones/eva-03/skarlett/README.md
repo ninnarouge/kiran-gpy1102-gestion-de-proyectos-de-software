@@ -13,6 +13,8 @@ Piezas de calidad e impacto para el cierre de Kiran. Corte informado: **9 de dic
 
 ## Cómo abrir la lámina 2
 
+La presentación del equipo, con las tres láminas juntas, está en `../presentacion/index.html`. Esta carpeta sigue teniendo la lámina 2 sola.
+
 Abrir `laminas/index.html` en el navegador. Usa las mismas tipografías y la K de `../giannina/laminas/assets`, así que esa carpeta tiene que seguir al lado. Para imprimir, usar Imprimir del navegador con fondo activado.
 
 ## Qué adopta este cierre (para que el equipo lo ratifique)
