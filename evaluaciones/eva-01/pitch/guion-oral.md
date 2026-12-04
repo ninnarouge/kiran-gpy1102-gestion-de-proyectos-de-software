@@ -14,21 +14,23 @@ Lo de arriba de cada lámina se dice. Lo de **Ayuda memoria**, después del espa
 
 ## Tiempos
 
-| Reloj | Lámina | Quién |
-|---|---|---|
-| 0:00 | 1 Portada | Giannina · 40 s |
-| 0:40 | 2 Problema | Giannina · 55 s |
-| 1:35 | 3 Valor | Skarlett · 1:00 |
-| 2:35 | 4 Flujo | Skarlett · 1:10 |
-| 3:45 | 5 Alcance | Giannina · 1:10 |
-| 4:55 | 6 Frontera | Giannina · 1:00 |
-| 5:55 | 7 EDT | Nicolás · 1:15 |
-| 7:10 | 8 Ruta crítica | Nicolás · 1:20 |
-| 8:30 | 9 PERT | Nicolás · 1:10 |
-| 9:40 | 10 Híbrido | Ari 50 s → Skarlett 40 s |
-| 11:10 | 11 Contexto | Ari · 1:25 |
-| 12:35 | 12 Herramientas | Ari · 1:25 |
-| 14:00 | 13 Cierre | Skarlett · 50 s |
+
+| Reloj | Lámina          | Quién                    |
+| ----- | --------------- | ------------------------ |
+| 0:00  | 1 Portada       | Giannina · 40 s          |
+| 0:40  | 2 Problema      | Giannina · 55 s          |
+| 1:35  | 3 Valor         | Skarlett · 1:00          |
+| 2:35  | 4 Flujo         | Skarlett · 1:10          |
+| 3:45  | 5 Alcance       | Giannina · 1:10          |
+| 4:55  | 6 Frontera      | Giannina · 1:00          |
+| 5:55  | 7 EDT           | Nicolás · 1:15           |
+| 7:10  | 8 Ruta crítica  | Nicolás · 1:20           |
+| 8:30  | 9 PERT          | Nicolás · 1:10           |
+| 9:40  | 10 Híbrido      | Ari 50 s → Skarlett 40 s |
+| 11:10 | 11 Contexto     | Ari · 1:25               |
+| 12:35 | 12 Herramientas | Ari · 1:25               |
+| 14:00 | 13 Cierre       | Skarlett · 50 s          |
+
 
 Giannina 3:45 · Skarlett 3:40 · Nicolás 3:45 · Ari 3:40.
 
@@ -41,7 +43,6 @@ Buenas tardes, profesor Sáez. Somos Giannina, Nicolás, Ari y Skarlett.
 Esta organización ya instala kits solares en una comunidad de India. Nosotros no fabricamos paneles ni los ponemos en los techos. Planificamos Kiran: el software que hace visible esa energía, para poder repararla y reportarla con datos reales.
 
 Nuestra promesa es visibilidad que mantiene la energía activa. Un piloto, de septiembre a diciembre, con un techo de veinte mil setecientos dólares.
-
 
 Ayuda memoria
 
@@ -62,7 +63,6 @@ El problema no es que falte el kit. El kit puede estar en el techo y, igual, el 
 En el terreno no hay luz, nadie avisó que falló y no existe un ticket. En el papel, el mismo kit aparece como si siguiera entregando energía. Esa diferencia no viaja: el técnico no sabe a cuál ir, y quien pone la plata recibe un número que ya no es cierto.
 
 A eso le llamamos kit fantasma. Kiran nace para que esa mentira deje de pasar.
-
 
 Ayuda memoria
 
@@ -86,7 +86,6 @@ Quién lo usa: el técnico, para ir al techo correcto; la dirección, para ver e
 
 No prometemos impacto con un dibujo. Prometemos un dato que se puede auditar.
 
-
 Ayuda memoria
 
 Un **entregable** es algo verificable: se puede abrir y contrastar. “Mejorar la operación” no es entregable. “Tablero donde se ve el estado de cada kit” sí lo es.
@@ -106,7 +105,6 @@ Cada falla queda atada al kit que la originó. Eso es trazabilidad: poder respon
 Primero, un inventario vivo: comunidad, hogar, kit y responsable. Después, solo tres estados: activo, en falla o dado de baja. Si el estado miente, miente todo lo demás. Luego el ticket nace desde ese kit y se le puede asignar al técnico: no se pierde en WhatsApp. Al final, el reporte de diciembre se alimenta de esa misma operación.
 
 Si se corta un eslabón, volvemos al kit fantasma. Esa cadena es el producto.
-
 
 Ayuda memoria
 
@@ -130,7 +128,6 @@ Se da por bueno si cada kit tiene hogar y estado; si el ticket nace de una falla
 
 Antes de inflar el inventario, preguntamos por separado al técnico, al partner y a dirección. Así no gana solo quien habla más fuerte.
 
-
 Ayuda memoria
 
 **Alcance del producto** es cómo queda el software. **Alcance del proyecto** es todo el trabajo para entregarlo, incluida la gestión: acta, pruebas, capacitación, despliegue. Si solo listamos pantallas, el producto puede “estar listo” y el proyecto, no.
@@ -153,7 +150,6 @@ Afuera: fabricar o instalar paneles, tendido eléctrico, cobros, una app para ca
 
 Somos cuatro más un técnico local. Hay un techo de plata. El reporte del 4 de diciembre no se mueve. Y damos por hecho que ese técnico existe y puede cargar datos aunque no haya señal. Si aparece un deseo nuevo, no se improvisan paneles: entra por control de cambios.
 
-
 Ayuda memoria
 
 Tres palabras que el ramo pide no mezclar. **Exclusión**: trabajo que explícitamente no se hará (instalar paneles). **Restricción**: límite sobre lo que sí se hace (equipo, plata, fecha). **Supuesto**: algo que damos por verdadero para poder planificar (hay técnico; se puede cargar sin señal). Si el supuesto falla, aparece un **riesgo**. Pregunta de control: ¿no se hace, se hace con techo, o se asume cierto?
@@ -173,7 +169,6 @@ La EDT es el árbol de todo el trabajo acordado. Siete frentes, cada uno con due
 Giannina dirige el proyecto y hace el tablero. Yo me hago cargo del inventario y de los tickets. Skarlett, del impacto y del traspaso. Ari, de la nube y de la privacidad.
 
 Somos cuatro y hay un techo de veinte mil setecientos dólares. Pero el código no opera solo. El recurso frágil es el técnico local: no está full time. Si no carga el estado, el inventario, los tickets y el traspaso no se pueden creer. Por eso ese trabajo está en la ruta crítica, aunque esa persona no sea del equipo de desarrollo.
-
 
 Ayuda memoria
 
@@ -197,7 +192,6 @@ Eso no significa que el plan no tenga margen. El margen está en otros caminos, 
 
 Los sprints son el ritmo de trabajo del equipo. Los nodos ámbar son la ruta crítica. No son la misma cosa. A dirección le mostramos cinco hitos. Al equipo, el Gantt y los sprints.
 
-
 Ayuda memoria
 
 Una **actividad** es trabajo programable: tiene duración, predecesora y recursos. La EDT dice qué producir; la actividad dice cuándo.
@@ -219,7 +213,6 @@ La prueba en terreno no tiene un número único. El pueblo puede salir limpio, n
 Por eso no pusimos un dedo al aire. Preguntamos tres veces: ¿y si todo fluye? Cinco días. ¿Y si sale como esperamos? Siete. ¿Y si el terreno se complica? Trece. El escenario más probable pesa más. Eso da casi ocho días, y en el plan quedan ocho.
 
 Con eso el mal escenario ya está dentro de esa actividad. No le estamos sumando holgura a la ruta crítica. Estamos siendo honestos con lo más incierto del piloto.
-
 
 Ayuda memoria
 
@@ -251,7 +244,6 @@ Los indicadores se leen con dato real. No están en la ruta crítica.
 
 Sprint 0 ya habilitó. En S1 a S4, ocho de diez días. Si no alcanza, espera el pulido —no el 4 de diciembre.
 
-
 Ayuda memoria
 
 **Predictivo**: se detalla alcance, tiempo y costo temprano; el cambio pasa por control formal. Sirve cuando hay certeza (estados del kit, privacidad, fecha del donante). **Adaptativo**: se entrega un incremento, se mira y se ajusta. En Kiran es UX del tablero, flujo de tickets, indicadores de impacto y soporte local. **Híbrido** no es “un poco de cada uno”: es combinarlos a propósito, según el contexto.
@@ -280,7 +272,6 @@ Y hay un técnico en terreno, con otra forma de trabajar. Pantallas simples. El 
 
 Eso que no controlamos son factores ambientales. Lo que sí usamos —plantillas, Gantt, Trello, este plan— son activos de la organización. Y una sola idea de disciplina: cargar un kit no puede depender de que alguien se acuerde.
 
-
 Ayuda memoria
 
 **EEF** (factores ambientales de la empresa): condiciones que el equipo no controla y que igual entran a planificar. Pueden ser internas (cultura, equipo de cuatro) o externas (donantes, señal, datos de hogares). **OPA** (activos de los procesos de la organización): lo que sí usamos —plantillas, este plan, Trello—. No se invierten. El error de la rúbrica es listar EEF sin impacto: “hay donantes” no basta; “por eso el 4 de diciembre es inamovible” sí.
@@ -305,7 +296,6 @@ La pizarra nos alinea en quince minutos. Tampoco es el cronograma.
 
 Y los datos de hogares no se suben a Trello ni al archivo de gestión.
 
-
 Ayuda memoria
 
 Elegir herramienta es una **decisión de planificación**, no de marca. La herramienta sigue a la estrategia. En híbrido hace falta una pieza para la línea base (Libre) y otra para el flujo semanal (Trello).
@@ -327,7 +317,6 @@ Es que cada kit tenga un estado que se pueda verificar, que cada falla se vea y 
 No prometemos cero fallas. Prometemos que la falla deje de ser invisible.
 
 Visibilidad que mantiene la energía activa. Gracias. Quedamos para las preguntas.
-
 
 Ayuda memoria
 
