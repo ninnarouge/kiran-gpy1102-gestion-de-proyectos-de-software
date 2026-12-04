@@ -23,6 +23,18 @@ Giannina abre y lidera la integración general. Tú sostienes **inventario, tick
 - Trello y Excel pueden separarse. Sin export de Trello al corte, no se afirma un porcentaje de sprint.
 - Un canal nuevo se discute con techo antes de construirse (C-05).
 
+**Comparación con Windows Vista.** Vista tenía un build lab que ocultaba el avance real. En Kiran, el riesgo equivalente es Trello sin export al corte. Por eso el avance se mide en una sola fuente y se revisa en cada corte.
+
+**Lo que sí se adoptó (con evidencia):**
+- Pedidos nuevos se evalúan antes de construir. Se evaluaron seis solicitudes y la foto en el ticket se rechazó porque empujaba el informe del 4 de diciembre.
+- Estados del kit, privacidad y fecha de reporte se fijaron en la línea base. Si cambian, es control de cambios.
+- C-05 quedó diferido, sin construir, con techo en US$ 20.700 y API en US$ 0.
+- Contingencia de US$ 1.890 sin uso. Si la desviación supera el 10 %, se detiene el gasto no comprometido.
+- Hitos con fecha de corte (19 oct, 9 nov, 4 dic y 9 dic), con gasto registrado en el tiempo.
+- Límite de 2 tarjetas en curso por persona, y timebox: lo que no entra en el sprint vuelve al backlog.
+
+**Lo que no se adoptó (y lo digo yo):** la calidad se midió solo el 19 de octubre y después quedó "sin base". Trello no tiene export al 9 de diciembre. Dirigir y construir en la misma persona sigue sin resolverse.
+
 ## 3. ¿Cuál es el balance de cierre y las áreas de éxito?
 
 **Respuesta.** Cierre al 9 de diciembre conforme a la línea base: avance 100 %, gasto igual a la base (US$ 18.810), techo sin mover (US$ 20.700), contingencia sin uso, API en US$ 0, C-05 diferido.
