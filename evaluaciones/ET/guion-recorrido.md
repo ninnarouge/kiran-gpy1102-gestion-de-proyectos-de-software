@@ -1,0 +1,31 @@
+# Guion del recorrido · 6 minutos
+
+La defensa dura 15 minutos con preguntas. Este guion usa 6. El resto queda para el docente. Se proyecta la primera lámina de cada sección. La segunda se abre solo si preguntan.
+
+Giannina conduce los traspasos. El texto entre corchetes lo reemplaza quien arma esa sección.
+
+## 0:00 · Giannina · A1 · 1:00
+
+El plan preliminar de la Evaluación 1 dejó la línea base escrita. El alcance es el software del piloto: inventario, tablero, tickets e informe. El cronograma va del 14 de septiembre al 9 de diciembre, con hitos el 19 de octubre, el 9 de noviembre, el 4 de diciembre y el 9 de diciembre. El recurso es un techo de US$ 20.700 sobre una base de US$ 18.810.
+
+Esa etapa tuvo una base clara y un punto ciego. La fortaleza fue dejar alcance, fechas y techo antes de construir. La debilidad fue que dirección y construcción del tablero cayeron en la misma persona, y que la calidad no quedó con una medición en cada corte.
+
+Nicolás, esas tres piezas se usaron en el caso así.
+
+## 1:00 · Nicolás · A2 · 1:10
+
+[Nicolás: dos estrategias del caso, con ejemplo. Cierra con la regla del estado verdadero del kit y entrega a Skarlett.]
+
+## 2:10 · Skarlett · A3 · 1:20
+
+[Skarlett: los cinco pasos del cambio y un ejemplo. La foto en el ticket se rechazó porque desplazaba el informe del 4 de diciembre. C-05 quedó diferido. Entrega a Ari el efecto en el techo.]
+
+## 3:30 · Ari · A4 · 1:10
+
+[Ari: gasto US$ 18.810, techo US$ 20.700, contingencia US$ 1.890 sin uso, API US$ 0. La dificultad fue un cambio que pedía US$ 21.040. La solución fue no construirlo. Entrega a Giannina.]
+
+## 4:40 · Giannina · A5 · 1:20
+
+El piloto cerró donde el plan decía. Cuatro hitos en fecha, avance 100 % y gasto de US$ 18.810, igual a la base. El objetivo inicial se cumplió: inventario, tablero, tickets e informe, con soporte humano.
+
+El límite se dice junto con el logro. La calidad tiene un real el 19 de octubre, 3 por 1.000, dentro del umbral. Noviembre y diciembre quedan sin base. C-05 no se construyó y el techo no se movió. Quedamos disponibles para las preguntas.
