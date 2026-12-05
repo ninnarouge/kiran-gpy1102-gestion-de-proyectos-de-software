@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiran · Respaldo financiero · 9 dic 2026</title>
+<style>
+:root{
+  --navy:#10263d; --amber:#e59a24; --paper:#f7f3ea; --ink:#14212d;
+  --muted:#4e5e6b; --ok:#1f6a50; --ok-bg:#e1eee7; --line:#d2c6b4; --card:#fdfbf6;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);
+  font:16px/1.4 "Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 32px 40px}
+header{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;
+  border-bottom:4px solid var(--amber);padding-bottom:14px;margin-bottom:22px}
+h1{margin:0;font-size:28px;letter-spacing:-.02em;color:var(--navy)}
+.meta{color:var(--muted);font-size:14px;text-align:right}
+.note{margin:0 0 20px;padding:10px 14px;background:#fff6e6;border-left:4px solid var(--amber);color:var(--navy);font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--navy);padding:14px 16px}
+.kpi b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.kpi strong{display:block;font-size:28px;color:var(--navy);letter-spacing:-.02em}
+.kpi span{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
+.kpi.ok{border-top-color:var(--ok)}
+table{width:100%;border-collapse:collapse;background:var(--card);margin-bottom:18px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:#f3eee4}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--ok-bg);color:var(--ok);font-weight:600;font-size:13px}
+h2{margin:22px 0 10px;font-size:18px;color:var(--navy)}
+footer{margin-top:8px;font-size:13px;color:var(--muted)}
+@media print{
+  @page{size:landscape;margin:12mm}
+  .note{break-inside:avoid}
+  header{border-bottom-width:3px}
+}
+@media (max-width:800px){.kpis{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Respaldo financiero y de nube</h1>
+      <p class="meta" style="text-align:left;margin:6px 0 0">Kiran · GPY1102 · Ari Araya · no sustituye la lámina 2</p>
+    </div>
+    <p class="meta">Corte de cierre<br><strong style="color:var(--navy);font-size:18px">9 de diciembre de 2026</strong></p>
+  </header>
+  <p class="note">Si preguntan el detalle detrás de la infografía, abrir esta hoja. Las cifras coinciden con E03-L2-01 y con el Excel <code>Tablero-KPI-Kiran-cierre-9dic.xlsx</code>. El 19 de octubre (US$ 10.346) no se tocó.</p>
+
+  <div class="kpis">
+    <div class="kpi ok"><b>Gasto ejecutado</b><strong>US$ 18.810</strong><span>100 % de la base</span></div>
+    <div class="kpi ok"><b>Techo aprobado</b><strong>US$ 20.700</strong><span>No se redimensionó</span></div>
+    <div class="kpi ok"><b>Desviación</b><strong>0 %</strong><span>Umbral 10 % · no se detuvo gasto</span></div>
+    <div class="kpi ok"><b>API / C-05</b><strong>US$ 0</strong><span>Canal diferido · tope 120 sin uso</span></div>
+  </div>
+
+  <h2>Presupuesto al cierre</h2>
+  <table>
+    <thead><tr><th>Concepto</th><th class="num">US$</th><th>Lectura</th></tr></thead>
+    <tbody>
+      <tr><td>Base del plan</td><td class="num">18.810</td><td>Trabajo planificado, sin contingencia</td></tr>
+      <tr><td>Gasto ejecutado</td><td class="num">18.810</td><td>Igual al plan de cierre</td></tr>
+      <tr><td>Techo aprobado</td><td class="num">20.700</td><td>Pedido de 21.040 no autorizado</td></tr>
+      <tr><td>Contingencia</td><td class="num">1.890</td><td><span class="tag">Sin uso</span> · 10 % de la base (rótulo Eva 1 decía 12 %)</td></tr>
+      <tr><td>API de modelo</td><td class="num">0 / 120</td><td>Tope por si C-05 entraba</td></tr>
+      <tr><td>Hundidos (estudio de terreno)</td><td class="num">2.800</td><td>Fuera del techo; no decide</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Serie de gasto (real = plan tras el 19 oct)</h2>
+  <table>
+    <thead>
+      <tr><th>Corte</th><th>Hito</th><th class="num">Plan</th><th class="num">Real</th><th>Desviación</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>19 oct 2026</td><td>Inventario validado</td><td class="num">10.346</td><td class="num">10.346</td><td>0 % · congelado Eva 2</td></tr>
+      <tr><td>9 nov 2026</td><td>Tablero operativo</td><td class="num">14.672</td><td class="num">14.672</td><td>0 %</td></tr>
+      <tr><td>4 dic 2026</td><td>Tickets, pruebas e informe</td><td class="num">18.434</td><td class="num">18.434</td><td>0 %</td></tr>
+      <tr><td>9 dic 2026</td><td>Cierre y traspaso</td><td class="num">18.810</td><td class="num">18.810</td><td>0 %</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Nube y C-05</h2>
+  <table>
+    <thead><tr><th>Ítem</th><th>Estado al 9 dic</th></tr></thead>
+    <tbody>
+      <tr><td>Hosting del aplicativo</td><td>Dentro de la base; no hay factura extra de canal</td></tr>
+      <tr><td>Consola / API Gemini</td><td>US$ 0 · C-05 diferido a segunda fase</td></tr>
+      <tr><td>Regla del 10 %</td><td>Si se cruza, se detiene gasto no comprometido. Aquí no aplicó</td></tr>
+      <tr><td>GPU, lago, modelo propio</td><td>Fuera de la ventana</td></tr>
+    </tbody>
+  </table>
+
+  <footer>Fuente única: Tablero-KPI-Kiran-cierre-9dic.xlsx · Lectura para dirección: E03-L2-07 · Equipo Kiran, sección 001-V.</footer>
+</div>
+</body>
+</html>
