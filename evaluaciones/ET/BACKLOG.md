@@ -35,7 +35,7 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 ### ET-GG-02. A5, síntesis final
 
 - Estado: Borrador listo en `giannina/A5-sintesis-final.md` y en `giannina/laminas/index.html`
-- Listo cuando: Skarlett confirma que noviembre y diciembre siguen como calidad sin base
+- Listo cuando: Skarlett confirma que noviembre y diciembre siguen como calidad sin base. Confirmado en `skarlett/A3-gestion-del-cambio.md`
 
 ### ET-GG-03. Recorrido y respuestas propias
 
@@ -54,9 +54,9 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 
 ### ET-ST-01. A3, gestión del cambio
 
-- Estado: Pendiente
+- Estado: Listo
 - Archivo: `skarlett/A3-gestion-del-cambio.md`
-- Listo cuando: se ven los cinco pasos, los seis pedidos y la reflexión de cómo se sostuvo el plan. La respuesta B5 dice el logro y el límite de calidad en la misma frase
+- Listo cuando: se ven los cinco pasos, los seis pedidos y la reflexión de cómo se sostuvo el plan. La respuesta B5 dice el logro y el límite de calidad en la misma frase. Cumplido en las láminas 6 y 7 y en la guía oral.
 
 ## Ari Araya
 

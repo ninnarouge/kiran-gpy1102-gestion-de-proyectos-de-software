@@ -1,0 +1,9 @@
+{
+  "name": "kiran-et-export",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1"
+  }
+}

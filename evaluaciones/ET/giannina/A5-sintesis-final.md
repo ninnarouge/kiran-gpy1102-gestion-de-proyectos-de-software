@@ -43,4 +43,4 @@ Texto dicho:
 
 Si preguntan la serie de gasto, la respuesta es de Ari: 10.346, 14.672, 18.434 y 18.810. Giannina no la abre en esta lámina.
 
-Confirmación que falta: Skarlett revisa que la calidad de noviembre y diciembre siga como sin base.
+Confirmado por Skarlett: la calidad de noviembre y diciembre sigue sin base. No se copia el 3 del 19 de octubre ni se usa el 5 del umbral como conteo.

@@ -18,7 +18,7 @@ Nicolás, esas tres piezas se usaron en el caso así.
 
 ## 2:10 · Skarlett · A3 · 1:20
 
-[Skarlett: los cinco pasos del cambio y un ejemplo. La foto en el ticket se rechazó porque desplazaba el informe del 4 de diciembre. C-05 quedó diferido. Entrega a Ari el efecto en el techo.]
+Un cambio no se construye de conversación. Pasa por cinco pasos: identificar, evaluar, decidir, actualizar el plan y construir. La foto en el ticket se identificó, se evaluó y se rechazó porque desplazaba el informe del 4 de diciembre. De los seis pedidos, C-05 quedó diferido: pedía un techo de US$ 21.040 y no se autorizó. El techo siguió en US$ 20.700. Ari, así quedó el recurso.
 
 ## 3:30 · Ari · A4 · 1:10
 

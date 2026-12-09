@@ -57,8 +57,8 @@ Orden de las 12 láminas:
 3. A1 Lectura del plan. Giannina.
 4. A2 Mapa de integración. Nicolás revisa.
 5. A2 Estrategias del caso. Nicolás revisa.
-6. A3 Proceso de cambio. Skarlett revisa.
-7. A3 Seis pedidos. Skarlett revisa.
+6. A3 Proceso de cambio. Skarlett.
+7. A3 Seis pedidos y la estrategia que sostuvo el plan. Skarlett.
 8. A4 Recursos. Ari revisa.
 9. A5 Reporte de estado, plan contra real. Skarlett y Ari.
 10. A5 Síntesis. Giannina.
@@ -66,6 +66,8 @@ Orden de las 12 láminas:
 12. Cierre.
 
 Abrir el archivo y usar las flechas. F pone la lámina en pantalla completa. El botón de notas abre el guion de esa lámina.
+
+La entrega local de Skarlett está en `entrega/SkarlettTropan-001V-A.zip`. No está subida. Trae la presentación, el PDF, los integrantes y su guía oral. Los apellidos son los que ya estaban escritos en el repositorio. SPI y CPI no se agregaron: no están en las evaluaciones.
 
 Las cuatro láminas sueltas de Giannina siguen en `giannina/laminas/index.html`. El contenido ya está integrado en la presentación de entrega.
 
