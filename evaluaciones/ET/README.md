@@ -59,7 +59,7 @@ Orden de las 12 láminas:
 5. A2 Estrategias del caso. Nicolás revisa.
 6. A3 Proceso de cambio. Skarlett.
 7. A3 Seis pedidos y la estrategia que sostuvo el plan. Skarlett.
-8. A4 Recursos. Ari revisa.
+8. A4 Recursos. Ari, lista.
 9. A5 Reporte de estado, plan contra real. Skarlett y Ari.
 10. A5 Síntesis. Giannina.
 11. Retrospectiva. Cada persona revisa su tarjeta.
