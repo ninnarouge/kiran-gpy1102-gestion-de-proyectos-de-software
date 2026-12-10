@@ -42,4 +42,4 @@ Texto dicho:
 
 > La fortaleza de esa etapa fue decidir alcance, fecha y techo antes de construir. El punto ciego también quedó visto: yo dirigía y además construía el tablero, y el plan no exigía una medición de calidad en cada corte. Eso se nota después, en el cierre: la calidad tiene un solo real, el 19 de octubre.
 
-Confirmación que falta: Nicolás revisa la frase de alcance. Ari revisa techo y contingencia.
+Confirmación que falta: Nicolás revisa la frase de alcance. Ari confirmó techo US$ 20.700, base US$ 18.810 y contingencia US$ 1.890 al 10 %. El 12 % de la ficha de cierre no se usa.

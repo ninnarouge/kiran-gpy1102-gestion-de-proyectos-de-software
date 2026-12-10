@@ -22,7 +22,7 @@ Un cambio no se construye de conversación. Pasa por cinco pasos: identificar, e
 
 ## 3:30 · Ari · A4 · 1:10
 
-[Ari: gasto US$ 18.810, techo US$ 20.700, contingencia US$ 1.890 sin uso, API US$ 0. La dificultad fue un cambio que pedía US$ 21.040. La solución fue no construirlo. Entrega a Giannina.]
+El gasto cerró en US$ 18.810, igual a la base, desviación 0 %, bajo el techo de US$ 20.700. La contingencia de US$ 1.890, el 10 % de la base, no se usó, y la API quedó en US$ 0 de un tope de 120. La dificultad fue C-05, que pedía un techo de US$ 21.040. La solución fue no construirlo. En personas, dirección y construcción cayeron en la misma persona; en el próximo plan se separan. El tope de nube queda escrito en la solicitud antes de construir. El objetivo, inventario, tablero, tickets e informe, cabe en el techo. No calculo una rentabilidad: el caso no trae esos datos. Giannina, así cerró el recurso.
 
 ## 4:40 · Giannina · A5 · 1:20
 

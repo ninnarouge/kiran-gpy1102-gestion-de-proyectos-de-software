@@ -30,7 +30,7 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 ### ET-GG-01. A1, plan preliminar y lectura de esa etapa
 
 - Estado: Borrador listo en `giannina/A1-plan-preliminar.md` y en `giannina/laminas/index.html`
-- Listo cuando: Nicolás confirma la debilidad de alcance y Ari confirma el techo de la lámina
+- Listo cuando: Nicolás confirma la debilidad de alcance. Ari ya confirmó el techo y la contingencia al 10 % en `ari/A4-recursos.md`
 
 ### ET-GG-02. A5, síntesis final
 
@@ -62,6 +62,6 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 
 ### ET-AA-01. A4, recursos
 
-- Estado: Pendiente
+- Estado: Listo
 - Archivo: `ari/A4-recursos.md`
-- Listo cuando: están el resultado, la dificultad y la solución. La viabilidad usa el techo de US$ 20.700 y no calcula una rentabilidad con datos que el caso no trae
+- Listo cuando: están el resultado, la dificultad y la solución. La viabilidad usa el techo de US$ 20.700 y no calcula una rentabilidad con datos que el caso no trae. Cumplido en las dos láminas, en B4, en B6 y en `ari/guia-defensa-b4-b6.md`
