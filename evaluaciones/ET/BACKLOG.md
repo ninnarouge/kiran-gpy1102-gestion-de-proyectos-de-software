@@ -15,7 +15,7 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 ### ET-EQ-02. Armar la presentación común
 
 - Responsable: Giannina, cuando A2, A3 y A4 tengan texto
-- Estado: Pendiente
+- Estado: Pendiente. A2, A3 y A4 ya tienen texto; falta pasar A2 a la presentación común si Giannina lo pide
 - Depende de: ET-NB-01, ET-ST-01, ET-AA-01
 - Listo cuando: hay un solo archivo de láminas, con dos láminas por sección, y cada una cita la evidencia de la Evaluación 1, 2 o 3
 
@@ -29,8 +29,8 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 
 ### ET-GG-01. A1, plan preliminar y lectura de esa etapa
 
-- Estado: Borrador listo en `giannina/A1-plan-preliminar.md` y en `giannina/laminas/index.html`
-- Listo cuando: Nicolás confirma la debilidad de alcance. Ari ya confirmó el techo y la contingencia al 10 % en `ari/A4-recursos.md`
+- Estado: Borrador listo en `giannina/A1-plan-preliminar.md` y en `giannina/laminas/index.html`. Nicolás confirmó el alcance en `nicolas/A2-estrategias.md`
+- Listo cuando: Nicolás confirma la debilidad de alcance. Ari ya confirmó el techo y la contingencia al 10 % en `ari/A4-recursos.md`. La confirmación de alcance quedó escrita.
 
 ### ET-GG-02. A5, síntesis final
 
@@ -46,9 +46,9 @@ Estado de partida: la Evaluación 3 ya tiene integración, cierre y lecciones. E
 
 ### ET-NB-01. A2, estrategias contextualizadas
 
-- Estado: Pendiente
+- Estado: Listo
 - Archivo: `nicolas/A2-estrategias.md`
-- Listo cuando: cada estrategia nombra el caso (terreno, kit, empresa social) y la respuesta B1 cabe en 45 segundos
+- Listo cuando: cada estrategia nombra el caso (terreno, kit, empresa social) y la respuesta B1 cabe en 45 segundos. Cumplido en `nicolas/A2-estrategias.md` y en `nicolas/guia-defensa-a2-b1-b6.md`. B3 y B6 quedan escritas en el mismo archivo.
 
 ## Skarlett Tropan
 
