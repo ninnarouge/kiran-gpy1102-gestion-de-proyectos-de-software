@@ -2,30 +2,52 @@
 
 La defensa dura 15 minutos con preguntas. Este guion usa 6. El resto queda para el docente. Se proyecta la primera lámina de cada sección. La segunda se abre solo si preguntan.
 
-Giannina conduce los traspasos. El texto entre corchetes lo reemplaza quien arma esa sección.
+Cada integrante cierra su parte con una frase breve que entrega el tema al siguiente. Giannina abre y cierra el recorrido.
 
-## 0:00 · Giannina · A1 · 1:00
+## 0:00 · Giannina · A1 · 0:45
 
-El plan preliminar de la Evaluación 1 dejó la línea base escrita. El alcance es el software del piloto: inventario, tablero, tickets e informe. El cronograma va del 14 de septiembre al 9 de diciembre, con hitos el 19 de octubre, el 9 de noviembre, el 4 de diciembre y el 9 de diciembre. El recurso es un techo de US$ 20.700 sobre una base de US$ 18.810.
+El plan preliminar de la Evaluación 1 dejó escrita la línea base del piloto. El alcance quedó en el software, con una EDT bajo la regla del 100 %, y dejó fuera instalar paneles. El cronograma corre del 14 de septiembre al 9 de diciembre y fija cuatro hitos. La base es de US$ 18.810 y el techo, de US$ 20.700.
 
-Esa etapa tuvo una base clara y un punto ciego. La fortaleza fue dejar alcance, fechas y techo antes de construir. La debilidad fue que dirección y construcción del tablero cayeron en la misma persona, y que la calidad no quedó con una medición en cada corte.
+Esa etapa tuvo base clara y puntos ciegos de planificación. La fortaleza fue decidir antes de construir. Los puntos ciegos fueron el rol duplicado en la dirección y la construcción del tablero, y una calidad sin medición en cada corte.
 
-Nicolás, esas tres piezas se usaron en el caso así.
+Nicolás, sobre esa base el caso definió sus estrategias.
 
-## 1:00 · Nicolás · A2 · 1:10
+## 0:45 · Nicolás · A2 · 1:30
 
-[Nicolás: dos estrategias del caso, con ejemplo. Cierra con la regla del estado verdadero del kit y entrega a Skarlett.]
+Las estrategias salen del caso, no de una lista genérica. El enfoque es híbrido. La línea base queda fija: los estados del kit, la privacidad y la fecha del informe no se mueven. Sobre ella, el trabajo avanza en sprints de 10 días, con 8 comprometidos, dentro de 63 días hábiles. La ruta crítica no tiene holgura, así que lo que no cabe en el sprint vuelve al backlog y la fecha se mantiene.
 
-## 2:10 · Skarlett · A3 · 1:20
+Las demás estrategias nacen de condiciones concretas del terreno. La señal es irregular, por eso el técnico carga el estado por lotes cuando no hay conexión. Ese estado tiene que ser verdadero: cada kit con comunidad, hogar y responsable, activo, en falla o de baja. Un kit fantasma falsea el impacto que se informa.
 
-Un cambio no se construye de conversación. Pasa por cinco pasos: identificar, evaluar, decidir, actualizar el plan y construir. La foto en el ticket se identificó, se evaluó y se rechazó porque desplazaba el informe del 4 de diciembre. De los seis pedidos, C-05 quedó diferido: pedía un techo de US$ 21.040 y no se autorizó. El techo siguió en US$ 20.700. Ari, así quedó el recurso.
+El ticket nace de una falla y llega al técnico local, que trabaja a tiempo parcial y del que depende el dato. Por eso la integridad del inventario se cuida primero.
 
-## 3:30 · Ari · A4 · 1:10
+Project Libre guarda las fechas, Trello el trabajo, Excel el gasto y Git el código. La regla es una sola fuente de verdad entre las cuatro herramientas: si el estado del kit no es cierto, el tablero y el informe tampoco lo son.
 
-El gasto cerró en US$ 18.810, igual a la base, desviación 0 %, bajo el techo de US$ 20.700. La contingencia de US$ 1.890, el 10 % de la base, no se usó, y la API quedó en US$ 0 de un tope de 120. La dificultad fue C-05, que pedía un techo de US$ 21.040. La solución fue no construirlo. En personas, dirección y construcción cayeron en la misma persona; en el próximo plan se separan. El tope de nube queda escrito en la solicitud antes de construir. El objetivo, inventario, tablero, tickets e informe, cabe en el techo. No calculo una rentabilidad: el caso no trae esos datos. Giannina, así cerró el recurso.
+Skarlett, esa forma de trabajar se protege cuando entra un cambio.
 
-## 4:40 · Giannina · A5 · 1:20
+## 2:15 · Skarlett · A3 · 1:30
 
-El piloto cerró donde el plan decía. Cuatro hitos en fecha, avance 100 % y gasto de US$ 18.810, igual a la base. El objetivo inicial se cumplió: inventario, tablero, tickets e informe, con soporte humano.
+Un cambio no se construye porque se conversó. El control integrado de cambios tiene cinco pasos: identificar, evaluar el impacto en la triple restricción de alcance, plazo y costo, decidir, actualizar la línea base y construir. La evaluación también mira la capacidad del equipo y la calidad.
 
-El límite se dice junto con el logro. La calidad tiene un real el 19 de octubre, 3 por 1.000, dentro del umbral. Noviembre y diciembre quedan sin base. C-05 no se construyó y el techo no se movió. Quedamos disponibles para las preguntas.
+El registro de cambios está en Trello, en la columna Cambios al 4 de diciembre. Ahí se distinguen dos grupos. Por un lado, los cambios que entraron: C-04, la regla de capacidad, quedó aprobada, y C-01b y C-06 quedaron aprobados con condiciones. Por otro, los seis pedidos que quedaron fuera de la línea base, porque no cabían en el alcance, en la capacidad o en la fecha del piloto.
+
+Dos casos muestran cómo funcionó ese control. La foto en el ticket se identificó, se evaluó y se rechazó, porque desplazaba el informe del 4 de diciembre y ponía en riesgo ese hito. C-05, el canal de asistencia, quedó diferido a fase 2 el 25 de noviembre: pedía un techo de US$ 21.040, por encima del vigente de US$ 20.700, y no se autorizó. La estrategia que sostuvo el plan fue no construir lo que no cabía.
+
+Ari, esa decisión se refleja en el cierre de los recursos.
+
+## 3:45 · Ari · A4 · 1:30
+
+El gasto cerró en US$ 18.810, igual a la base, con una desviación de 0 % y bajo el techo de US$ 20.700. La reserva de contingencia, el 10 % de la base, equivale a US$ 1.890 y sigue intacta, porque no se abrió sin acta. La API de modelo quedó en US$ 0 de un tope de US$ 120, ya que el canal no operó.
+
+La dificultad principal fue C-05, que pedía un techo de US$ 21.040, es decir, US$ 340 sobre el vigente. La resolvimos sin romper el techo: no se autorizó ni se construyó, y la contingencia no se usó para financiarlo.
+
+En la gestión de recursos humanos, el equipo trabajó con cuatro roles: dirección, inventario, infraestructura y calidad. La carga se concentró, y la lección para la próxima fase es separar la dirección de la construcción desde el inicio. En recursos tecnológicos, el tope de nube no estaba en la solicitud desde el primer día, así que queda escrito antes de construir, junto con la regla de la reserva.
+
+El análisis también exige rigor. El objetivo cabe en el techo, pero no calculamos una rentabilidad, porque el caso no trae esos datos.
+
+Giannina, con los recursos cerrados podemos mirar el objetivo frente a lo logrado.
+
+## 5:15 · Giannina · A5 · 0:45
+
+El cierre formal confirma que el proyecto terminó donde el plan decía. Se cumplieron los cuatro hitos, el avance llegó al 100 % y el soporte humano se mantuvo operativo. La evidencia del tablero, en Trello al 4 de diciembre, muestra 48 tarjetas en Listo. Ese conteo no se lee como porcentaje de sprint.
+
+El límite se dice junto con el logro. La calidad tiene un solo real, de 3 por 1.000, medido el 19 de octubre. Noviembre y diciembre quedan sin base. C-05 quedó diferido y el techo no se movió. Las lecciones aprendidas quedan listas para la fase 2. Quedamos disponibles para las preguntas.

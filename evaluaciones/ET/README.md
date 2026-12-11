@@ -42,7 +42,7 @@ Salen de la Evaluación 3. Si una lámina usa otro número, se corrige la lámin
 | Contingencia | US$ 1.890, 10 % de la base, sin uso |
 | API | US$ 0 de un tope de 120 |
 | Calidad | 3 / 1.000 el 19 oct. Después, sin base |
-| Sprint al 9 dic | No se afirma. No hay export de Trello de ese corte |
+| Sprint al 9 dic | No se afirma. La captura del 4 de diciembre muestra el tablero. El 54,9 % del Backlog es el corte del 19 de octubre |
 
 La ficha de Ari escribe la contingencia como 12 %. La cuenta 1.890 / 18.810 es 10 %, y esa es la cifra de la defensa.
 
@@ -55,11 +55,11 @@ Orden de las 12 láminas:
 1. Portada.
 2. A1 Plan preliminar. Giannina.
 3. A1 Lectura del plan. Giannina.
-4. A2 Mapa de integración. Nicolás revisa.
-5. A2 Estrategias del caso. Nicolás revisa.
+4. A2 Mapa de integración.
+5. A2 Estrategias del caso.
 6. A3 Proceso de cambio. Skarlett.
 7. A3 Seis pedidos y la estrategia que sostuvo el plan. Skarlett.
-8. A4 Recursos. Ari, lista.
+8. A4 Recursos.
 9. A5 Reporte de estado, plan contra real. Skarlett y Ari.
 10. A5 Síntesis. Giannina.
 11. Retrospectiva. Cada persona revisa su tarjeta.
@@ -73,7 +73,7 @@ Las cuatro láminas sueltas de Giannina siguen en `giannina/laminas/index.html`.
 
 ## Tiempos
 
-Unas 6 minutos de láminas y el resto para el docente. Se muestra una lámina por sección. La segunda queda de respaldo si hay una pregunta.
+Unos 6 minutos de láminas y el resto para el docente. Se muestra una lámina por sección. La segunda queda de respaldo si hay una pregunta.
 
 1. Giannina, A1, 1:00.
 2. Nicolás, A2, 1:10.

@@ -5665,6 +5665,250 @@
       .et-split { min-height: 0; display: grid; grid-template-columns: 1.35fr .65fr; gap: 16px; }
       .et-res .et-rh, .et-res .et-rr { grid-template-columns: 1.5fr .7fr; }
     </style>
+
+<style id="mejora-visual">
+/* Mejora visual ET: componentes de apoyo, iconos y animación sobria */
+.mv-ic svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mv-k{display:block;color:#8a5208;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+/* L2 línea de tiempo */
+.mv-tl{flex:0 0 auto;display:grid;grid-template-columns:250px 1fr;gap:22px;align-items:center;padding:16px 22px 14px;background:#fffdf8;border:1px solid #e4d9c8}
+.mv-tl-h strong{display:block;margin-top:6px;font:700 22px/1.15 "Montserrat","Segoe UI",sans-serif;color:#10263d;letter-spacing:-.02em}
+.mv-tl-h span{display:block;margin-top:6px;font:400 14px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#5a6b79}
+.mv-track{position:relative;padding-top:30px}
+.mv-segs{display:flex;height:44px;gap:3px}
+.mv-segs div{display:flex;flex-direction:column;justify-content:center;padding:0 12px;background:#10263d;color:#f7f3ea;font:600 14px/1.15 "IBM Plex Sans","Segoe UI",sans-serif}
+.mv-segs div em{font:500 11px/1.2 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;color:#e8c58b;letter-spacing:.04em}
+.mv-segs div.s0{background:#3d4f5e}
+.mv-ms{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;font:600 13px/1 "IBM Plex Mono",ui-monospace,monospace;color:#10263d;white-space:nowrap}
+.mv-ms i{width:12px;height:12px;background:#e59a24;transform:rotate(45deg);border:2px solid #fffdf8;box-shadow:0 0 0 1px #e59a24}
+.mv-ms.r{transform:translateX(-100%);align-items:flex-end}
+.mv-ms.l{transform:translateX(0);align-items:flex-start}
+.mv-ms b{font-weight:600}
+.mv-cursor{position:absolute;left:0;bottom:-10px;width:14px;height:6px;background:#e59a24;animation:mv-walk 7s steps(6,end) infinite}
+@keyframes mv-walk{from{left:0}to{left:calc(100% - 14px)}}
+/* L3 evidencia y ajuste */
+.et-rows li .mv-li{display:block}
+.et-rows li small{display:block;margin-top:5px;font:500 13px/1.3 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.02em;color:#8a5208}
+.et-gap li small{color:#5a6b79}
+.et-rows li small b{font-weight:600;color:#10263d;margin-right:6px}
+/* L5 flujo */
+.mv-flow{flex:0 0 auto;display:grid;grid-template-columns:230px repeat(4,1fr);gap:0;align-items:stretch;background:#fffdf8;border:1px solid #e4d9c8}
+.mv-flow-h{display:flex;flex-direction:column;justify-content:center;padding:14px 20px;border-right:1px solid #e4d9c8}
+.mv-flow-h strong{display:block;margin-top:6px;font:700 19px/1.2 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+.mv-node{position:relative;display:flex;align-items:center;gap:14px;padding:14px 34px 14px 20px}
+.mv-node .mv-ic{flex:0 0 auto;width:40px;height:40px;padding:8px;border-radius:50%;background:#10263d;color:#f2b24a}
+.mv-node strong{display:block;font:700 18px/1.15 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+.mv-node span{display:block;margin-top:3px;font:400 14px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#5a6b79}
+.mv-node:not(:last-child)::after{content:"";position:absolute;right:8px;top:50%;width:12px;height:12px;border-top:2px solid #e59a24;border-right:2px solid #e59a24;transform:translateY(-50%) rotate(45deg)}
+.mv-node::before{content:"";position:absolute;left:20px;right:34px;bottom:0;height:4px;background:#e59a24;opacity:.18}
+.mv-flow .mv-node::before{animation:mv-blink 6s steps(1,end) infinite}
+.mv-flow .mv-node:nth-child(3)::before{animation-delay:1.5s}
+.mv-flow .mv-node:nth-child(4)::before{animation-delay:3s}
+.mv-flow .mv-node:nth-child(5)::before{animation-delay:4.5s}
+@keyframes mv-blink{0%{opacity:1}25%,100%{opacity:.18}}
+/* L6 pasos con flujo e icono */
+#cambios-stage{flex:1 1 auto}
+#cambios-stage .et-step{position:relative}
+#cambios-stage .et-step:not(:last-child)::after{content:"";position:absolute;right:-13px;top:32px;width:10px;height:10px;border-top:2px solid #e59a24;border-right:2px solid #e59a24;transform:rotate(45deg);z-index:2}
+#cambios-stage .mv-scene{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;color:#10263d}
+#cambios-stage .mv-scene .mv-ic{width:96px;height:96px;padding:20px;border-radius:50%;background:#f4ede1;color:#10263d}
+#cambios-stage .mv-scene .mv-ic svg .a{stroke:#e59a24}
+#cambios-stage .et-num{animation:mv-num 7.5s steps(1,end) infinite}
+#cambios-stage .et-step:nth-child(2) .et-num{animation-delay:1.5s}
+#cambios-stage .et-step:nth-child(3) .et-num{animation-delay:3s}
+#cambios-stage .et-step:nth-child(4) .et-num{animation-delay:4.5s}
+#cambios-stage .et-step:nth-child(5) .et-num{animation-delay:6s}
+@keyframes mv-num{0%{background:#e59a24;color:#10263d}20%,100%{background:#10263d;color:#f7f3ea}}
+.mv-reg{flex:0 0 auto;display:grid;grid-template-columns:230px repeat(5,1fr);gap:10px;align-items:stretch}
+.mv-reg-h{display:flex;flex-direction:column;justify-content:center;padding:12px 4px}
+.mv-reg-h strong{display:block;margin-top:6px;font:700 19px/1.2 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+.mv-reg-h span{display:block;margin-top:4px;font:400 13px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#5a6b79}
+.mv-card{display:flex;flex-direction:column;gap:6px;padding:12px 14px;background:#fffdf8;border:1px solid #e4d9c8;border-top:4px solid #c4b49a}
+.mv-card code{font:600 13px/1 "IBM Plex Mono",ui-monospace,monospace;color:#8a5208}
+.mv-card p{margin:0;font:600 15px/1.25 "IBM Plex Sans","Segoe UI",sans-serif;color:#10263d}
+.mv-st{display:inline-flex;align-items:center;gap:7px;margin-top:auto;font:500 12px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.03em;color:#3d4f5e}
+.mv-st::before{content:"";flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:currentColor}
+.mv-card.ok{border-top-color:#2c6650}.mv-card.ok .mv-st{color:#2c6650}
+.mv-card.co{border-top-color:#e59a24}.mv-card.co .mv-st{color:#8a5208}
+.mv-card.wa{border-top-color:#10263d}.mv-card.wa .mv-st{color:#10263d}
+.mv-card.no .mv-st{color:#7a6a55}
+/* L7 tabla con resumen */
+.mv-split7{flex:1;min-height:0;display:grid;grid-template-columns:1fr 400px;gap:16px}
+.mv-pill{justify-self:start;display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;font:500 13px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+.mv-pill.no{background:#f3e1dc;color:#8a3b2a}.mv-pill.out{background:#ece6dc;color:#5a4e3f}.mv-pill.wait{background:#10263d;color:#f2b24a}
+.mv-sum{display:flex;flex-direction:column;gap:12px;min-height:0}
+.mv-sum article{padding:18px 20px;background:#fffdf8;border:1px solid #e4d9c8}
+.mv-sum article.dk{background:#10263d;color:#f7f3ea;border:0}
+.mv-sum .big{display:block;margin:8px 0 4px;font:700 46px/1 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.03em}
+.mv-sum .dk .mv-k{color:#e59a24}
+.mv-sum p{margin:0;font:400 15px/1.35 "IBM Plex Sans","Segoe UI",sans-serif}
+.mv-stack{display:flex;gap:3px;height:16px;margin:12px 0 10px}
+.mv-stack i{flex:1}
+.mv-stack .no{background:#c9826f}.mv-stack .out{background:#c4b49a}.mv-stack .wait{background:#e59a24}
+.mv-leg{display:flex;flex-direction:column;gap:6px;font:500 13px/1.2 "IBM Plex Mono",ui-monospace,monospace;color:#3d4f5e}
+.mv-leg span{display:flex;align-items:center;gap:8px}.mv-leg span::before{content:"";width:10px;height:10px}
+.mv-leg .no::before{background:#c9826f}.mv-leg .out::before{background:#c4b49a}.mv-leg .wait::before{background:#e59a24}
+.mv-sum .fill{flex:1;display:flex;flex-direction:column;justify-content:center}
+/* L8 techo */
+.mv-cap{flex:0 0 auto;display:grid;grid-template-columns:1fr 300px;gap:16px}
+.mv-cap-main{padding:16px 22px 12px;background:#fffdf8;border:1px solid #e4d9c8}
+.mv-cap-top{display:flex;justify-content:space-between;align-items:baseline}
+.mv-cap-top strong{font:700 19px/1.2 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+.mv-cap-top em{font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;color:#5a6b79;letter-spacing:.06em}
+.mv-bar{position:relative;height:40px;margin:36px 0 34px;background:#efe8dc}
+.mv-bar .b{position:absolute;top:0;bottom:0;left:0;width:51.09%;background:#10263d;box-shadow:inset -4px 0 0 #e59a24}
+.mv-bar .c{position:absolute;top:0;bottom:0;left:51.09%;width:34.36%;background:repeating-linear-gradient(135deg,#e59a24 0 8px,#f2c070 8px 16px)}
+.mv-bar .x{position:absolute;top:0;bottom:0;left:85.45%;width:6.18%;background:repeating-linear-gradient(135deg,#c9826f 0 6px,#efe8dc 6px 12px);outline:2px dashed #8a3b2a;outline-offset:-2px}
+.mv-tick{position:absolute;top:-30px;transform:translateX(-50%);font:600 13px/1 "IBM Plex Mono",ui-monospace,monospace;color:#10263d;white-space:nowrap}
+.mv-tick::after{content:"";position:absolute;left:50%;top:18px;width:2px;height:52px;background:#10263d}
+.mv-tick.t2::after{background:#e59a24;height:52px;width:3px}
+.mv-tick.t3{color:#8a3b2a}.mv-tick.t3::after{background:#8a3b2a}
+.mv-tick.t3{transform:translateX(-10%)}
+.mv-bl{position:absolute;bottom:-26px;font:500 13px/1 "IBM Plex Sans","Segoe UI",sans-serif;color:#3d4f5e;white-space:nowrap}
+@keyframes mv-grow{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
+.mv-api{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:16px 20px;background:#10263d;color:#f7f3ea}
+.mv-api .mv-k{color:#e59a24}
+.mv-api strong{font:700 34px/1 "Montserrat","Segoe UI",sans-serif}
+.mv-api .tr{height:10px;background:rgba(255,255,255,.14);position:relative}
+.mv-api .tr::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#e59a24}
+.mv-api span{font:400 14px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#c5d0d8}
+/* L10 tablero */
+.mv-board{flex:0 0 auto;display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:center;padding:14px 22px;background:#fffdf8;border:1px solid #e4d9c8}
+.mv-board-h strong{display:block;margin-top:6px;font:700 19px/1.2 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+.mv-board-h span{display:block;margin-top:4px;font:400 13px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#5a6b79}
+.mv-cols{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.mv-cols div{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-left:3px solid #c4b49a;background:#f7f2e9}
+.mv-cols div b{font:700 26px/1 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+.mv-cols div span{font:500 11px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase;color:#5a6b79}
+.mv-cols div.ok{border-left-color:#2c6650;background:#e8f0ea}
+.mv-cols div.rv{border-left-color:#e59a24}
+.et-res .et-rr span::before{content:"";display:inline-block;width:16px;height:9px;margin-right:10px;border-left:2.5px solid #2c6650;border-bottom:2.5px solid #2c6650;transform:translateY(-3px) rotate(-45deg)}
+@media (prefers-reduced-motion: reduce){.mv-cursor,.mv-flow .mv-node::before,#cambios-stage .et-num,.mv-bar .b{animation:none!important}.mv-bar .b{transform:none}}
+@media print{.mv-cursor{display:none}.mv-flow .mv-node::before,#cambios-stage .et-num,.mv-bar .b{animation:none!important;transform:none}}
+</style>
+<style id="rediseno-lam10">
+#scene-sintesis .m10{flex:1;min-height:0;display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+#scene-sintesis .m10-left{display:flex;flex-direction:column;min-height:0;background:#fffdf8;border:1px solid #e4d9c8;border-top:4px solid #10263d}
+#scene-sintesis .m10-lh{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px 26px 16px;border-bottom:1px solid #e4d9c8}
+#scene-sintesis .m10-lh strong{display:block;font:700 24px/1.15 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.02em;color:#10263d}
+#scene-sintesis .m10-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;background:#e9eef3;color:#2b4660;font:600 15px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.03em;white-space:nowrap}
+#scene-sintesis .m10-badge b{font:700 22px/1 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.02em}
+#scene-sintesis .m10-list{flex:1;min-height:0;display:flex;flex-direction:column;margin:0;padding:0;list-style:none}
+#scene-sintesis .m10-list li{flex:1;display:grid;grid-template-columns:54px 1fr auto;gap:18px;align-items:center;padding:0 26px;border-bottom:1px solid #eee5d6}
+#scene-sintesis .m10-list li:last-child{border-bottom:0}
+#scene-sintesis .m10-n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#10263d;color:#f7f3ea;font:700 15px/1 "Montserrat","Segoe UI",sans-serif}
+#scene-sintesis .m10-t b{display:block;font:700 21px/1.2 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.01em;color:#10263d}
+#scene-sintesis .m10-t span{display:block;margin-top:5px;font:400 16px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#5a6b79}
+#scene-sintesis .m10-pill{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border-radius:999px;background:#e9eef3;color:#2b4660;font:600 14px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.02em;white-space:nowrap}
+#scene-sintesis .m10-pill::before{content:"";width:13px;height:7px;border-left:2.5px solid #5b9a82;border-bottom:2.5px solid #5b9a82;transform:translateY(-2px) rotate(-45deg)}
+#scene-sintesis .m10-pill.am{background:#fbeccf;color:#7a4a05}
+#scene-sintesis .m10-right{display:grid;grid-template-rows:1.25fr 1fr;gap:16px;min-height:0}
+#scene-sintesis .m10-main{display:flex;flex-direction:column;justify-content:space-between;padding:24px 28px 22px;background:#10263d;color:#f7f3ea}
+#scene-sintesis .m10-main .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#scene-sintesis .m10-k{font:500 13px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#e59a24}
+#scene-sintesis .m10-warn{padding:7px 13px;border-radius:999px;background:#e59a24;color:#10263d;font:700 13px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+#scene-sintesis .m10-big{display:block;font:700 62px/1 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.035em}
+#scene-sintesis .m10-main p{margin:8px 0 0;font:400 17px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#c5d0d8}
+#scene-sintesis .m10-vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:14px}
+#scene-sintesis .m10-vs div+div{padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+#scene-sintesis .m10-vs em{display:block;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#aebcc6}
+#scene-sintesis .m10-vs b{display:block;margin-top:6px;font:700 26px/1 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.02em}
+#scene-sintesis .m10-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-height:0}
+#scene-sintesis .m10-card{display:flex;flex-direction:column;justify-content:flex-start;gap:10px;padding:26px 20px 18px;background:#fffaf0;border:1px solid #e4d9c8;border-left:4px solid #e59a24}
+#scene-sintesis .m10-card .hd{display:flex;align-items:center;gap:10px}
+#scene-sintesis .m10-ic{flex:0 0 auto;width:34px;height:34px;padding:7px;border-radius:50%;background:#10263d;color:#f2b24a}
+#scene-sintesis .m10-ic svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#scene-sintesis .m10-card .m10-k{color:#8a5208}
+#scene-sintesis .m10-card strong{display:block;font:700 34px/1 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.03em;color:#10263d}
+#scene-sintesis .m10-card span.d{font:400 15px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#3d4f5e}
+#scene-sintesis .m10-tb{flex:0 0 auto;padding:16px 26px 18px;background:#fffdf8;border:1px solid #e4d9c8}
+#scene-sintesis .m10-tbh{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+#scene-sintesis .m10-tbh strong{font:700 19px/1.2 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+#scene-sintesis .m10-tbh span{font:400 14px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#5a6b79}
+#scene-sintesis .m10-bar{display:flex;gap:3px;height:16px;margin:12px 0 14px}
+#scene-sintesis .m10-bar i{display:block}
+#scene-sintesis .m10-cnt{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+#scene-sintesis .m10-cnt div{display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 0 12px;border-left:4px solid #d5dde4}
+#scene-sintesis .m10-cnt b{display:block;font:700 28px/1 "Montserrat","Segoe UI",sans-serif;color:#10263d;letter-spacing:-.02em}
+#scene-sintesis .m10-cnt span{display:block;margin-top:5px;font:500 11.5px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#5a6b79}
+#scene-sintesis .m10-cnt .hi b{font-size:40px}
+#scene-sintesis .m10-cnt .hi span{color:#10263d;font-weight:600}
+#scene-sintesis .m10-cnt .ok{border-left-color:#10263d}
+#scene-sintesis .m10-cnt .rv{border-left-color:#e59a24}
+#scene-sintesis .m10-cnt .cb{border-left-color:#e6dcc3}
+#scene-sintesis .m10-cnt .cu{border-left-color:#5f7a93}
+#scene-sintesis .m10-cnt .bk{border-left-color:#b9c6d1}
+</style>
+<style id="rediseno-lam3">
+#scene-lectura .m3{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#scene-lectura .m3-col{display:flex;flex-direction:column;min-height:0;background:#fffdf8;border:1px solid #e4d9c8;border-top:4px solid #10263d}
+#scene-lectura .m3-gap{border-top-color:#e59a24}
+#scene-lectura .m3-hd{flex:0 0 auto;display:flex;align-items:center;gap:16px;padding:18px 24px 16px;border-bottom:1px solid #e4d9c8}
+#scene-lectura .m3-hd>div{flex:1;min-width:0}
+#scene-lectura .m3-ic{flex:0 0 auto;width:46px;height:46px;padding:11px;border-radius:50%;background:#10263d;color:#f2b24a}
+#scene-lectura .m3-gap .m3-ic{background:#fbeccf;color:#8a5208}
+#scene-lectura .m3-ic svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#scene-lectura .m3-k{display:block;font:500 13px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#5a6b79}
+#scene-lectura .m3-hd h3{margin:6px 0 0;font:700 24px/1.15 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.02em;color:#10263d}
+#scene-lectura .m3-badge{flex:0 0 auto;padding:8px 15px;border-radius:999px;background:#e9eef3;color:#2b4660;font:600 14px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.03em;white-space:nowrap}
+#scene-lectura .m3-gap .m3-badge{background:#fbeccf;color:#7a4a05}
+#scene-lectura .m3-list{flex:1;min-height:0;display:flex;flex-direction:column;margin:0;padding:0;list-style:none}
+#scene-lectura .m3-list li{flex:1;display:grid;grid-template-columns:44px 1fr;gap:18px;align-items:center;padding:0 24px;border-bottom:1px solid #eee5d6}
+#scene-lectura .m3-list li:last-child{border-bottom:0}
+#scene-lectura .m3-n{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#10263d;color:#f7f3ea;font:700 15px/1 "Montserrat","Segoe UI",sans-serif}
+#scene-lectura .m3-gap .m3-n{background:#fffdf8;color:#8a5208;border:2px solid #e59a24}
+#scene-lectura .m3-t b{display:block;font:700 21px/1.25 "Montserrat","Segoe UI",sans-serif;letter-spacing:-.01em;color:#10263d}
+#scene-lectura .m3-ev{display:flex;align-items:baseline;gap:12px;margin:9px 0 0;padding:8px 14px;background:#eef2f6;border-left:3px solid #10263d;font:400 16px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#2f4251}
+#scene-lectura .m3-ev em{flex:0 0 auto;font:600 12px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#10263d}
+#scene-lectura .m3-gap .m3-ev{background:#fdf3df;border-left-color:#e59a24}
+#scene-lectura .m3-gap .m3-ev em{color:#8a5208}
+#scene-lectura .m3-band{gap:18px;padding:16px 24px}
+#scene-lectura .m3-bl{flex:0 0 auto;padding:7px 13px;background:#e59a24;color:#10263d;font:700 13px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+</style>
+<style id="rediseno-lam5-7-8">
+/* Lámina 5 · A2 Estrategias */
+#scene-estrategias .et-col{border-top:4px solid #10263d}
+#scene-estrategias .et-col:nth-child(3){border-top-color:#e59a24}
+#scene-estrategias .et-hd{flex:0 0 auto;align-items:flex-start;min-height:112px;padding:20px 24px 16px;border-bottom:1px solid #e4d9c8}
+#scene-estrategias .et-col h3{font-size:23px}
+#scene-estrategias .et-col ul{flex:1;min-height:0;justify-content:space-evenly;gap:10px;margin:12px 22px}
+#scene-estrategias .et-col li{flex:0 0 auto;display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center;border-top:0;padding:12px 14px;background:#f6f3ec}
+#scene-estrategias .et-col li b{justify-self:start;padding:6px 11px;border-radius:999px;background:#e9eef3;color:#2b4660;font:600 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;white-space:nowrap}
+#scene-estrategias .et-col li span{font:500 17px/1.3 "IBM Plex Sans","Segoe UI",sans-serif;color:#2f4251}
+#scene-estrategias .et-foot{margin:0;padding:16px 22px 18px;border-top:0;border-left:4px solid #10263d;background:#eef2f6}
+#scene-estrategias .et-foot b{font:600 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#10263d}
+#scene-estrategias .et-foot span{margin-top:7px;font:500 16px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#2f4251}
+#scene-estrategias .et-col:nth-child(3) .et-foot{background:#fdf3df;border-left-color:#e59a24}
+#scene-estrategias .et-col:nth-child(3) .et-foot b{color:#8a5208}
+/* Lámina 8 · A4 Recursos */
+#scene-recursos .et-col{border-top:4px solid #10263d}
+#scene-recursos .et-hd{flex:0 0 auto;align-items:center;padding:20px 24px 16px;border-bottom:1px solid #e4d9c8}
+#scene-recursos .et-col ul{flex:1;min-height:0;justify-content:flex-start;gap:0;margin:0}
+#scene-recursos .et-col li{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;margin:0;border-top:0;padding:10px 24px}
+#scene-recursos .et-col li b{padding:6px 11px;border-radius:999px;background:#e9eef3;color:#2b4660;font:600 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em}
+#scene-recursos .et-col li:nth-child(2){border-top:1px solid #eee5d6}
+#scene-recursos .et-col li:nth-child(2) b{background:#fbeccf;color:#7a4a05}
+#scene-recursos .et-col li span{font:500 18px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#2f4251}
+#scene-recursos .et-col li:nth-child(3){flex:0 0 auto;justify-content:flex-start;margin:0;padding:18px 24px 20px;background:#eef2f6;border-left:4px solid #10263d}
+#scene-recursos .et-col li:nth-child(3) b{background:#10263d;color:#f2b24a}
+/* Lámina 7 · A3 Seis pedidos */
+#scene-decision .et-sheet{border-top:4px solid #10263d}
+#scene-decision .et-rh,#scene-decision .et-rr{grid-template-columns:36% 18% 46%;gap:18px;padding:0 26px 0 22px}
+#scene-decision .et-rh{justify-items:start;text-align:left;flex-basis:50px;background:#eef2f6;color:#2b4660;border-bottom:1px solid #d5dde4;font-weight:600}
+#scene-decision .et-body{counter-reset:ped}
+#scene-decision .et-rr{position:relative;grid-template-columns:40px 36% 18% 46%;grid-template-columns:40px minmax(0,36fr) minmax(0,18fr) minmax(0,46fr);border-bottom:1px solid #eee5d6}
+#scene-decision .et-rh{grid-template-columns:40px minmax(0,36fr) minmax(0,18fr) minmax(0,46fr)}
+
+#scene-decision .et-rh>span{justify-self:start!important;text-align:left!important}
+#scene-decision .et-rr::before{counter-increment:ped;content:counter(ped,decimal-leading-zero);font:600 14px/1 "IBM Plex Mono",ui-monospace,monospace;color:#8a99a6}
+#scene-decision .et-rr b{font:700 19px/1.25 "Montserrat","Segoe UI",sans-serif;color:#10263d}
+#scene-decision .et-rr>span:last-child{font:400 17px/1.35 "IBM Plex Sans","Segoe UI",sans-serif;color:#3d4f5e}
+#scene-decision .mv-pill{font-weight:600}
+#scene-decision .mv-pill.no{background:#e59a24;color:#10263d}
+#scene-decision .mv-pill.out{background:#e9eef3;color:#2b4660}
+#scene-decision .mv-pill.wait{background:#10263d;color:#f2b24a}
+#scene-decision .et-rr:last-child{background:#fdf6e8;box-shadow:inset 4px 0 0 #e59a24}
+</style>
 </head>
 <body>
     <div class="kn-loader" id="kn-loader" aria-hidden="true">
@@ -5687,39 +5931,39 @@
     },
     {
       "sceneId": "plan",
-      "notes": "Giannina · 0:35. El plan preliminar de la unidad 1 dejó alcance, cronograma y recursos por escrito. Entra inventario, tablero, tickets e informe. Queda fuera instalar paneles. Los hitos son 19 oct, 9 nov, 4 dic y 9 dic. El techo es US$ 20.700 sobre una base de US$ 18.810, con reserva de US$ 1.890. Si el alcance crece, se miran el hito y el techo."
+      "notes": "Giannina · 0:45. El plan preliminar de la Evaluación 1 dejó escrita la línea base del piloto. El alcance quedó en el software, con una EDT bajo la regla del 100 %, y dejó fuera instalar paneles. El cronograma corre del 14 de septiembre al 9 de diciembre y fija cuatro hitos. La base es de US$ 18.810 y el techo, de US$ 20.700. Esa etapa tuvo base clara y puntos ciegos de planificación. La fortaleza fue decidir antes de construir. Los puntos ciegos fueron el rol duplicado en la dirección y la construcción del tablero, y una calidad sin medición en cada corte. Nicolás, sobre esa base el caso definió sus estrategias."
     },
     {
       "sceneId": "lectura",
-      "notes": "Giannina · 0:25. Fortaleza: se decidió antes de construir. Debilidad: dirección y construcción del tablero cayeron en la misma persona, y la calidad no exigía una medición en cada corte. Esa debilidad se ve el 19 oct, único real de calidad, 3 por 1.000."
+      "notes": "Respaldo si preguntan · Giannina · 0:45. El plan preliminar de la Evaluación 1 dejó escrita la línea base del piloto. El alcance quedó en el software, con una EDT bajo la regla del 100 %, y dejó fuera instalar paneles. El cronograma corre del 14 de septiembre al 9 de diciembre y fija cuatro hitos. La base es de US$ 18.810 y el techo, de US$ 20.700. Esa etapa tuvo base clara y puntos ciegos de planificación. La fortaleza fue decidir antes de construir. Los puntos ciegos fueron el rol duplicado en la dirección y la construcción del tablero, y una calidad sin medición en cada corte. Nicolás, sobre esa base el caso definió sus estrategias."
     },
     {
       "sceneId": "integracion",
-      "notes": "Nicolás · 0:40. Esta lámina es la estrategia aplicada. Kiran no instala paneles. Flujo: terreno registra el estado, el tablero prioriza, nace el ticket, se valida y se reporta. Riesgo de integración: que terreno, tablero e informe digan cosas distintas. Respuesta: una sola fuente, validación en terreno y traspaso el 9 dic. Los cuatro controles se amplían. C-05 queda diferido. Nicolás puede complementar el estado del kit."
+      "notes": "Nicolás · 1:30. Las estrategias salen del caso, no de una lista genérica. El enfoque es híbrido. La línea base queda fija: los estados del kit, la privacidad y la fecha del informe no se mueven. Sobre ella, el trabajo avanza en sprints de 10 días, con 8 comprometidos, dentro de 63 días hábiles. La ruta crítica no tiene holgura, así que lo que no cabe en el sprint vuelve al backlog y la fecha se mantiene. Las demás estrategias nacen de condiciones concretas del terreno. La señal es irregular, por eso el técnico carga el estado por lotes cuando no hay conexión. Ese estado tiene que ser verdadero: cada kit con comunidad, hogar y responsable, activo, en falla o de baja. Un kit fantasma falsea el impacto que se informa. El ticket nace de una falla y llega al técnico local, que trabaja a tiempo parcial y del que depende el dato. Por eso la integridad del inventario se cuida primero. Project Libre guarda las fechas, Trello el trabajo, Excel el gasto y Git el código. La regla es una sola fuente de verdad entre las cuatro herramientas: si el estado del kit no es cierto, el tablero y el informe tampoco lo son. Skarlett, esa forma de trabajar se protege cuando entra un cambio."
     },
     {
       "sceneId": "estrategias",
-      "notes": "Nicolás · 0:30. Las estrategias salen del caso. Roles separados. Una sola fuente de cifras, con Project Libre, Trello, Excel y Git. Factor ambiental: señal irregular y soporte humano. Nicolás revisa esta lámina y suma el detalle técnico si hace falta."
+      "notes": "Respaldo si preguntan · Nicolás · 1:30. Las estrategias salen del caso, no de una lista genérica. El enfoque es híbrido. La línea base queda fija: los estados del kit, la privacidad y la fecha del informe no se mueven. Sobre ella, el trabajo avanza en sprints de 10 días, con 8 comprometidos, dentro de 63 días hábiles. La ruta crítica no tiene holgura, así que lo que no cabe en el sprint vuelve al backlog y la fecha se mantiene. Las demás estrategias nacen de condiciones concretas del terreno. La señal es irregular, por eso el técnico carga el estado por lotes cuando no hay conexión. Ese estado tiene que ser verdadero: cada kit con comunidad, hogar y responsable, activo, en falla o de baja. Un kit fantasma falsea el impacto que se informa. El ticket nace de una falla y llega al técnico local, que trabaja a tiempo parcial y del que depende el dato. Por eso la integridad del inventario se cuida primero. Project Libre guarda las fechas, Trello el trabajo, Excel el gasto y Git el código. La regla es una sola fuente de verdad entre las cuatro herramientas: si el estado del kit no es cierto, el tablero y el informe tampoco lo son. Skarlett, esa forma de trabajar se protege cuando entra un cambio."
     },
     {
       "sceneId": "cambios",
-      "notes": "Skarlett · 0:35. El proceso que ya usa el equipo tiene cinco pasos: identificar, evaluar, decidir, actualizar el plan y construir. La evaluación mira alcance, plazo, costo, capacidad y calidad. Ejemplo: la foto en el ticket se rechazó porque desplazaba el informe del 4 de diciembre. Comparar plan y real es la lámina de cierre, no un sexto paso."
+      "notes": "Skarlett · 1:30. Un cambio no se construye porque se conversó. El control integrado de cambios tiene cinco pasos: identificar, evaluar el impacto en la triple restricción de alcance, plazo y costo, decidir, actualizar la línea base y construir. La evaluación también mira la capacidad del equipo y la calidad. El registro de cambios está en Trello, en la columna Cambios al 4 de diciembre. Ahí se distinguen dos grupos. Por un lado, los cambios que entraron: C-04, la regla de capacidad, quedó aprobada, y C-01b y C-06 quedaron aprobados con condiciones. Por otro, los seis pedidos que quedaron fuera de la línea base, porque no cabían en el alcance, en la capacidad o en la fecha del piloto. Dos casos muestran cómo funcionó ese control. La foto en el ticket se identificó, se evaluó y se rechazó, porque desplazaba el informe del 4 de diciembre y ponía en riesgo ese hito. C-05, el canal de asistencia, quedó diferido a fase 2 el 25 de noviembre: pedía un techo de US$ 21.040, por encima del vigente de US$ 20.700, y no se autorizó. La estrategia que sostuvo el plan fue no construir lo que no cabía. Ari, esa decisión se refleja en el cierre de los recursos."
     },
     {
       "sceneId": "decision",
-      "notes": "Skarlett · 0:30. Seis pedidos. Quedaron fuera la foto, el segundo acopio, la app por familia, el lago de datos y el modelo propio. C-05 quedó diferido: el techo pedido de US$ 21.040 no se autorizó y la API quedó en US$ 0. El 19 oct ese canal seguía pendiente de financiamiento. Al cierre el techo sigue en US$ 20.700. La estrategia fue no construir lo que no cabía."
+      "notes": "Respaldo si preguntan · Skarlett · 1:30. Un cambio no se construye porque se conversó. El control integrado de cambios tiene cinco pasos: identificar, evaluar el impacto en la triple restricción de alcance, plazo y costo, decidir, actualizar la línea base y construir. La evaluación también mira la capacidad del equipo y la calidad. El registro de cambios está en Trello, en la columna Cambios al 4 de diciembre. Ahí se distinguen dos grupos. Por un lado, los cambios que entraron: C-04, la regla de capacidad, quedó aprobada, y C-01b y C-06 quedaron aprobados con condiciones. Por otro, los seis pedidos que quedaron fuera de la línea base, porque no cabían en el alcance, en la capacidad o en la fecha del piloto. Dos casos muestran cómo funcionó ese control. La foto en el ticket se identificó, se evaluó y se rechazó, porque desplazaba el informe del 4 de diciembre y ponía en riesgo ese hito. C-05, el canal de asistencia, quedó diferido a fase 2 el 25 de noviembre: pedía un techo de US$ 21.040, por encima del vigente de US$ 20.700, y no se autorizó. La estrategia que sostuvo el plan fue no construir lo que no cabía. Ari, esa decisión se refleja en el cierre de los recursos."
     },
     {
       "sceneId": "recursos",
-      "notes": "Ari · 1:10. El gasto cerró en US$ 18.810, igual a la base, desviación 0 %, bajo el techo de US$ 20.700. La contingencia de US$ 1.890, el 10 % de la base, no se usó, y la API quedó en US$ 0 de un tope de 120. La dificultad fue C-05, que pedía un techo de US$ 21.040. La solución fue no construirlo. En personas, dirección y construcción cayeron en la misma persona; en el próximo plan se separan. El tope de nube queda escrito en la solicitud antes de construir. El objetivo cabe en el techo. No se calcula una rentabilidad. Entrega a Giannina."
+      "notes": "Ari · 1:30. El gasto cerró en US$ 18.810, igual a la base, con una desviación de 0 % y bajo el techo de US$ 20.700. La reserva de contingencia, el 10 % de la base, equivale a US$ 1.890 y sigue intacta, porque no se abrió sin acta. La API de modelo quedó en US$ 0 de un tope de US$ 120, ya que el canal no operó. La dificultad principal fue C-05, que pedía un techo de US$ 21.040, es decir, US$ 340 sobre el vigente. La resolvimos sin romper el techo: no se autorizó ni se construyó, y la contingencia no se usó para financiarlo. En la gestión de recursos humanos, el equipo trabajó con cuatro roles: dirección, inventario, infraestructura y calidad. La carga se concentró, y la lección para la próxima fase es separar la dirección de la construcción desde el inicio. En recursos tecnológicos, el tope de nube no estaba en la solicitud desde el primer día, así que queda escrito antes de construir, junto con la regla de la reserva. El análisis también exige rigor. El objetivo cabe en el techo, pero no calculamos una rentabilidad, porque el caso no trae esos datos. Giannina, con los recursos cerrados podemos mirar el objetivo frente a lo logrado."
     },
     {
       "sceneId": "cifras",
-      "notes": "Skarlett y Ari · 0:40. Reporte de estado: plan, real y desviación. Al 9 dic, cuatro hitos en fecha, avance 100 % y gasto US$ 18.810. Serie: 10.346, 14.672, 18.434 y 18.810. Calidad: 3 por 1.000 el 19 oct; después sin base. No hay porcentaje de sprint al 9 dic."
+      "notes": "Giannina · 0:45. El cierre formal confirma que el proyecto terminó donde el plan decía. Se cumplieron los cuatro hitos, el avance llegó al 100 % y el soporte humano se mantuvo operativo. La evidencia del tablero, en Trello al 4 de diciembre, muestra 48 tarjetas en Listo. Ese conteo no se lee como porcentaje de sprint. El límite se dice junto con el logro. La calidad tiene un solo real, de 3 por 1.000, medido el 19 de octubre. Noviembre y diciembre quedan sin base. C-05 quedó diferido y el techo no se movió. Las lecciones aprendidas quedan listas para la fase 2. Quedamos disponibles para las preguntas."
     },
     {
       "sceneId": "sintesis",
-      "notes": "Giannina · 0:30. El objetivo inicial se cumplió: inventario, tablero, tickets, informe y soporte humano. El límite se dice junto con el logro. C-05 no se construyó. Techo pedido US$ 21.040 no autorizado. API US$ 0. Contingencia US$ 1.890 sin uso."
+      "notes": "Respaldo si preguntan · Giannina · 0:45. El cierre formal confirma que el proyecto terminó donde el plan decía. Se cumplieron los cuatro hitos, el avance llegó al 100 % y el soporte humano se mantuvo operativo. La evidencia del tablero, en Trello al 4 de diciembre, muestra 48 tarjetas en Listo. Ese conteo no se lee como porcentaje de sprint. El límite se dice junto con el logro. La calidad tiene un solo real, de 3 por 1.000, medido el 19 de octubre. Noviembre y diciembre quedan sin base. C-05 quedó diferido y el techo no se movió. Las lecciones aprendidas quedan listas para la fase 2. Quedamos disponibles para las preguntas."
     },
     {
       "sceneId": "lecciones",
@@ -5732,7 +5976,7 @@
   ],
   "slideSequences": []
 }
-    </script>
+</script>
 
     <div id="timeline-root" data-composition-id="root" data-start="0" data-duration="40" data-width="1920" data-height="1080" data-hidden="" aria-hidden="true"></div>
 
@@ -5867,8 +6111,19 @@
               <div class="et-foot"><b>Restricción</b><span>La contingencia es 10 % de la base y no se abre sin acta.</span></div>
             </article>
           </div>
+          <div class="mv-tl" id="plan-tl">
+            <div class="mv-tl-h"><span class="mv-k">Ritmo del plan</span><strong>63 días hábiles</strong><span>Sprints de 10 días con 8 comprometidos. Ruta crítica sin holgura.</span></div>
+            <div class="mv-track">
+              <span class="mv-ms" style="left:40.2%"><b>19 oct · Inventario</b><i></i></span>
+              <span class="mv-ms" style="left:64.4%"><b>9 nov · Tablero</b><i></i></span>
+              <span class="mv-ms r" style="left:93.1%"><b>4 dic · Informe</b><i></i></span>
+              <span class="mv-ms r" style="left:100%"><b>9 dic</b><i></i></span>
+              <div class="mv-segs"><div class="s0" style="flex:30">Sprint 0<em>14 sep – 13 oct</em></div><div style="flex:14">Sprint 1<em>14 – 27 oct</em></div><div style="flex:14">Sprint 2<em>28 oct – 10 nov</em></div><div style="flex:14">Sprint 3<em>11 – 24 nov</em></div><div style="flex:15">Sprint 4<em>25 nov – 9 dic</em></div></div>
+              <span class="mv-cursor" aria-hidden="true"></span>
+            </div>
+          </div>
           <p class="et-band" id="plan-band"><i></i>Si el alcance crece, se miran el hito y el techo antes de aceptarlo.</p>
-          <p class="et-who">Giannina Guerrero · Lista para la defensa</p>
+          <p class="et-who">Equipo Kiran · Fuente: planificación de la Evaluación 1</p>
         </div>
       </section>
     </div>
@@ -5879,26 +6134,9 @@
         <div class="frame">
           <div class="topline"><span class="section-tag">A1 · Lectura del plan</span><span class="tl-right">Fortalezas y debilidades de esa etapa<img src="../../eva-03/giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
           <h2 id="lectura-title">Esa etapa tenía base clara y un punto ciego.</h2>
-          <div class="et-stage c2" id="lectura-stage">
-            <article class="et-col et-ok">
-              <div class="et-hd"><span class="et-num">+</span><div><span class="et-k">Fortalezas</span><h3>Se decidió antes de construir.</h3></div></div>
-              <ul class="et-rows">
-                <li>El alcance quedó acotado al software.</li>
-                <li>Los cuatro hitos tenían fecha desde el plan.</li>
-                <li>El techo y la reserva de US$ 1.890 quedaron definidos.</li>
-              </ul>
-            </article>
-            <article class="et-col et-gap">
-              <div class="et-hd"><span class="et-num">–</span><div><span class="et-k">Debilidades</span><h3>El plan no cubrió el control fino.</h3></div></div>
-              <ul class="et-rows">
-                <li>Dirección y construcción del tablero cayeron en la misma persona.</li>
-                <li>La calidad no exigía una medición nueva en cada corte.</li>
-                <li>El tope de nube no estaba en la solicitud desde el primer día.</li>
-              </ul>
-            </article>
-          </div>
-          <p class="et-band" id="lectura-band"><i></i>Esa debilidad se ve en el cierre: la calidad tiene un solo real, el 19 de octubre.</p>
-          <p class="et-who">Giannina Guerrero · Nicolás confirma el alcance · Ari confirmó el techo</p>
+          <div class="m3" id="lectura-stage"><section class="m3-col m3-ok"><header class="m3-hd"><i class="m3-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></i><div><span class="m3-k">Fortalezas</span><h3>Se decidió antes de construir.</h3></div><span class="m3-badge">4 bases</span></header><ol class="m3-list"><li><span class="m3-n">01</span><div class="m3-t"><b>El alcance quedó acotado al software.</b><p class="m3-ev"><em>Evidencia</em><span>EDT con regla del 100 %. Instalar paneles quedó fuera.</span></p></div></li><li><span class="m3-n">02</span><div class="m3-t"><b>Los cuatro hitos tenían fecha desde el plan.</b><p class="m3-ev"><em>Evidencia</em><span>Gantt en Project Libre, del 14 sep al 9 dic.</span></p></div></li><li><span class="m3-n">03</span><div class="m3-t"><b>El techo y la reserva de US$ 1.890 quedaron definidos.</b><p class="m3-ev"><em>Evidencia</em><span>Al cierre, la contingencia sigue sin uso.</span></p></div></li><li><span class="m3-n">04</span><div class="m3-t"><b>El plan combinó una línea base fija con sprints.</b><p class="m3-ev"><em>Evidencia</em><span>Sprint 0 y cuatro sprints. Lo que no cabe vuelve al backlog.</span></p></div></li></ol></section><section class="m3-col m3-gap"><header class="m3-hd"><i class="m3-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.4v.1"/></svg></i><div><span class="m3-k">Debilidades</span><h3>El plan no cubrió el control fino.</h3></div><span class="m3-badge">4 ajustes</span></header><ol class="m3-list"><li><span class="m3-n">01</span><div class="m3-t"><b>Dirección y construcción del tablero cayeron en la misma persona.</b><p class="m3-ev"><em>Ajuste</em><span>Separar dirección y construcción desde el plan.</span></p></div></li><li><span class="m3-n">02</span><div class="m3-t"><b>La calidad no exigía una medición nueva en cada corte.</b><p class="m3-ev"><em>Ajuste</em><span>La calidad se cierra el mismo día que el gasto.</span></p></div></li><li><span class="m3-n">03</span><div class="m3-t"><b>El tope de nube no estaba en la solicitud desde el primer día.</b><p class="m3-ev"><em>Ajuste</em><span>El tope va en la solicitud, antes de construir.</span></p></div></li><li><span class="m3-n">04</span><div class="m3-t"><b>El dato de terreno depende de un técnico local que no está a tiempo completo.</b><p class="m3-ev"><em>Ajuste</em><span>Cerrar la integridad del inventario antes de la pantalla.</span></p></div></li></ol></section></div>
+          <p class="et-band m3-band" id="lectura-band"><span class="m3-bl">Impacto al cierre</span>Esa debilidad se ve en el cierre: la calidad tiene un solo real, el 19 de octubre.</p>
+          <p class="et-who">Equipo Kiran · Fuente: plan de la Evaluación 1 y cierre del 9 de diciembre</p>
         </div>
       </section>
     </div>
@@ -5912,7 +6150,7 @@
     <div class="map" id="int-map">
       <div class="lab" style="top:0px;height:104px"><strong>Dirección del proyecto</strong><span>1 · Control</span></div><div class="lab" style="top:140px;height:150px"><strong>Terreno</strong><span>Soporte y técnico local</span></div><div class="lab core" style="top:334px;height:170px"><strong>Kiran</strong><span>Software del piloto</span></div><div class="lab" style="top:548px;height:118px"><strong>Organización</strong><span>Quién decide y recibe</span></div><div class="lab" style="top:694px;height:54px"><strong>Base técnica</strong></div>
       <svg class="wires" viewBox="0 0 1744 748" width="1744" height="748" aria-hidden="true"><defs><marker id="m-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#10263d"/></marker><marker id="m-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e59a24"/></marker></defs><path class="a amb thick" d="M491 419.0 L523 419.0" marker-end="url(#m-amber)"/><path class="a amb thick" d="M796 419.0 L828 419.0" marker-end="url(#m-amber)"/><path class="a amb thick" d="M1101 419.0 L1133 419.0" marker-end="url(#m-amber)"/><path class="a amb thick" d="M1406 419.0 L1442 419.0" marker-end="url(#m-amber)"/><path class="a" d="M356.5 292 L356.5 328" marker-end="url(#m-navy)"/><path class="a" d="M661.5 332 L661.5 296" marker-end="url(#m-navy)"/><path class="a" d="M932.5 332 L932.5 296" marker-end="url(#m-navy)"/><path class="a" d="M1000.5 292 L1000.5 328" marker-end="url(#m-navy)"/><path class="a" d="M1271.5 292 L1271.5 328" marker-end="url(#m-navy)"/><path class="a" d="M661.5 506 L661.5 542" marker-end="url(#m-navy)"/><path class="a dash" d="M966.5 506 L966.5 542" marker-end="url(#m-navy)"/><path class="a" d="M1271.5 506 L1271.5 542" marker-end="url(#m-navy)"/><path class="a amb dash" d="M212 52.0 H200 V419.0 H218" marker-end="url(#m-amber)"/><path class="a navy thick" d="M1492 506 L1492 542" marker-end="url(#m-navy)"/><path class="frontier" d="M1448 526.0 H1744"/></svg>
-      <div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/gantt-kiran-projectlibre.png" data-zoom-caption="Figura 1a. Gantt de Project Libre. Plan del piloto, del 14 sep al 9 dic. Los porcentajes de esa tabla no son el avance de cierre." style="left:224px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17"/><path d="M6.5 7h8"/><path d="M9 12h9.5"/><path d="M12 17h6"/></svg></i><div><strong>Project Libre</strong><span>Fechas, ruta crítica e hitos</span></div></div><div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/trello-kiran-19oct.png" data-zoom-caption="Figura 1b. Trello al 19 de octubre de 2026. Es el corte medido. No se usa para afirmar un porcentaje de sprint al 9 de diciembre." style="left:529px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M9.2 4v16"/><path d="M14.8 4v16"/><path d="M5.6 8h1.6"/><path d="M11.2 8h1.6"/><path d="M11.2 11.5h1.6"/><path d="M16.8 8h1.6"/></svg></i><div><strong>Trello</strong><span>Sprint, trabajo en curso y bloqueos</span></div></div><div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/tablero-kpi-excel.png" data-zoom-caption="Figura 1c. Tablero de indicadores en Excel. El 19 de octubre es el único real medido y no se reescribe." style="left:834px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17"/><path d="M3.5 14.5h17"/><path d="M9.5 4v16"/></svg></i><div><strong>Excel financiero</strong><span>Gasto quincenal e indicadores</span></div></div><div class="tool" data-zoom data-zoom-panel="int-cambios" data-zoom-caption="Figura 1d. Registro de cambios al cierre. Seis pedidos evaluados. C-05 queda diferido." style="left:1139px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><path d="M6 8v3a4 4 0 0 0 4 4h8"/><path d="M15 12l3 3-3 3"/><path d="M6 8v12"/></svg></i><div><strong>Registro de cambios</strong><span>Evaluado antes de construir</span></div></div><div class="lane-band ctl" style="left:212px;top:0px;width:1208px;height:104px"></div><div class="hitos" style="left:1448px;top:0px;width:296px;height:104px"><span class="k"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.5l-2.4 4 2.4 4H5.5"/></svg></i>Hitos cumplidos</span><div class="hrow"><em>19 oct</em><em>9 nov</em><em>4 dic</em><em class="end">9 dic</em></div></div><div class="node field" style="left:224px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Registra el estado del kit</strong></div><p>Activo, en falla o de baja. Carga por lotes cuando no hay señal.</p></div><div class="node field" style="left:529px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Prioriza lo que está caído</strong></div><p>El soporte local ve cada kit y su estado en el tablero.</p></div><div class="node field" style="left:834px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Atiende el ticket asignado</strong></div><p>El técnico va al kit en falla y registra el cierre.</p></div><div class="node field" style="left:1139px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Valida los datos en terreno</strong></div><p>La prueba en terreno confirma lo que llega al informe.</p></div><div class="node core" style="left:224px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">2</b><strong>Inventario de kits</strong></div><p>Cada kit con hogar, responsable y estado. La baja lo saca del activo.</p></div><div class="node core" style="left:529px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">3</b><strong>Tablero operativo</strong></div><p>Vista general y por kit, con los indicadores de la comunidad.</p></div><div class="node core" style="left:834px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">4</b><strong>Tickets y mantención</strong></div><p>El ticket nace de un kit en falla y se asigna al soporte local.</p></div><div class="node core" style="left:1139px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">5</b><strong>Impacto y reportes</strong></div><p>Indicadores e informe exportable con datos de operación real.</p></div><div class="node org" style="left:224px;top:548px;width:570px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12.5" rx="2"/><path d="M8.5 7V5h7v2"/><path d="M3.5 12.5h17"/></svg></i><strong>Dirección de la empresa social</strong></div><p>Decide dónde intervenir con un inventario vivo, sin kits fantasma.</p></div><div class="node org ind" style="left:834px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11l8-6.8 8 6.8"/><path d="M6.2 9.4V20h11.6V9.4"/><path d="M10 20v-5.2h4V20"/></svg></i><strong>Hogares</strong></div><p>Menos horas sin energía cuando la mantención se prioriza.</p></div><div class="node org" style="left:1139px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg></i><strong>Inversores y donantes</strong></div><p>Reciben un informe que se sostiene en la operación.</p></div><div class="base" style="left:224px;top:694px;width:1180px;height:54px"><b class="n-num sm">6</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6.3z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg></i><strong>Privacidad, accesos y despliegue</strong><span>Roles de acceso</span><span>Datos mínimos del hogar</span><span>Ambiente en la nube</span></div><div class="node trans" style="left:1448px;top:140px;width:296px;height:364px"><div class="n-head"><b class="n-num">7</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 6.2a3.2 3.2 0 0 1 0 5.6"/><path d="M17.5 14.4a5.5 5.5 0 0 1 3 5.1"/></svg></i><strong>Capacitación y traspaso</strong></div><ol class="tl"><li><strong>Material</strong><span>Guía breve para el soporte local.</span></li><li><strong>Taller</strong><span>Uso del tablero y de los tickets en la comunidad.</span></li><li><strong>Traspaso operativo</strong><span>La empresa social queda a cargo de Kiran.</span></li></ol></div><div class="node ops" style="left:1448px;top:548px;width:296px;height:200px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.6 4.2v3.6H16"/><path d="M9.3 12.2l1.9 1.9 3.6-3.8"/></svg></i><strong>Operación</strong></div><p>El técnico atiende tickets todos los días. Desde aquí es operación, no proyecto.</p></div>
+      <div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/gantt-kiran-projectlibre.png" data-zoom-caption="Figura 1a. Gantt de Project Libre. Plan del piloto, del 14 sep al 9 dic. Los porcentajes de esa tabla no son el avance de cierre." style="left:224px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17"/><path d="M6.5 7h8"/><path d="M9 12h9.5"/><path d="M12 17h6"/></svg></i><div><strong>Project Libre</strong><span>Fechas, ruta crítica e hitos</span></div></div><div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/trello-kiran-4dic.png" data-zoom-caption="Figura 1b. Tablero Kiran en Trello, captura del 4 de diciembre de 2026. Backlog 7, Comprometido S2 0, En curso 1, Bloqueado 0, En revisión 8, Listo 48 y Cambios 5. El 54,9 % del Backlog es el corte del 19 de octubre. Esta captura no es un porcentaje de sprint." style="left:529px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M9.2 4v16"/><path d="M14.8 4v16"/><path d="M5.6 8h1.6"/><path d="M11.2 8h1.6"/><path d="M11.2 11.5h1.6"/><path d="M16.8 8h1.6"/></svg></i><div><strong>Trello</strong><span>Captura del 4 de diciembre</span></div></div><div class="tool" data-zoom data-zoom-src="../../eva-02/presentacion/assets/tablero-kpi-excel.png" data-zoom-caption="Figura 1c. Tablero de indicadores en Excel. El 19 de octubre es el único real medido y no se reescribe." style="left:834px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17"/><path d="M3.5 14.5h17"/><path d="M9.5 4v16"/></svg></i><div><strong>Excel financiero</strong><span>Gasto quincenal e indicadores</span></div></div><div class="tool" data-zoom data-zoom-panel="int-cambios" data-zoom-caption="Figura 1d. Registro de cambios al cierre. Seis pedidos evaluados. C-05 queda diferido." style="left:1139px;top:14px;width:265px;height:76px"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><path d="M6 8v3a4 4 0 0 0 4 4h8"/><path d="M15 12l3 3-3 3"/><path d="M6 8v12"/></svg></i><div><strong>Registro de cambios</strong><span>Evaluado antes de construir</span></div></div><div class="lane-band ctl" style="left:212px;top:0px;width:1208px;height:104px"></div><div class="hitos" style="left:1448px;top:0px;width:296px;height:104px"><span class="k"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.5l-2.4 4 2.4 4H5.5"/></svg></i>Hitos cumplidos</span><div class="hrow"><em>19 oct</em><em>9 nov</em><em>4 dic</em><em class="end">9 dic</em></div></div><div class="node field" style="left:224px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Registra el estado del kit</strong></div><p>Activo, en falla o de baja. Carga por lotes cuando no hay señal.</p></div><div class="node field" style="left:529px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Prioriza lo que está caído</strong></div><p>El soporte local ve cada kit y su estado en el tablero.</p></div><div class="node field" style="left:834px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Atiende el ticket asignado</strong></div><p>El técnico va al kit en falla y registra el cierre.</p></div><div class="node field" style="left:1139px;top:140px;width:265px;height:150px"><div class="n-head"><strong>Valida los datos en terreno</strong></div><p>La prueba en terreno confirma lo que llega al informe.</p></div><div class="node core" style="left:224px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">2</b><strong>Inventario de kits</strong></div><p>Cada kit con hogar, responsable y estado. La baja lo saca del activo.</p></div><div class="node core" style="left:529px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">3</b><strong>Tablero operativo</strong></div><p>Vista general y por kit, con los indicadores de la comunidad.</p></div><div class="node core" style="left:834px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">4</b><strong>Tickets y mantención</strong></div><p>El ticket nace de un kit en falla y se asigna al soporte local.</p></div><div class="node core" style="left:1139px;top:334px;width:265px;height:170px"><div class="n-head"><b class="n-num">5</b><strong>Impacto y reportes</strong></div><p>Indicadores e informe exportable con datos de operación real.</p></div><div class="node org" style="left:224px;top:548px;width:570px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12.5" rx="2"/><path d="M8.5 7V5h7v2"/><path d="M3.5 12.5h17"/></svg></i><strong>Dirección de la empresa social</strong></div><p>Decide dónde intervenir con un inventario vivo, sin kits fantasma.</p></div><div class="node org ind" style="left:834px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11l8-6.8 8 6.8"/><path d="M6.2 9.4V20h11.6V9.4"/><path d="M10 20v-5.2h4V20"/></svg></i><strong>Hogares</strong></div><p>Menos horas sin energía cuando la mantención se prioriza.</p></div><div class="node org" style="left:1139px;top:548px;width:265px;height:118px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg></i><strong>Inversores y donantes</strong></div><p>Reciben un informe que se sostiene en la operación.</p></div><div class="base" style="left:224px;top:694px;width:1180px;height:54px"><b class="n-num sm">6</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6.3z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg></i><strong>Privacidad, accesos y despliegue</strong><span>Roles de acceso</span><span>Datos mínimos del hogar</span><span>Ambiente en la nube</span></div><div class="node trans" style="left:1448px;top:140px;width:296px;height:364px"><div class="n-head"><b class="n-num">7</b><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 6.2a3.2 3.2 0 0 1 0 5.6"/><path d="M17.5 14.4a5.5 5.5 0 0 1 3 5.1"/></svg></i><strong>Capacitación y traspaso</strong></div><ol class="tl"><li><strong>Material</strong><span>Guía breve para el soporte local.</span></li><li><strong>Taller</strong><span>Uso del tablero y de los tickets en la comunidad.</span></li><li><strong>Traspaso operativo</strong><span>La empresa social queda a cargo de Kiran.</span></li></ol></div><div class="node ops" style="left:1448px;top:548px;width:296px;height:200px"><div class="n-head"><i class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.6 4.2v3.6H16"/><path d="M9.3 12.2l1.9 1.9 3.6-3.8"/></svg></i><strong>Operación</strong></div><p>El técnico atiende tickets todos los días. Desde aquí es operación, no proyecto.</p></div>
       <span class="atag " style="left:368.5px;top:302px">Estado</span><span class="atag left" style="left:649.5px;top:302px">Kits por estado</span><span class="atag left" style="left:920.5px;top:302px">Asignación</span><span class="atag " style="left:1012.5px;top:302px">Cierre</span><span class="atag " style="left:1283.5px;top:302px">Datos validados</span><span class="atag " style="left:673.5px;top:516px">Inventario vivo</span><span class="atag " style="left:978.5px;top:516px">Efecto indirecto</span><span class="atag " style="left:1283.5px;top:516px">Informe mensual</span><span class="atag front" style="left:1506px;top:515.0px">Fin del proyecto · 9 dic</span>
     </div>
     <div class="int-meta">
@@ -5926,7 +6164,7 @@
         <p>Se controla con validación en terreno, una sola fuente del 19 oct y traspaso formal a operación.</p>
       </div>
     </div>
-    <p class="caption" id="int-cap"><span class="capno">Figura 1.</span>Estrategia de integración del caso: una secuencia, una fuente de cifras y validación en terreno. Los cuatro controles se amplían. Nicolás revisa el detalle técnico.</p>
+    <p class="caption" id="int-cap"><span class="capno">Figura 1.</span>Estrategia de integración del caso: una secuencia, una fuente de cifras y validación en terreno. Los cuatro controles se amplían.</p>
     <div id="int-cambios" class="ev-sheet" hidden>
       <p class="ev-k">Registro de cambios · decisión al 9 dic 2026</p>
       <h3>Seis pedidos se evaluaron antes de construir.</h3>
@@ -5941,7 +6179,7 @@
           <tr><td>C-05 · Canal de asistencia</td><td>Diferido</td><td>Techo pedido de US$ 21.040, no autorizado. API en US$ 0.</td></tr>
         </tbody>
       </table>
-      <p class="ev-note">El Trello del 19 oct muestra el registro de ese corte, con C-05 aún pendiente de financiamiento. Esta tabla es la decisión de cierre: C-05 no se construyó y el techo sigue en US$ 20.700. La prioridad con nota entra solo si cabe en el sprint.</p>
+      <p class="ev-note">La captura del 4 de diciembre ya deja C-05 diferido a fase 2 y C-02 sin aprobación. Esta tabla es la decisión de cierre: C-05 no se construyó y el techo sigue en US$ 20.700. La prioridad con nota entra solo si cabe en el sprint.</p>
     </div>
   
         </div>
@@ -5954,28 +6192,44 @@
         <div class="frame">
           <div class="topline"><span class="section-tag">A2 · Estrategias</span><span class="tl-right">Unidad 3 · Contextualizadas al caso<img src="../../eva-03/giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
           <h2 id="estrategias-title">Cada estrategia responde a una condición del caso.</h2>
-          <div class="et-stage c2" id="estrategias-stage">
+          <div class="et-stage c3" id="estrategias-stage">
             <article class="et-col">
-              <div class="et-hd"><span class="et-num">01</span><div><span class="et-k">Roles claros</span><h3>Nadie avanza por separado.</h3></div></div>
+              <div class="et-hd"><span class="et-num">01</span><div><span class="et-k">Enfoque híbrido</span><h3>Lo fijo se planifica, lo demás se adapta.</h3></div></div>
               <ul>
-                <li><b>Dirección</b><span>Giannina sostiene alcance, plazo y la decisión.</span></li>
-                <li><b>Inventario</b><span>Nicolás cuida el estado verdadero del kit.</span></li>
-                <li><b>Costo y calidad</b><span>Ari el techo. Skarlett la medición.</span></li>
+                <li><b>Predictivo</b><span>Estados del kit, privacidad y calendario de reportes.</span></li>
+                <li><b>Adaptativo</b><span>Sprint 0 y cuatro sprints. Lo que no cabe vuelve al backlog.</span></li>
+                <li><b>Línea base</b><span>PMBOK 6.ª edición, con EDT y regla del 100 %.</span></li>
               </ul>
-              <div class="et-foot"><b>Factor ambiental</b><span>Empresa social, soporte humano, señal irregular.</span></div>
+              <div class="et-foot"><b>Condición del caso</b><span>El informe del 4 de diciembre no se mueve: el financiamiento es mixto.</span></div>
             </article>
             <article class="et-col">
-              <div class="et-hd"><span class="et-num">02</span><div><span class="et-k">Una sola fuente</span><h3>Terreno, tablero e informe coinciden.</h3></div></div>
+              <div class="et-hd"><span class="et-num">02</span><div><span class="et-k">Estado verdadero</span><h3>Un kit fantasma falsea el impacto.</h3></div></div>
               <ul>
-                <li><b>Compatibilidad</b><span>El mismo estado del kit recorre el flujo.</span></li>
-                <li><b>Herramientas</b><span>Project Libre, Trello, Excel y Git.</span></li>
-                <li><b>Prueba</b><span>La validación en terreno ocurre antes del informe.</span></li>
+                <li><b>Estados</b><span>Activo, en falla o de baja. La baja lo saca del activo.</span></li>
+                <li><b>Dueño</b><span>Cada kit con comunidad, hogar y responsable.</span></li>
+                <li><b>Una fuente</b><span>Inventario, tablero, ticket e informe leen el mismo estado.</span></li>
               </ul>
-              <div class="et-foot"><b>Riesgo controlado</b><span>Datos incoherentes entre terreno, tablero e informe.</span></div>
+              <div class="et-foot"><b>Condición del caso</b><span>Señal irregular: el técnico carga por lotes cuando no hay conexión.</span></div>
+            </article>
+            <article class="et-col">
+              <div class="et-hd"><span class="et-num">03</span><div><span class="et-k">Soporte humano</span><h3>El ticket llega a quien puede atenderlo.</h3></div></div>
+              <ul>
+                <li><b>Ticket</b><span>Nace de un kit en falla y se asigna al técnico local.</span></li>
+                <li><b>Roles</b><span>Inventario y tickets, dirección y tablero, nube, impacto y traspaso.</span></li>
+                <li><b>Hogar</b><span>Solo datos mínimos. El patrocinador recibe el informe, no la base.</span></li>
+              </ul>
+              <div class="et-foot"><b>Recurso frágil</b><span>El técnico no está a tiempo completo y de él depende el dato.</span></div>
             </article>
           </div>
-          <p class="et-band" id="estrategias-band"><i></i>La lámina anterior es el mapa de esa estrategia. Nicolás puede sumar el detalle del inventario.</p>
-          <p class="et-who">Nicolás Barra · Revisa, complementa o ajusta esta lámina</p>
+          <div class="mv-flow" id="estrategias-flow">
+            <div class="mv-flow-h"><span class="mv-k">Flujo del piloto</span><strong>Las tres estrategias cuidan esta cadena.</strong></div>
+            <div class="mv-node"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4"/><path d="M12 12v8"/></svg></i><div><strong>Kit</strong><span>Comunidad, hogar y responsable.</span></div></div>
+            <div class="mv-node"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></i><div><strong>Estado</strong><span>Activo, en falla o de baja.</span></div></div>
+            <div class="mv-node"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7.5v9" stroke-dasharray="2 2.2"/></svg></i><div><strong>Ticket</strong><span>Asignado al técnico local.</span></div></div>
+            <div class="mv-node"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 17v-3"/><path d="M12 17v-6"/><path d="M15 17v-4"/></svg></i><div><strong>Reporte</strong><span>Informe del 4 de diciembre.</span></div></div>
+          </div>
+          <p class="et-band" id="estrategias-band"><i></i>Project Libre para las fechas, Trello para el trabajo, Excel para el gasto y Git para el código.</p>
+          <p class="et-who">Equipo Kiran · Fuente: plan de la Evaluación 1 y mapa de integración</p>
         </div>
       </section>
     </div>
@@ -5987,14 +6241,22 @@
           <div class="topline"><span class="section-tag">A3 · Gestión del cambio</span><span class="tl-right">Proceso del ramo, aplicado al piloto<img src="../../eva-03/giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
           <h2 id="cambios-title">El cambio se evalúa antes de construir.</h2>
           <div class="et-stage c5" id="cambios-stage">
-            <article class="et-col et-step"><div class="et-hd"><span class="et-num">1</span><div><span class="et-k">Identificación</span><h3>Se registra.</h3></div></div><p>El pedido entra al registro con origen y contenido.</p></article>
-            <article class="et-col et-step"><div class="et-hd"><span class="et-num">2</span><div><span class="et-k">Evaluación</span><h3>Se mide.</h3></div></div><p>Impacto en alcance, plazo, costo, capacidad y calidad.</p></article>
-            <article class="et-col et-step"><div class="et-hd"><span class="et-num">3</span><div><span class="et-k">Decisión</span><h3>Entra, sale o espera.</h3></div></div><p>Se aprueba, se rechaza o se difiere. No queda en conversación.</p></article>
-            <article class="et-col et-step"><div class="et-hd"><span class="et-num">4</span><div><span class="et-k">Actualizar el plan</span><h3>Antes de construir.</h3></div></div><p>Project Libre, Trello y Excel quedan alineados con la decisión.</p></article>
-            <article class="et-col et-step"><div class="et-hd"><span class="et-num">5</span><div><span class="et-k">Construir</span><h3>Solo lo autorizado.</h3></div></div><p>Se construye si cabe en el sprint. Si no, vuelve al registro.</p></article>
+            <article class="et-col et-step"><div class="et-hd"><span class="et-num">1</span><div><span class="et-k">Identificación</span><h3>Se registra.</h3></div></div><p>El pedido entra al registro con origen y contenido.</p><div class="mv-scene"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14h4l2 3h4l2-3h4"/><path class="a" d="M12 7v5"/><path class="a" d="M9.5 9.5L12 12l2.5-2.5"/></svg></i></div><div class="et-foot"><b>Regla</b><span>Nada se construye de conversación.</span></div></article>
+            <article class="et-col et-step"><div class="et-hd"><span class="et-num">2</span><div><span class="et-k">Evaluación</span><h3>Se mide.</h3></div></div><p>Impacto en alcance, plazo, costo, capacidad y calidad.</p><div class="mv-scene"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16"/><path d="M8 20h8"/><path d="M5 8h14"/><path class="a" d="M5 8l-2.5 6h5z"/><path class="a" d="M19 8l-2.5 6h5z"/></svg></i></div><div class="et-foot"><b>Regla</b><span>Si mueve una de esas piezas, se frena.</span></div></article>
+            <article class="et-col et-step"><div class="et-hd"><span class="et-num">3</span><div><span class="et-k">Decisión</span><h3>Entra, sale o espera.</h3></div></div><p>Se aprueba, se rechaza o se difiere. No queda en conversación.</p><div class="mv-scene"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21v-7"/><path d="M12 14L6.5 8.5"/><path d="M12 14l5.5-5.5"/><path class="a" d="M5 5h4v4"/><path class="a" d="M19 5h-4v4"/></svg></i></div><div class="et-foot"><b>Regla</b><span>Rechazar o diferir también es una decisión.</span></div></article>
+            <article class="et-col et-step"><div class="et-hd"><span class="et-num">4</span><div><span class="et-k">Actualizar el plan</span><h3>Antes de construir.</h3></div></div><p>Project Libre, Trello y Excel quedan alineados con la decisión.</p><div class="mv-scene"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17"/><path d="M8 3v4"/><path d="M16 3v4"/><path class="a" d="M8.5 15h7"/><path class="a" d="M13.5 13l2 2-2 2"/></svg></i></div><div class="et-foot"><b>Regla</b><span>El plan se mueve antes de construir.</span></div></article>
+            <article class="et-col et-step"><div class="et-hd"><span class="et-num">5</span><div><span class="et-k">Construir</span><h3>Solo lo autorizado.</h3></div></div><p>Se construye si cabe en el sprint. Si no, vuelve al registro.</p><div class="mv-scene"><i class="mv-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/><rect class="a" x="8.5" y="4.5" width="7" height="7"/></svg></i></div><div class="et-foot"><b>Regla</b><span>La fecha no se alarga.</span></div></article>
+          </div>
+          <div class="mv-reg" id="cambios-reg">
+            <div class="mv-reg-h"><span class="mv-k">Registro de cambios</span><strong>Trello al 4 de diciembre</strong><span>Columna Cambios, cinco tarjetas.</span></div>
+            <div class="mv-card ok"><code>C-04</code><p>Regla de capacidad</p><span class="mv-st">Aprobada</span></div>
+            <div class="mv-card co"><code>C-01b</code><p>Prioridad y nota de texto en el ticket</p><span class="mv-st">Aprobado con condiciones</span></div>
+            <div class="mv-card co"><code>C-06</code><p>Cola visual de prioridad</p><span class="mv-st">Aprobado con condiciones</span></div>
+            <div class="mv-card wa"><code>C-05</code><p>Canal de asistencia</p><span class="mv-st">Diferido a fase 2, 25 nov</span></div>
+            <div class="mv-card no"><code>C-02</code><p>Segundo punto de acopio</p><span class="mv-st">Identificado, no aprobado</span></div>
           </div>
           <p class="et-band" id="cambios-band"><i></i>Ejemplo: la foto en el ticket se identificó, se evaluó y se rechazó porque desplazaba el informe del 4 dic.</p>
-          <p class="et-who">Skarlett Tropan · Lista para la defensa</p>
+          <p class="et-who">Equipo Kiran · Fuente: registro de cambios al cierre del 9 de diciembre</p>
         </div>
       </section>
     </div>
@@ -6005,19 +6267,27 @@
         <div class="frame">
           <div class="topline"><span class="section-tag">A3 · Integridad del plan</span><span class="tl-right">Seis pedidos · decisión al 9 dic<img src="../../eva-03/giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
           <h2 id="decision-title">Lo que no cabía no se construyó.</h2>
-          <div class="et-sheet" id="decision-stage">
-            <div class="et-rh"><span>Pedido</span><span>Decisión</span><span>Efecto en la línea base</span></div>
+          <div class="mv-split7">
+            <div class="et-sheet" id="decision-stage">
+            <div class="et-rh"><span aria-hidden="true"></span><span>Pedido</span><span>Decisión</span><span>Efecto en la línea base</span></div>
             <div class="et-body">
-              <div class="et-rr"><b>Foto en el ticket</b><span>Rechazada</span><span>Desplazaba el informe del 4 dic.</span></div>
-              <div class="et-rr"><b>Segundo punto de acopio</b><span>Fuera</span><span>Sin capacidad ni fecha.</span></div>
-              <div class="et-rr"><b>App para cada familia</b><span>Fuera</span><span>No es el alcance del piloto.</span></div>
-              <div class="et-rr"><b>Lago de datos completo</b><span>Fuera</span><span>Fuera del 100 % de la EDT.</span></div>
-              <div class="et-rr"><b>Modelo propio</b><span>Fuera</span><span>Sin capacidad de integración.</span></div>
-              <div class="et-rr"><b>C-05 · Canal de asistencia</b><span>Diferido</span><span>Techo de US$ 21.040 no autorizado. API US$ 0.</span></div>
+              <div class="et-rr"><b>Foto en el ticket</b><span class="mv-pill no">Rechazada</span><span>Desplazaba el informe del 4 dic.</span></div>
+              <div class="et-rr"><b>Segundo punto de acopio · C-02</b><span class="mv-pill out">Fuera</span><span>Identificado, no aprobado. Sin capacidad ni fecha.</span></div>
+              <div class="et-rr"><b>App para cada familia</b><span class="mv-pill out">Fuera</span><span>No es el alcance del piloto.</span></div>
+              <div class="et-rr"><b>Lago de datos completo</b><span class="mv-pill out">Fuera</span><span>Fuera del 100 % de la EDT.</span></div>
+              <div class="et-rr"><b>Modelo propio</b><span class="mv-pill out">Fuera</span><span>Sin capacidad de integración.</span></div>
+              <div class="et-rr"><b>C-05 · Canal de asistencia</b><span class="mv-pill wait">Diferido</span><span>A fase 2 el 25 nov. Techo de US$ 21.040 no autorizado. API US$ 0.</span></div>
             </div>
           </div>
+            <aside class="mv-sum">
+              <article class="dk"><span class="mv-k">Pedidos evaluados</span><strong class="big">6</strong><p>Ninguno se construyó en esta ventana.</p><div class="mv-stack"><i class="no"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="wait"></i></div></article>
+              <article><div class="mv-leg"><span class="no">Rechazado · 1</span><span class="out">Fuera de la ventana · 4</span><span class="wait">Diferido · 1</span></div></article>
+              <article class="fill"><span class="mv-k">Línea base al 9 dic</span><p style="margin-top:8px">Cuatro hitos en fecha. Techo en US$ 20.700. Gasto de US$ 18.810, sin usar la contingencia.</p></article>
+              <article class="fill"><span class="mv-k">Entró con condiciones</span><p style="margin-top:8px">C-01b y C-06 quedaron aprobados con condiciones en el registro del 4 dic.</p></article>
+            </aside>
+          </div>
           <p class="et-band" id="decision-band"><i></i>La estrategia que sostuvo el plan fue no construir lo que no cabía. C-05 quedó diferido y el techo siguió en US$ 20.700.</p>
-          <p class="et-who">Skarlett Tropan · Lista para la defensa</p>
+          <p class="et-who">Equipo Kiran · Fuente: registro de cambios al cierre del 9 de diciembre</p>
         </div>
       </section>
     </div>
@@ -6041,8 +6311,8 @@
               <div class="et-hd"><span class="et-num">02</span><div><span class="et-k">Financieros</span><h3>Techo intacto.</h3></div></div>
               <ul>
                 <li><b>Resultado</b><span>Gasto US$ 18.810, igual a la base. Desviación&nbsp;0&nbsp;%.</span></li>
-                <li><b>Dificultad</b><span>C-05 pidió techo de US$ 21.040.</span></li>
-                <li><b>Solución</b><span>No se autorizó. Contingencia US$ 1.890 sin uso.</span></li>
+                <li><b>Dificultad</b><span>C-05 pidió un techo de US$ 21.040, US$ 340 sobre el vigente.</span></li>
+                <li><b>Solución</b><span>No se autorizó ni se construyó. La contingencia de US$ 1.890 no se abrió.</span></li>
               </ul>
             </article>
             <article class="et-col">
@@ -6054,8 +6324,23 @@
               </ul>
             </article>
           </div>
+          <div class="mv-cap" id="recursos-cap">
+            <div class="mv-cap-main">
+              <div class="mv-cap-top"><strong>Base, reserva y techo</strong><em>Escala desde US$ 16.000</em></div>
+              <div class="mv-bar" role="img" aria-label="Gasto US$ 18.810, contingencia US$ 1.890 sin uso, techo US$ 20.700 y pedido C-05 de US$ 21.040">
+                <span class="b"></span><span class="c"></span><span class="x"></span>
+                <span class="mv-tick" style="left:51.09%">US$ 18.810</span>
+                <span class="mv-tick t2" style="left:85.45%;transform:translateX(-96%)">Techo US$ 20.700</span>
+                <span class="mv-tick t3" style="left:91.64%;transform:translateX(-50%)">US$ 21.040</span>
+                <span class="mv-bl" style="left:0">Gasto al cierre: la base completa</span>
+                <span class="mv-bl" style="left:52.5%">Contingencia de US$ 1.890 sin uso</span>
+                <span class="mv-bl" style="right:0;color:#8a3b2a">C-05: US$ 340 sobre el techo</span>
+              </div>
+            </div>
+            <div class="mv-api"><span class="mv-k">API de modelo</span><strong>US$ 0</strong><div class="tr"></div><span>De un tope de US$ 120. El canal no operó.</span></div>
+          </div>
           <p class="et-band" id="recursos-band"><i></i>Viabilidad: el objetivo cabe en el techo. No se calcula una rentabilidad con datos que el caso no trae.</p>
-          <p class="et-who">Ari Araya · Lista para la defensa</p>
+          <p class="et-who">Equipo Kiran · Fuente: cierre financiero del 9 de diciembre</p>
         </div>
       </section>
     </div>
@@ -6136,24 +6421,29 @@
         <div class="frame">
           <div class="topline"><span class="section-tag">A5 · Síntesis</span><span class="tl-right">Objetivo inicial frente al cierre<img src="../../eva-03/giannina/laminas/assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
           <h2 id="sintesis-title">Se cumplió el objetivo inicial, con un límite dicho.</h2>
-          <div class="et-split" id="sintesis-stage">
-            <div class="et-sheet et-res">
-              <div class="et-rh"><span>Compromiso de la Evaluación I</span><span>Resultado al 9 dic</span></div>
-              <div class="et-body">
-                <div class="et-rr"><b>Inventario con estados activo, falla y baja</b><span>Cumplido.</span></div>
-                <div class="et-rr"><b>Tablero operativo</b><span>Hito del 9 nov cumplido.</span></div>
-                <div class="et-rr"><b>Tickets asignados al soporte local</b><span>Cumplido.</span></div>
-                <div class="et-rr"><b>Primer informe, 4 dic</b><span>Hito cumplido.</span></div>
-                <div class="et-rr"><b>Soporte humano</b><span>Se mantuvo. C-05 no se construyó.</span></div>
+          <div class="m10" id="sintesis-stage">
+            <section class="m10-left">
+              <div class="m10-lh"><strong>Compromisos de la Evaluación I</strong><span class="m10-badge"><b>5 / 5</b>cumplidos</span></div>
+              <ol class="m10-list"><li><span class="m10-n">01</span><div class="m10-t"><b>Inventario con estados activo, falla y baja</b><span>Cada kit con comunidad, hogar y responsable.</span></div><span class="m10-pill">Cumplido</span></li><li><span class="m10-n">02</span><div class="m10-t"><b>Tablero operativo</b><span>Vista general y por kit, con los indicadores de la comunidad.</span></div><span class="m10-pill">Hito 9 nov</span></li><li><span class="m10-n">03</span><div class="m10-t"><b>Tickets asignados al soporte local</b><span>Nacen de un kit en falla y llegan al técnico local.</span></div><span class="m10-pill">Cumplido</span></li><li><span class="m10-n">04</span><div class="m10-t"><b>Primer informe, 4 dic</b><span>Informe con datos de operación real.</span></div><span class="m10-pill">Hito 4 dic</span></li><li><span class="m10-n">05</span><div class="m10-t"><b>Soporte humano</b><span>El canal de asistencia, C-05, no se construyó.</span></div><span class="m10-pill am">Mantenido · C-05 diferido</span></li></ol>
+            </section>
+            <aside class="m10-right">
+              <article class="m10-main">
+                <div class="top"><span class="m10-k">Techo pedido</span><span class="m10-warn">No autorizado</span></div>
+                <div><strong class="m10-big">US$ 21.040</strong><p>El canal de asistencia pedía US$ 340 sobre el techo vigente.</p></div>
+                <div class="m10-vs"><div><em>Techo vigente</em><b>US$ 20.700</b></div><div><em>Gasto al cierre</em><b>US$ 18.810</b></div></div>
+              </article>
+              <div class="m10-two">
+                <article class="m10-card"><div class="hd"><i class="m10-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 8.5 4.5 4.5 0 0 1 17.5 18z"/><path d="M9.5 14.5l5-5"/></svg></i><span class="m10-k">API</span></div><strong>US$ 0</strong><span class="d">El canal no operó. Tope de US$ 120.</span></article>
+                <article class="m10-card"><div class="hd"><i class="m10-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 2.8v5.4c0 4.2-2.9 7.6-7 9.3-4.1-1.7-7-5.1-7-9.3V5.8z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg></i><span class="m10-k">Contingencia</span></div><strong>US$ 1.890</strong><span class="d">Sin uso. La calidad no se rellena después del 19 oct.</span></article>
               </div>
-            </div>
-            <aside class="et-side">
-              <article><em>Techo pedido</em><strong>US$ 21.040</strong><span>No se autorizó.</span></article>
-              <article><em>API</em><strong>US$ 0</strong><span>El canal no operó.</span></article>
-              <article><em>Contingencia</em><strong>US$ 1.890</strong><span>Sin uso. La calidad no se rellena después del 19 oct.</span></article>
             </aside>
           </div>
-          <p class="et-who">Giannina Guerrero · Skarlett confirmó: noviembre y diciembre siguen sin base</p>
+          <div class="m10-tb" id="sintesis-board">
+            <div class="m10-tbh"><strong>Evidencia del tablero · Trello al 4 de diciembre</strong><span>Conteo de tarjetas. No se usa como porcentaje de sprint.</span></div>
+            <div class="m10-bar" role="img" aria-label="69 tarjetas: 48 listo, 8 en revisión, 1 en curso, 7 backlog y 5 cambios"><i class="g" style="flex:48;background:#10263d"></i><i class="g" style="flex:8;background:#e59a24"></i><i class="g" style="flex:1;background:#5f7a93"></i><i class="g" style="flex:7;background:#b9c6d1"></i><i class="g" style="flex:5;background:#e6dcc3"></i></div>
+            <div class="m10-cnt"><div class="bk"><b>7</b><span>Backlog</span></div><div><b>0</b><span>Comprometido S2</span></div><div class="cu"><b>1</b><span>En curso</span></div><div><b>0</b><span>Bloqueado</span></div><div class="hi rv"><b>8</b><span>En revisión</span></div><div class="hi ok"><b>48</b><span>Listo</span></div><div class="hi cb"><b>5</b><span>Cambios</span></div></div>
+          </div>
+          <p class="et-who">Equipo Kiran · Fuente: cierre del 9 de diciembre. Calidad de noviembre y diciembre sin base</p>
         </div>
       </section>
     </div>
@@ -6167,7 +6457,7 @@
     <div class="l3">
       <div class="l3-left">
         <div class="results" id="lec-results"><span class="kick plain">Resultados del proceso de gestión</span><div class="res-row"><div class="res"><i class="ki-scene" data-scene="flag" aria-hidden="true"></i><div><strong>Cuatro hitos en fecha</strong><span>Del inventario del 19 de octubre al cierre del 9 de diciembre.</span></div></div><div class="res"><i class="ki-scene" data-scene="coin" aria-hidden="true"></i><div><strong>Avance y gasto</strong><span>100 % del plan con US$ 18.810, igual a la base y sin desviación.</span></div></div><div class="res"><i class="ki-scene" data-scene="change" aria-hidden="true"></i><div><strong>Control de cambios</strong><span>Seis solicitudes evaluadas. El canal de asistencia pasó a segunda fase.</span></div></div></div></div>
-        <div class="cols" id="lec-cols"><div class="card col ok"><span class="kick"><i class="ki-scene is-ok" data-scene="check" aria-hidden="true"></i>Fortalezas</span><ul class="points"><li>Una sola fuente de cifras. El 19 de octubre no se reescribió: si no estaba medido, no lo tocamos.</li><li>El cambio se evalúa antes de construir. Si C-05 no tenía techo, lo dejábamos afuera y se revisaba después.</li><li>Lo que no cabe en el sprint vuelve al backlog. La fecha no se alarga y el equipo no se quema con trabajo extra.</li></ul></div><div class="card col no"><span class="kick"><i class="ki-scene is-no" data-scene="pause" aria-hidden="true"></i>Debilidades</span><ul class="points"><li>Dirigir y construir el tablero cayó en la misma persona. Esa mezcla nos cuesta cuando toca decidir rápido.</li><li>La calidad se midió una vez. Después, cuando faltó medición, la celda quedó en «sin base» y no inventamos.</li><li>Sin export de Trello al 9 de diciembre no hay porcentaje de sprint para afirmar.</li></ul></div><div class="card col imp"><span class="kick"><i class="ki-scene is-imp" data-scene="cycle" aria-hidden="true"></i>Procedimientos a mejorar</span><ul class="points"><li>Antes del review, Project Libre, Trello y Excel tienen que decir lo mismo. Si no, no se aprueba el cambio.</li><li>Si no hay medición, ese día la celda dice «sin base». No se pinta de rojo por intuición.</li><li>La carga por rol y el tope de nube van en la solicitud, antes de construir, para que el equipo arranque con claridad.</li></ul></div></div>
+        <div class="cols" id="lec-cols"><div class="card col ok"><span class="kick"><i class="ki-scene is-ok" data-scene="check" aria-hidden="true"></i>Fortalezas</span><ul class="points"><li>Una sola fuente de cifras. El 19 de octubre no se reescribió: si no estaba medido, no lo tocamos.</li><li>El cambio se evalúa antes de construir. Si C-05 no tenía techo, lo dejábamos afuera y se revisaba después.</li><li>Lo que no cabe en el sprint vuelve al backlog. La fecha no se alarga y el equipo no se quema con trabajo extra.</li></ul></div><div class="card col no"><span class="kick"><i class="ki-scene is-no" data-scene="pause" aria-hidden="true"></i>Debilidades</span><ul class="points"><li>Dirigir y construir el tablero cayó en la misma persona. Esa mezcla nos cuesta cuando toca decidir rápido.</li><li>La calidad se midió una vez. Después, cuando faltó medición, la celda quedó en «sin base» y no inventamos.</li><li>La captura del 4 de diciembre muestra el tablero. El 54,9 % del Backlog es el corte del 19 de octubre, no un porcentaje de sprint.</li></ul></div><div class="card col imp"><span class="kick"><i class="ki-scene is-imp" data-scene="cycle" aria-hidden="true"></i>Procedimientos a mejorar</span><ul class="points"><li>Antes del review, Project Libre, Trello y Excel tienen que decir lo mismo. Si no, no se aprueba el cambio.</li><li>Si no hay medición, ese día la celda dice «sin base». No se pinta de rojo por intuición.</li><li>La carga por rol y el tope de nube van en la solicitud, antes de construir, para que el equipo arranque con claridad.</li></ul></div></div>
       </div>
       <div class="l3-right">
         <span class="kick plain">Lección de cada integrante</span>
@@ -6229,7 +6519,7 @@
       <div class="step"><b>Calidad al día, junto con costo</b><span>Si no hay medición real, el tablero deja «sin base». Esa regla evita arrastrar o proyectar datos viejos.</span><em>Responsable: calidad + dirección · evidencia: tablero del corte</em></div>
       <div class="step"><b>Cambios con carga y techo</b><span>Todo cambio entra con impacto en rol, nube y costo antes de ejecutarse. Si no, se posterga o vuelve al backlog.</span><em>Responsable: dirección + infraestructura · evidencia: solicitud de cambio</em></div>
   </div>
-    <p class="e3-src" id="lec-src"><span>Fuente</span><b id="lec-src-t">Elige una idea o una persona. Sale del borrador de la retrospectiva y de las fichas de cierre.</b></p>
+    <p class="e3-src" id="lec-src"><span>Fuente</span><b id="lec-src-t">Elige una idea o una persona. Sale de la retrospectiva y de las fichas de cierre.</b></p>
   
         </div>
 </section>
@@ -6519,7 +6809,7 @@
           ["Lo que no cabe", "Lo que no cabe en el sprint vuelve al backlog. La fecha de cierre no se movió."],
           ["Dirigir y construir", "Giannina. Dirección y desarrollo del tablero cayeron en la misma persona."],
           ["La calidad se midió", "Skarlett. Único real: 3 por cada 1.000 líneas, el 19 oct. Después, sin base."],
-          ["Sin export", "No hay export de Trello al 9 dic. No se publica un porcentaje de sprint."],
+          ["captura del 4 de diciembre", "La captura muestra el tablero. El 54,9 % del Backlog es el corte del 19 de octubre, no un porcentaje de sprint."],
           ["Antes del review", "Antes del review, Project Libre, Trello y Excel tienen que decir lo mismo ese día."],
           ["Si no hay medición", "Si no hay medición, la celda dice «sin base» y no se pinta de rojo."],
           ["La carga por rol", "La carga por rol y el tope de nube van en la solicitud, antes de construir."],
@@ -6535,7 +6825,7 @@
           function go() {
             var t = el.classList.contains("person") ? el.querySelector(".who strong").textContent : el.textContent;
             var hit = pairs.filter(function (pair) { return t.indexOf(pair[0]) !== -1; })[0];
-            src.textContent = hit ? hit[1] : "Borrador. Falta que los cuatro lo confirmen.";
+            src.textContent = hit ? hit[1] : "Retrospectiva del equipo y fichas de cierre de cada integrante.";
             scene.querySelectorAll(".is-on").forEach(function (n) { n.classList.remove("is-on"); });
             el.classList.add("is-on");
             if (!el.classList.contains("person")) return;
@@ -6563,9 +6853,8 @@
         });
       })();
 
-      // Nombre de quien presenta, en cada lámina (solo el nombre).
-      [["cover", "Giannina Guerrero"], ["integracion", "Giannina Guerrero"], ["cifras", "Skarlett Tropan"],
-       ["lecciones", "Equipo Kiran"], ["close", "Giannina Guerrero"]].forEach(([id, name]) => {
+      // Firma del equipo en las láminas que no traen pie propio.
+      [["cifras", "Equipo Kiran"], ["lecciones", "Equipo Kiran"]].forEach(([id, name]) => {
         const frame = document.querySelector("#scene-" + id + " .frame");
         if (!frame) return;
         const tag = document.createElement("p");
